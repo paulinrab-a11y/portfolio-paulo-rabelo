@@ -78,7 +78,7 @@ export function PaginaCV({ lang }: { lang: Idioma }) {
           <h2 id="cv-resumo" className="rotulo text-rec-escuro mb-3">
             {tx.cv.resumo}
           </h2>
-          <div className="max-w-[70ch] space-y-2">
+          <div className="max-w-[70ch] space-y-2 print:max-w-none print:space-y-1">
             {p.bio.map((b) => (
               <p key={b}>{b}</p>
             ))}
@@ -94,7 +94,7 @@ export function PaginaCV({ lang }: { lang: Idioma }) {
           {trilha && <TrilhaCarreira trilha={trilha} chaves={p.experiencias.map((e) => e.empresa)} className="mb-6 max-w-3xl print:hidden" />}
           <ol className="space-y-5 print:space-y-2">
             {p.experiencias.map((e) => (
-              <li key={`${e.empresa}${e.cargo}`} className="grid gap-1 md:grid-cols-[180px_1fr] md:gap-6 print:grid-cols-[130px_1fr] print:gap-4">
+              <li key={`${e.empresa}${e.cargo}`} className="grid gap-1 md:grid-cols-[180px_1fr] md:gap-6 print:grid-cols-[180px_1fr] print:gap-4">
                 <span className="rotulo secundario tabular-nums md:pt-1">{e.periodo}</span>
                 <div>
                   <h3 className="text-lg font-semibold">

@@ -9,14 +9,15 @@ export const perfil = {
   nomeCompleto: 'Paulo Vitor Pereira Rabelo',
   cidade: 'São Paulo, SP',
   hud: 'SÃO PAULO · BR',
-  disponibilidade: 'Disponível para trabalho remoto e projetos.',
+  disponibilidade: 'Faço criativos para quem anuncia e sigo aberto a vagas de editor de vídeo ou motion designer, em São Paulo ou remoto.',
   funcaoCurta: 'edição · motion · direção de arte',
-  servicos: ['Edição de vídeo', 'Motion design e VFX', 'Color grading', 'Direção de arte', 'Vídeo com IA generativa', 'Sites', 'Social media', 'Fotografia'],
+  servicos: ['Edição de vídeo', 'Direct response', 'Motion design e VFX', 'Color grading', 'Direção de arte', 'Vídeo com IA generativa', 'Sites', 'Social media', 'Fotografia'],
   ferramentas: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Canva', 'IA generativa (Higgsfield)'],
   bio: [
     'Sou editor de vídeo, motion designer e diretor de arte em São Paulo.',
     'Fundei a WhyNot Visuals, de audiovisual e marketing para negócios, e sou diretor de arte da WhyNot Records, selo e produtora de clipes de trap.',
     'Há 4 anos edito conteúdo long-form para YouTube e talking head, com direção criativa junto de roteiristas.',
+    'Hoje também faço criativos de direct response em inglês para o mercado americano: VSL, UGC e avatar de IA.',
   ],
 } as const;
 
@@ -43,6 +44,11 @@ export interface Experiencia {
 }
 
 export const experiencias: Experiencia[] = [
+  {
+    empresa: 'Freelance',
+    cargo: 'Editor de criativos de direct response',
+    periodo: 'nov/2026 até hoje',
+  },
   { empresa: 'OHC Motors', cargo: 'Diretor de Arte e Marketing', periodo: 'jul/2026 até hoje' },
   {
     empresa: 'Uwuant (DDPAI Brasil)',

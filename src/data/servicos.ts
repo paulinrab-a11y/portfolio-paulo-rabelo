@@ -58,6 +58,19 @@ export const servicos: Servico[] = [
     categorias: ['ia'],
   },
   {
+    slug: 'direct-response',
+    nome: 'Direct response',
+    titulo: 'Criativos de direct response',
+    tituloSeo: 'Criativos de direct response: VSL, UGC e avatar de IA',
+    descricao: 'Criativos de venda em inglês para o mercado americano: VSL, UGC e anúncios com avatar de IA, em levas de variação. Paulo Rabelo, São Paulo.',
+    texto: [
+      'Faço criativos de venda em inglês para o mercado americano, com VSL, UGC e avatar feito com IA.',
+      'Gero a voz com IA, o avatar e o lip sync, e edito com corte seco no fim da frase, tela dividida e avatar flutuante.',
+      'Monto levas de variação (hook novo, hook visual, outro avatar, hooks empilhados) para descobrir qual versão segura e vende mais.',
+    ],
+    categorias: ['ia'],
+  },
+  {
     slug: 'criacao-de-sites',
     nome: 'Criação de sites',
     titulo: 'Criação de sites sob medida',

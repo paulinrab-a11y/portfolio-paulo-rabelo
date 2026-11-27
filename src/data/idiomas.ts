@@ -63,6 +63,7 @@ export const slugServicos: Record<string, Record<Exclude<Idioma, 'pt'>, string>>
   'motion-design-e-vfx': { en: 'motion-design-and-vfx', es: 'motion-design-y-vfx', zh: 'motion-design-and-vfx' },
   'color-grading': { en: 'color-grading', es: 'color-grading', zh: 'color-grading' },
   'video-com-ia': { en: 'ai-video', es: 'video-con-ia', zh: 'ai-video' },
+  'direct-response': { en: 'direct-response', es: 'direct-response', zh: 'direct-response' },
   'criacao-de-sites': { en: 'websites', es: 'sitios-web', zh: 'websites' },
   'criacao-de-apps': { en: 'apps', es: 'apps', zh: 'apps' },
   'social-media-e-direcao-de-arte': { en: 'social-media-and-art-direction', es: 'redes-sociales-y-direccion-de-arte', zh: 'social-media-and-art-direction' },
