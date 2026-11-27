@@ -72,8 +72,9 @@ describe('perfilNo', () => {
     const p = perfilNo('en');
     expect(decodeURIComponent(p.contato.whatsapp.href)).toContain('Hi Paulo!');
     expect(p.contato.whatsapp.valor).toBe('+55 11 97523-1957');
-    expect(p.experiencias[0]).toMatchObject({ empresa: 'OHC Motors', cargo: 'Art and Marketing Director' });
-    expect(p.experiencias).toHaveLength(7);
+    expect(p.experiencias[0]).toMatchObject({ empresa: 'Freelance', cargo: 'Direct response creative editor' });
+    expect(p.experiencias[1]).toMatchObject({ empresa: 'OHC Motors', cargo: 'Art and Marketing Director' });
+    expect(p.experiencias).toHaveLength(8);
     expect(p.formacao.graduacao.instituicao).toBe('Universidade São Judas Tadeu');
     expect(p.nomeCompleto).toBe('Paulo Vitor Pereira Rabelo');
   });

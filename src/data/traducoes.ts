@@ -42,20 +42,22 @@ export interface TraducaoPerfil {
 
 export const perfilEm: Record<Traduzido, TraducaoPerfil> = {
   en: {
-    disponibilidade: 'Available for remote work and projects.',
+    disponibilidade: 'I make ad creatives for advertisers and I am open to video editor or motion designer roles, in São Paulo or remote.',
     funcaoCurta: 'editing · motion · art direction',
     cidade: 'São Paulo, Brazil',
-    servicos: ['Video editing', 'Motion design and VFX', 'Color grading', 'Art direction', 'Generative AI video', 'Websites', 'Social media', 'Photography'],
+    servicos: ['Video editing', 'Direct response', 'Motion design and VFX', 'Color grading', 'Art direction', 'Generative AI video', 'Websites', 'Social media', 'Photography'],
     ferramentas: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Canva', 'Generative AI (Higgsfield)'],
     bio: [
       'I am a video editor, motion designer and art director based in São Paulo, Brazil.',
       'I founded WhyNot Visuals, an audiovisual and marketing studio for businesses, and I am the art director of WhyNot Records, a label and production company for trap music videos.',
       'For 4 years I have edited long-form YouTube and talking head content, with creative direction alongside scriptwriters.',
+      'I now also make English-language direct response creatives for the US market: VSL, UGC and AI avatars.',
     ],
     manifesto: ['A whole agency fits in one editing suite.', 'Mine.'],
     mensagemWhatsapp: 'Hi Paulo! I saw your portfolio and would like to talk about a project.',
     rotulos: { whatsapp: 'WhatsApp', email: 'Email', linkedin: 'LinkedIn', instagram: 'WhyNot on Instagram', portfolio: 'Portfolio' },
     experiencias: {
+      Freelance: { cargo: 'Direct response creative editor', periodo: 'Nov 2026 to present' },
       'OHC Motors': { cargo: 'Art and Marketing Director', periodo: 'Jul 2026 to present' },
       'Uwuant (DDPAI Brasil)': {
         cargo: 'Senior Digital Influencer',
@@ -74,20 +76,22 @@ export const perfilEm: Record<Traduzido, TraducaoPerfil> = {
     },
   },
   es: {
-    disponibilidade: 'Disponible para trabajo remoto y proyectos.',
+    disponibilidade: 'Hago creatividades para anunciantes y sigo abierto a puestos de editor o motion designer, en São Paulo o remoto.',
     funcaoCurta: 'edición · motion · dirección de arte',
     cidade: 'São Paulo, Brasil',
-    servicos: ['Edición de vídeo', 'Motion design y VFX', 'Color grading', 'Dirección de arte', 'Vídeo con IA generativa', 'Sitios web', 'Redes sociales', 'Fotografía'],
+    servicos: ['Edición de vídeo', 'Direct response', 'Motion design y VFX', 'Color grading', 'Dirección de arte', 'Vídeo con IA generativa', 'Sitios web', 'Redes sociales', 'Fotografía'],
     ferramentas: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Canva', 'IA generativa (Higgsfield)'],
     bio: [
       'Soy editor de vídeo, motion designer y director de arte en São Paulo, Brasil.',
       'Fundé WhyNot Visuals, una empresa de audiovisual y marketing para negocios, y soy director de arte de WhyNot Records, sello y productora de videoclips de trap.',
       'Desde hace 4 años edito contenido long-form para YouTube y talking head, con dirección creativa junto a guionistas.',
+      'Hoy también hago creatividades de direct response en inglés para EE. UU.: VSL, UGC y avatar de IA.',
     ],
     manifesto: ['Una agencia entera cabe en una sala de edición.', 'La mía.'],
     mensagemWhatsapp: '¡Hola, Paulo! Vi tu portafolio y quiero hablar sobre un proyecto.',
     rotulos: { whatsapp: 'WhatsApp', email: 'Correo', linkedin: 'LinkedIn', instagram: 'Instagram de WhyNot', portfolio: 'Portafolio' },
     experiencias: {
+      Freelance: { cargo: 'Editor de creatividades de direct response', periodo: 'nov. 2026 a hoy' },
       'OHC Motors': { cargo: 'Director de Arte y Marketing', periodo: 'jul. 2026 a la actualidad' },
       'Uwuant (DDPAI Brasil)': {
         cargo: 'Influencer Digital Sénior',
@@ -106,16 +110,22 @@ export const perfilEm: Record<Traduzido, TraducaoPerfil> = {
     },
   },
   zh: {
-    disponibilidade: '可接受远程工作和项目合作。',
+    disponibilidade: '我为广告主制作广告素材，也欢迎视频剪辑师或动态设计师的职位，圣保罗或远程均可。',
     funcaoCurta: '剪辑 · 动态设计 · 艺术指导',
     cidade: '巴西圣保罗',
-    servicos: ['视频剪辑', '动态设计与视觉特效', '调色', '艺术指导', '生成式 AI 视频', '网站', '社交媒体', '摄影'],
+    servicos: ['视频剪辑', '直接响应广告', '动态设计与视觉特效', '调色', '艺术指导', '生成式 AI 视频', '网站', '社交媒体', '摄影'],
     ferramentas: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Canva', '生成式 AI（Higgsfield）'],
-    bio: ['我是巴西圣保罗的视频剪辑师、动态设计师和艺术总监。', '我创办了 WhyNot Visuals，为企业提供视听制作和营销服务；同时担任 WhyNot Records 的艺术总监，这是一家专注于说唱（trap）MV 的厂牌和制作公司。', '四年来，我为 YouTube 剪辑长视频和口播内容，并与编剧一起负责创意方向。'],
+    bio: [
+      '我是巴西圣保罗的视频剪辑师、动态设计师和艺术总监。',
+      '我创办了 WhyNot Visuals，为企业提供视听制作和营销服务；同时担任 WhyNot Records 的艺术总监，这是一家专注于说唱（trap）MV 的厂牌和制作公司。',
+      '四年来，我为 YouTube 剪辑长视频和口播内容，并与编剧一起负责创意方向。',
+      '现在我也为美国市场制作英文直接响应广告素材：VSL、UGC 和 AI 虚拟形象。',
+    ],
     manifesto: ['一整家营销公司，装得进一间剪辑室。', '我的这间。'],
     mensagemWhatsapp: '你好，Paulo！我看了你的作品集，想和你聊一个项目。',
     rotulos: { whatsapp: 'WhatsApp', email: '电子邮件', linkedin: 'LinkedIn', instagram: 'WhyNot 的 Instagram', portfolio: '作品集' },
     experiencias: {
+      Freelance: { cargo: '直接响应广告素材剪辑师', periodo: '2026 年 11 月至今' },
       'OHC Motors': { cargo: '艺术与营销总监', periodo: '2026.7 至今' },
       'Uwuant (DDPAI Brasil)': {
         cargo: '资深数字达人（Influencer）',
@@ -241,6 +251,15 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       funcao: 'Generative AI production and editing',
       texto: { contexto: 'UGC-style videos: characters present natural ingredients.', oQueFiz: 'I created the videos with generative AI and edited them.' },
       creditos: [{ rotulo: 'Format', valor: 'Vertical UGC videos' }],
+    },
+    'criativos-direct-response': {
+      titulo: 'Direct response creatives',
+      funcao: 'VSL and UGC with AI avatars',
+      texto: { contexto: 'English-language sales creatives for the US market, with AI-made avatars.', oQueFiz: 'I generated the AI voice, the avatar and the lip sync, and edited in Premiere with hard cuts at the end of each sentence.' },
+      creditos: [
+        { rotulo: 'Format', valor: 'Vertical English-language ads for the US market' },
+        { rotulo: 'My role', valor: 'AI voice, avatar, lip sync and editing' },
+      ],
     },
     'site-ohc-motors': {
       titulo: 'OHC Motors website',
@@ -536,6 +555,15 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       texto: { contexto: 'Vídeos en formato UGC: personajes presentan ingredientes naturales.', oQueFiz: 'Creé los vídeos con IA generativa y los edité.' },
       creditos: [{ rotulo: 'Formato', valor: 'Vídeos verticales UGC' }],
     },
+    'criativos-direct-response': {
+      titulo: 'Creatividades de direct response',
+      funcao: 'VSL y UGC con avatar de IA',
+      texto: { contexto: 'Creatividades de venta en inglés para el mercado estadounidense, con avatar hecho con IA.', oQueFiz: 'Generé la voz con IA, el avatar y el lip sync, y edité en Premiere con corte seco al final de la frase.' },
+      creditos: [
+        { rotulo: 'Formato', valor: 'Anuncios verticales en inglés para el mercado estadounidense' },
+        { rotulo: 'Mi rol', valor: 'Voz con IA, avatar, lip sync y edición' },
+      ],
+    },
     'site-ohc-motors': {
       titulo: 'Sitio web de OHC Motors',
       cliente: 'OHC Motors',
@@ -830,6 +858,15 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       texto: { contexto: 'UGC 风格的视频：由角色介绍天然食材。', oQueFiz: '我用生成式 AI 制作了这些视频并完成剪辑。' },
       creditos: [{ rotulo: '形式', valor: '竖版 UGC 视频' }],
     },
+    'criativos-direct-response': {
+      titulo: '直接响应广告素材',
+      funcao: 'AI 虚拟形象的 VSL 和 UGC',
+      texto: { contexto: '为美国市场制作的英文销售素材，使用 AI 制作的虚拟形象。', oQueFiz: '我用 AI 生成配音、虚拟形象和对口型，并在 Premiere 中剪辑，句末硬切。' },
+      creditos: [
+        { rotulo: '格式', valor: '面向美国市场的英文竖屏广告' },
+        { rotulo: '我的职责', valor: 'AI 配音、虚拟形象、对口型和剪辑' },
+      ],
+    },
     'site-ohc-motors': {
       titulo: 'OHC Motors 网站',
       cliente: 'OHC Motors',
@@ -1048,6 +1085,17 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
       descricao: 'Videos made with generative AI: UGC, ads and illustrated stories. Every piece made with AI is labeled as such.',
       texto: ['I create videos with generative AI: UGC, ads and illustrated stories, edited at the end.', 'I use tools like Higgsfield. Every piece made with AI is shown here with the "Made with AI" label.'],
     },
+    'direct-response': {
+      nome: 'Direct response',
+      titulo: 'Direct response creatives',
+      tituloSeo: 'Direct response creatives: VSL, UGC and AI avatars',
+      descricao: 'English-language sales creatives for the US market: VSLs, UGC and AI avatar ads, in variation batches. Paulo Rabelo, São Paulo.',
+      texto: [
+        'I make English-language sales creatives for the US market, with VSLs, UGC and AI-made avatars.',
+        'I generate the AI voice, the avatar and the lip sync, and I edit with hard cuts at the end of each sentence, split screen and floating avatar.',
+        'I build variation batches (new hook, visual hook, another avatar, stacked hooks) to find which version holds attention and sells best.',
+      ],
+    },
     'criacao-de-sites': {
       nome: 'Websites',
       titulo: 'Custom websites',
@@ -1113,6 +1161,17 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
       descricao: 'Vídeos creados con IA generativa: UGC, anuncios e historias ilustradas. Todo trabajo hecho con IA aparece identificado.',
       texto: ['Creo vídeos con IA generativa: UGC, anuncios e historias ilustradas, con edición al final.', 'Uso herramientas como Higgsfield. Todo trabajo hecho con IA aparece aquí con la etiqueta "Hecho con IA".'],
     },
+    'direct-response': {
+      nome: 'Direct response',
+      titulo: 'Creatividades de direct response',
+      tituloSeo: 'Creatividades de direct response: VSL, UGC y avatar de IA',
+      descricao: 'Creatividades de venta en inglés para el mercado estadounidense: VSL, UGC y anuncios con avatar de IA, en tandas de variaciones. Paulo Rabelo.',
+      texto: [
+        'Hago creatividades de venta en inglés para el mercado estadounidense, con VSL, UGC y avatar hecho con IA.',
+        'Genero la voz con IA, el avatar y el lip sync, y edito con corte seco al final de la frase, pantalla dividida y avatar flotante.',
+        'Armo tandas de variaciones (hook nuevo, hook visual, otro avatar, hooks apilados) para descubrir qué versión retiene y vende más.',
+      ],
+    },
     'criacao-de-sites': {
       nome: 'Sitios web',
       titulo: 'Sitios web a medida',
@@ -1177,6 +1236,13 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
       tituloSeo: '生成式 AI 视频：UGC、广告和故事',
       descricao: '用生成式 AI 制作的视频：UGC、广告和插画故事。所有 AI 制作的作品都会明确标注。',
       texto: ['我用生成式 AI 制作视频：UGC、广告和插画故事，最后再进行剪辑。', '我使用 Higgsfield 等工具。所有 AI 制作的作品在这里都带有“AI 制作”标签。'],
+    },
+    'direct-response': {
+      nome: '直接响应',
+      titulo: '直接响应广告素材',
+      tituloSeo: '直接响应广告素材：VSL、UGC 和 AI 虚拟形象',
+      descricao: '为美国市场制作的英文销售素材：VSL、UGC 和 AI 虚拟形象广告，按多版本批量测试。Paulo Rabelo，圣保罗。',
+      texto: ['我为美国市场制作英文销售素材，包括 VSL、UGC 和 AI 制作的虚拟形象。', '我用 AI 生成配音、虚拟形象和对口型，剪辑时句末硬切，并使用分屏和悬浮虚拟形象。', '我会做多版本测试（新开场钩子、视觉钩子、换虚拟形象、叠加钩子），找出最能留住观众、卖得最好的版本。'],
     },
     'criacao-de-sites': {
       nome: '网站',

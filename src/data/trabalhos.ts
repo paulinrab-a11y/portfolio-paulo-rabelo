@@ -231,6 +231,25 @@ export const trabalhos: Trabalho[] = [
     },
   },
   {
+    slug: 'criativos-direct-response',
+    titulo: 'Criativos de direct response',
+    funcao: 'VSL e UGC com avatar de IA',
+    categorias: ['ia', 'social'],
+    trilha: 'V3',
+    abas: ['video', 'marketing'],
+    feitoComIA: true,
+    midia: 'direct-response-1',
+    midiasExtras: ['direct-response-2', 'direct-response-3'],
+    creditos: [
+      { rotulo: 'Formato', valor: 'Anúncios verticais em inglês para o mercado americano' },
+      { rotulo: 'Minha função', valor: 'Voz com IA, avatar, lip sync e edição' },
+    ],
+    texto: {
+      contexto: 'Criativos de venda em inglês para o mercado americano, com avatar feito com IA.',
+      oQueFiz: 'Gerei a voz com IA, o avatar e o lip sync, e editei no Premiere com corte seco no fim da frase.',
+    },
+  },
+  {
     slug: 'site-ohc-motors',
     titulo: 'Site OHC Motors',
     cliente: 'OHC Motors',

@@ -7,6 +7,7 @@ const rotas = [
   '/trabalhos/podcast-opiniao-segura-laad',
   '/trabalhos/hora-bolas-club',
   '/servicos/editor-de-video',
+  '/servicos/direct-response',
   '/sobre',
   '/cv',
   '/trabalhos/video',
