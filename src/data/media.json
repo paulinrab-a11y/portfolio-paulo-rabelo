@@ -1339,5 +1339,86 @@
       }
     ],
     "source": "Jarvis/docs/capturas/jarvis-tela.png (captura do app, sessões de teste)"
+  },
+  "direct-response-1": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/direct-response-1/poster.avif",
+      "jpg": "/media/direct-response-1/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/direct-response-1/preview.mp4",
+      "webm": "/media/direct-response-1/preview.webm",
+      "duration": 7,
+      "in": "00:00:08:00",
+      "out": "00:00:15:00"
+    },
+    "full": {
+      "mp4": "/media/direct-response-1/full.mp4",
+      "duration": 60,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:01:00:00"
+    },
+    "images": [],
+    "source": "Criativo de direct response 1 (render do Paulo)"
+  },
+  "direct-response-2": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/direct-response-2/poster.avif",
+      "jpg": "/media/direct-response-2/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/direct-response-2/preview.mp4",
+      "webm": "/media/direct-response-2/preview.webm",
+      "duration": 7,
+      "in": "00:00:08:00",
+      "out": "00:00:15:00"
+    },
+    "full": {
+      "mp4": "/media/direct-response-2/full.mp4",
+      "duration": 60,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:01:00:00"
+    },
+    "images": [],
+    "source": "Criativo de direct response 2 (render do Paulo)"
+  },
+  "direct-response-3": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/direct-response-3/poster.avif",
+      "jpg": "/media/direct-response-3/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/direct-response-3/preview.mp4",
+      "webm": "/media/direct-response-3/preview.webm",
+      "duration": 7,
+      "in": "00:00:08:00",
+      "out": "00:00:15:00"
+    },
+    "full": {
+      "mp4": "/media/direct-response-3/full.mp4",
+      "duration": 60,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:01:00:00"
+    },
+    "images": [],
+    "source": "Criativo de direct response 3 (render do Paulo)"
   }
 }

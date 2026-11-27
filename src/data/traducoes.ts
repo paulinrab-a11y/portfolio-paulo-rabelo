@@ -252,6 +252,15 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       texto: { contexto: 'UGC-style videos: characters present natural ingredients.', oQueFiz: 'I created the videos with generative AI and edited them.' },
       creditos: [{ rotulo: 'Format', valor: 'Vertical UGC videos' }],
     },
+    'criativos-direct-response': {
+      titulo: 'Direct response creatives',
+      funcao: 'VSL and UGC with AI avatars',
+      texto: { contexto: 'English-language sales creatives for the US market, with AI-made avatars.', oQueFiz: 'I generated the AI voice, the avatar and the lip sync, and edited in Premiere with hard cuts at the end of each sentence.' },
+      creditos: [
+        { rotulo: 'Format', valor: 'Vertical English-language ads for the US market' },
+        { rotulo: 'My role', valor: 'AI voice, avatar, lip sync and editing' },
+      ],
+    },
     'site-ohc-motors': {
       titulo: 'OHC Motors website',
       cliente: 'OHC Motors',
@@ -546,6 +555,15 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       texto: { contexto: 'Vídeos en formato UGC: personajes presentan ingredientes naturales.', oQueFiz: 'Creé los vídeos con IA generativa y los edité.' },
       creditos: [{ rotulo: 'Formato', valor: 'Vídeos verticales UGC' }],
     },
+    'criativos-direct-response': {
+      titulo: 'Creatividades de direct response',
+      funcao: 'VSL y UGC con avatar de IA',
+      texto: { contexto: 'Creatividades de venta en inglés para el mercado estadounidense, con avatar hecho con IA.', oQueFiz: 'Generé la voz con IA, el avatar y el lip sync, y edité en Premiere con corte seco al final de la frase.' },
+      creditos: [
+        { rotulo: 'Formato', valor: 'Anuncios verticales en inglés para el mercado estadounidense' },
+        { rotulo: 'Mi rol', valor: 'Voz con IA, avatar, lip sync y edición' },
+      ],
+    },
     'site-ohc-motors': {
       titulo: 'Sitio web de OHC Motors',
       cliente: 'OHC Motors',
@@ -839,6 +857,15 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       funcao: '生成式 AI 制作和剪辑',
       texto: { contexto: 'UGC 风格的视频：由角色介绍天然食材。', oQueFiz: '我用生成式 AI 制作了这些视频并完成剪辑。' },
       creditos: [{ rotulo: '形式', valor: '竖版 UGC 视频' }],
+    },
+    'criativos-direct-response': {
+      titulo: '直接响应广告素材',
+      funcao: 'AI 虚拟形象的 VSL 和 UGC',
+      texto: { contexto: '为美国市场制作的英文销售素材，使用 AI 制作的虚拟形象。', oQueFiz: '我用 AI 生成配音、虚拟形象和对口型，并在 Premiere 中剪辑，句末硬切。' },
+      creditos: [
+        { rotulo: '格式', valor: '面向美国市场的英文竖屏广告' },
+        { rotulo: '我的职责', valor: 'AI 配音、虚拟形象、对口型和剪辑' },
+      ],
     },
     'site-ohc-motors': {
       titulo: 'OHC Motors 网站',
