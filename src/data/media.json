@@ -1238,6 +1238,33 @@
     "images": [],
     "source": "render/hora-bolas-reels_v2_AE.mp4"
   },
+  "fashion-film-the-invisible-force": {
+    "orientation": "horizontal",
+    "width": 960,
+    "height": 540,
+    "poster": {
+      "avif": "/media/fashion-film-the-invisible-force/poster.avif",
+      "jpg": "/media/fashion-film-the-invisible-force/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/fashion-film-the-invisible-force/preview.mp4",
+      "webm": "/media/fashion-film-the-invisible-force/preview.webm",
+      "duration": 7,
+      "in": "00:00:08:00",
+      "out": "00:00:15:00"
+    },
+    "full": {
+      "mp4": "/media/fashion-film-the-invisible-force/full.mp4",
+      "duration": 105.04,
+      "width": 1280,
+      "height": 720,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:01:45:01"
+    },
+    "images": [],
+    "source": "render/final/the_invisible_force_final_UHD_ProRes422HQ.mov"
+  },
   "clipe-sopranos": {
     "orientation": "horizontal",
     "width": 960,

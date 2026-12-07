@@ -26,6 +26,11 @@ O Paulo não vai enviar mais dados: o site fica como está.
 - Créditos sem ano e sem ferramentas por trabalho.
 - Único resultado numérico: 300 mil de alcance mensal no Hora Bolas.
 
+## Decidido em 07/12/2026 (fashion film The Invisible Force)
+
+- Coleção SEJI | セジ. O Paulo filmou os dois dias de gravação.
+- O vídeo do site leva a música "Desafío" (Arca), sem licença de sincronização: decisão do Paulo, ciente do risco de pedido de remoção.
+
 ## Em aberto
 
 1. Domínio próprio: paulinrab.com.br (comprado em 07/10/2026). Na Vercel, o domínio e o www estão no projeto e o www redireciona para paulinrab.com.br. O endereço portfolio-paulo-rabelo.vercel.app redireciona para o domínio (vercel.json). Produção usa NEXT_PUBLIC_SITE_URL=https://paulinrab.com.br. Depois: enviar https://paulinrab.com.br/sitemap.xml no Google Search Console.

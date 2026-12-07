@@ -147,6 +147,20 @@ export const perfilEm: Record<Traduzido, TraducaoPerfil> = {
 
 export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = {
   en: {
+    'fashion-film-the-invisible-force': {
+      titulo: 'The Invisible Force fashion film',
+      funcao: 'Filming, editing, color and sound',
+      texto: {
+        contexto: 'A fashion film for the SEJI collection, in four acts: origin, memory, connection and permanence. Shot over two days in Paranapiacaba, with one model and fog.',
+        oQueFiz: 'I filmed both days of the shoot and edited it in DaVinci Resolve. I chose the takes that focus on the clothes and cut to the bars of the music. The color uses my own LUT, Dehancer and per-shot stabilization. I made the titles and the sound design.',
+      },
+      creditos: [
+        { rotulo: 'Collection', valor: 'SEJI | セジ' },
+        { rotulo: 'Format', valor: 'Fashion film, 1 min 45 s' },
+        { rotulo: 'Location', valor: 'Paranapiacaba, SP, Brazil' },
+        { rotulo: 'My role', valor: 'Filming, editing, color, titles and sound design' },
+      ],
+    },
     'clipe-santxx-azam-mc': {
       titulo: 'Santxx and Azam MC music video',
       cliente: 'Santxx and Azam MC',
@@ -450,6 +464,20 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     },
   },
   es: {
+    'fashion-film-the-invisible-force': {
+      titulo: 'Fashion film The Invisible Force',
+      funcao: 'Rodaje, edición, color y sonido',
+      texto: {
+        contexto: 'Fashion film de la colección SEJI, en cuatro actos: origen, memoria, conexión y permanencia. Rodado en dos días en Paranapiacaba, con una modelo y niebla.',
+        oQueFiz: 'Filmé los dos días de rodaje y lo edité en DaVinci Resolve. Elegí las tomas centradas en la ropa y corté al compás de la música. El color lleva una LUT propia, Dehancer y estabilización plano a plano. Hice los títulos y el diseño sonoro.',
+      },
+      creditos: [
+        { rotulo: 'Colección', valor: 'SEJI | セジ' },
+        { rotulo: 'Formato', valor: 'Fashion film, 1 min 45 s' },
+        { rotulo: 'Locación', valor: 'Paranapiacaba, SP, Brasil' },
+        { rotulo: 'Mi rol', valor: 'Rodaje, edición, color, títulos y diseño sonoro' },
+      ],
+    },
     'clipe-santxx-azam-mc': {
       titulo: 'Videoclip de Santxx y Azam MC',
       cliente: 'Santxx y Azam MC',
@@ -753,6 +781,20 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     },
   },
   zh: {
+    'fashion-film-the-invisible-force': {
+      titulo: 'The Invisible Force 时装短片',
+      funcao: '拍摄、剪辑、调色与声音',
+      texto: {
+        contexto: 'SEJI 系列的时装短片，分为四幕：起源、记忆、连接与永恒。在巴西 Paranapiacaba 拍摄了两天，一位模特，还有雾。',
+        oQueFiz: '两天的拍摄都由我掌镜，并用 DaVinci Resolve 剪辑。我挑选了聚焦服装的镜头，按音乐的小节剪辑。调色用了我自己的 LUT、Dehancer 和逐镜头稳定。标题和声音设计也由我完成。',
+      },
+      creditos: [
+        { rotulo: '系列', valor: 'SEJI | セジ' },
+        { rotulo: '格式', valor: '时装短片，1 分 45 秒' },
+        { rotulo: '拍摄地', valor: '巴西圣保罗州 Paranapiacaba' },
+        { rotulo: '我的职责', valor: '拍摄、剪辑、调色、标题和声音设计' },
+      ],
+    },
     'clipe-santxx-azam-mc': {
       titulo: 'Santxx 与 Azam MC MV',
       cliente: 'Santxx 与 Azam MC',

@@ -61,6 +61,25 @@ export interface Trabalho {
 
 export const trabalhos: Trabalho[] = [
   {
+    slug: 'fashion-film-the-invisible-force',
+    titulo: 'Fashion film The Invisible Force',
+    funcao: 'Filmagem, edição, cor e som',
+    categorias: ['edicao', 'cor', 'motion'],
+    trilha: 'V1',
+    abas: ['video'],
+    midia: 'fashion-film-the-invisible-force',
+    creditos: [
+      { rotulo: 'Coleção', valor: 'SEJI | セジ' },
+      { rotulo: 'Formato', valor: 'Fashion film, 1 min 45 s' },
+      { rotulo: 'Locação', valor: 'Paranapiacaba, SP' },
+      { rotulo: 'Minha função', valor: 'Filmagem, edição, cor, títulos e desenho de som' },
+    ],
+    texto: {
+      contexto: 'Fashion film da coleção SEJI, em quatro atos: origem, memória, conexão e permanência. Gravado em dois dias em Paranapiacaba, com uma modelo e neblina.',
+      oQueFiz: 'Filmei os dois dias de gravação e editei no DaVinci Resolve. Escolhi os takes com foco nas roupas e cortei no compasso da música. A cor tem LUT própria, Dehancer e estabilização plano a plano. Fiz os títulos e o desenho de som.',
+    },
+  },
+  {
     slug: 'clipe-santxx-azam-mc',
     titulo: 'Clipe Santxx e Azam MC',
     cliente: 'Santxx e Azam MC',
