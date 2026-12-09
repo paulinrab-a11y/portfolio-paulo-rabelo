@@ -241,6 +241,41 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
         { rotulo: 'My role', valor: 'Motion design and beat-synced editing' },
       ],
     },
+    'campanhas-hora-bolas': {
+      titulo: 'Hora Bolas campaigns',
+      cliente: 'Hora Bolas Club',
+      funcao: 'Motion design and editing',
+      texto: {
+        contexto: 'Campaign Reels for Hora Bolas Club in Lavras (MG): New Year\'s Eve with live music, the end-of-year party, the birthdays of the month and the "it is not therapy, but it is therapeutic" piece.',
+        oQueFiz: 'I did the motion and the edit of each piece, with animated type, cards and the call to book through DMs.',
+      },
+      creditos: [
+        { rotulo: 'Client', valor: 'Hora Bolas Club, Lavras (MG)' },
+        { rotulo: 'Format', valor: 'Vertical Reels' },
+        { rotulo: 'Pieces', valor: 'New Year\'s Eve 2027, end-of-year party, birthdays of the month and "not therapy"' },
+      ],
+    },
+    'agenda-aberta': {
+      titulo: 'Booking open',
+      funcao: 'Editing and motion',
+      texto: {
+        contexto: 'A showcase of the music videos I shot, edited, colored and did VFX for, to open bookings for new videos.',
+        oQueFiz: 'I put the showcase together with moments from Coyote, Krueger, Tony Soprano, 300 por Hora, Rockstar and Forza, plus the WHYNOT LAB and Hora Bolas motion.',
+      },
+      creditos: [
+        { rotulo: 'Format', valor: 'Vertical Reel' },
+        { rotulo: 'Music', valor: 'Nikki Sixx (Azam, DJ Beco)' },
+      ],
+    },
+    'live-gta6': {
+      titulo: 'GTA 6 livestream',
+      funcao: 'Hosting, livestream and clips',
+      texto: {
+        contexto: 'A live marathon on the GTA 6 launch, playing on Xbox Series S.',
+        oQueFiz: 'I hosted the livestream and edited the long video with chapters, the main short, the compilations and the TikToks.',
+      },
+      creditos: [{ rotulo: 'Format', valor: 'Livestream, long video, short and compilations' }],
+    },
     'podcast-opiniao-segura-laad': {
       titulo: 'Opinião Segura at LAAD',
       cliente: 'Podcast Opinião Segura',
@@ -296,6 +331,18 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       creditos: [
         { rotulo: 'Brand', valor: 'WhyNot Visuals' },
         { rotulo: 'Format', valor: 'Vertical reel' },
+      ],
+    },
+    'site-whynot': {
+      titulo: 'WHYNOT website',
+      funcao: 'Design and build',
+      texto: {
+        contexto: 'Website for WHYNOT LAB and WHYNOT DJ, with version downloads and the news of each beta.',
+        oQueFiz: 'I designed and built the website, with direct downloads, a page for each app and the news of each version.',
+      },
+      creditos: [
+        { rotulo: 'Brand', valor: 'WHYNOT LAB and WHYNOT DJ' },
+        { rotulo: 'My role', valor: 'Website design and build' },
       ],
     },
     'site-passem-a-respeitar': {
@@ -416,7 +463,10 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-whynot-lab': {
       titulo: 'WHYNOT LAB',
       funcao: 'Building a DAW',
-      texto: { contexto: 'A DAW for producing trap and original music, with its own visual identity.', oQueFiz: 'I built the DAW: channel rack, piano roll, playlist, mixer, VST3 plugins and export to MP3, MIDI and stems. It also has an MCP bridge that lets an AI operate the app.' },
+      texto: {
+        contexto: 'A DAW for producing trap and original music, with its own visual identity.',
+        oQueFiz: 'I built the DAW: channel rack, piano roll, playlist, mixer, VST3 plugins, AI stem separation, automatic updates and export to MP3, MIDI and stems. The betas come out on the WHYNOT website as a free download.',
+      },
       creditos: [
         { rotulo: 'Platform', valor: 'Windows' },
         { rotulo: 'Built with', valor: 'C++, JUCE and Tracktion Engine' },
@@ -426,7 +476,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-whynot-dj': {
       titulo: 'WHYNOT DJ',
       funcao: 'Building a DJ app',
-      texto: { contexto: 'A DJ app with the WHYNOT LAB look.', oQueFiz: 'I built the app: two decks with BPM and beat grid detected when a track loads, sync, keylock, 8 hot cues per deck, loops, tempo-synced effects, an 8-pad sampler and MIDI controller support with a learn mode.' },
+      texto: { contexto: 'A DJ app with the WHYNOT LAB look.', oQueFiz: 'I built the app: two decks with a three-band waveform, BPM and key detected on load, sync, keylock, AUTO DJ, rekordbox export, an 8-pad sampler and MIDI controller support. It is downloadable from the WHYNOT website.' },
       creditos: [
         { rotulo: 'Platform', valor: 'Windows' },
         { rotulo: 'Built with', valor: 'C++ and JUCE' },
@@ -558,6 +608,41 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
         { rotulo: 'Mi rol', valor: 'Motion design y edición al beat' },
       ],
     },
+    'campanhas-hora-bolas': {
+      titulo: 'Campañas de Hora Bolas',
+      cliente: 'Hora Bolas Club',
+      funcao: 'Motion design y edición',
+      texto: {
+        contexto: 'Reels de campaña para Hora Bolas Club, en Lavras (MG): la Nochevieja con música en vivo, la fiesta de fin de año, los cumpleaños del mes y la pieza "no es terapia, pero es terapéutico".',
+        oQueFiz: 'Hice el motion y la edición de cada pieza, con tipografía animada, tarjetas y la llamada para reservar por mensaje directo.',
+      },
+      creditos: [
+        { rotulo: 'Cliente', valor: 'Hora Bolas Club, Lavras (MG)' },
+        { rotulo: 'Formato', valor: 'Reels verticales' },
+        { rotulo: 'Piezas', valor: 'Nochevieja 2027, fiesta de fin de año, cumpleaños del mes y "no es terapia"' },
+      ],
+    },
+    'agenda-aberta': {
+      titulo: 'Agenda abierta',
+      funcao: 'Edición y motion',
+      texto: {
+        contexto: 'Vitrina de los videoclips que grabé, edité, coloreé y a los que hice VFX, para abrir la agenda de clips.',
+        oQueFiz: 'Armé la vitrina con fragmentos de Coyote, Krueger, Tony Soprano, 300 por Hora, Rockstar y Forza, con el motion de WHYNOT LAB y de Hora Bolas.',
+      },
+      creditos: [
+        { rotulo: 'Formato', valor: 'Reel vertical' },
+        { rotulo: 'Música', valor: 'Nikki Sixx (Azam, DJ Beco)' },
+      ],
+    },
+    'live-gta6': {
+      titulo: 'Directo de GTA 6',
+      funcao: 'Presentación, directo y clips',
+      texto: {
+        contexto: 'Maratón en directo en el lanzamiento de GTA 6, jugando en Xbox Series S.',
+        oQueFiz: 'Presenté el directo y edité el vídeo largo con capítulos, el short principal, los recopilatorios y los TikToks.',
+      },
+      creditos: [{ rotulo: 'Formato', valor: 'Directo, vídeo largo, short y recopilatorios' }],
+    },
     'podcast-opiniao-segura-laad': {
       titulo: 'Opinião Segura en LAAD',
       cliente: 'Podcast Opinião Segura',
@@ -613,6 +698,18 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       creditos: [
         { rotulo: 'Marca', valor: 'WhyNot Visuals' },
         { rotulo: 'Formato', valor: 'Reel vertical' },
+      ],
+    },
+    'site-whynot': {
+      titulo: 'Sitio web de WHYNOT',
+      funcao: 'Diseño e implementación',
+      texto: {
+        contexto: 'Sitio web de WHYNOT LAB y WHYNOT DJ, con la descarga de las versiones y las novedades de cada beta.',
+        oQueFiz: 'Diseñé e implementé el sitio, con descarga directa, una página para cada app y las novedades de cada versión.',
+      },
+      creditos: [
+        { rotulo: 'Marca', valor: 'WHYNOT LAB y WHYNOT DJ' },
+        { rotulo: 'Mi rol', valor: 'Diseño e implementación del sitio' },
       ],
     },
     'site-passem-a-respeitar': {
@@ -733,7 +830,10 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-whynot-lab': {
       titulo: 'WHYNOT LAB',
       funcao: 'Creación de una DAW',
-      texto: { contexto: 'DAW para producir trap y música propia, con identidad visual propia.', oQueFiz: 'Creé la DAW: channel rack, piano roll, playlist, mezclador, plugins VST3 y exportación a MP3, MIDI y stems. También tiene un puente MCP que permite que una IA maneje la app.' },
+      texto: {
+        contexto: 'DAW para producir trap y música propia, con identidad visual propia.',
+        oQueFiz: 'Creé la DAW: channel rack, piano roll, playlist, mezclador, plugins VST3, separación de stems con IA, actualización automática y exportación a MP3, MIDI y stems. Las betas salen en el sitio de WHYNOT con descarga gratuita.',
+      },
       creditos: [
         { rotulo: 'Plataforma', valor: 'Windows' },
         { rotulo: 'Hecha con', valor: 'C++, JUCE y Tracktion Engine' },
@@ -743,7 +843,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-whynot-dj': {
       titulo: 'WHYNOT DJ',
       funcao: 'Creación de una app de DJ',
-      texto: { contexto: 'App de DJ con el estilo visual de WHYNOT LAB.', oQueFiz: 'Creé la app: dos decks con BPM y rejilla de beats detectados al abrir el tema, sync, keylock, 8 hot cues por deck, loops, efectos al tempo del tema, sampler de 8 pads y controladora MIDI con modo aprender.' },
+      texto: { contexto: 'App de DJ con el estilo visual de WHYNOT LAB.', oQueFiz: 'Creé la app: dos decks con onda en tres bandas, BPM y tono detectados al abrir el tema, sync, keylock, AUTO DJ, exportación a rekordbox, sampler de 8 pads y controladora MIDI. Se descarga en el sitio de WHYNOT.' },
       creditos: [
         { rotulo: 'Plataforma', valor: 'Windows' },
         { rotulo: 'Hecha con', valor: 'C++ y JUCE' },
@@ -875,6 +975,41 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
         { rotulo: '我的职责', valor: '动态设计和卡点剪辑' },
       ],
     },
+    'campanhas-hora-bolas': {
+      titulo: 'Hora Bolas 推广系列',
+      cliente: 'Hora Bolas Club',
+      funcao: '动态设计与剪辑',
+      texto: {
+        contexto: '为位于拉夫拉斯（米纳斯吉拉斯州）的 Hora Bolas Club 制作的推广 Reels：有现场音乐的跨年夜、年终聚会、当月寿星，以及“不是治疗，但很治愈”这支。',
+        oQueFiz: '我负责每支作品的动态设计和剪辑，包括动态文字、卡片和私信订位的引导。',
+      },
+      creditos: [
+        { rotulo: '客户', valor: 'Hora Bolas Club，拉夫拉斯（米纳斯吉拉斯州）' },
+        { rotulo: '格式', valor: '竖屏 Reels' },
+        { rotulo: '作品', valor: '2027 跨年夜、年终聚会、当月寿星和“不是治疗”' },
+      ],
+    },
+    'agenda-aberta': {
+      titulo: '档期开放',
+      funcao: '剪辑与动态设计',
+      texto: {
+        contexto: '展示我拍摄、剪辑、调色并制作特效的音乐录影带，用来开放新的拍摄档期。',
+        oQueFiz: '我用 Coyote、Krueger、Tony Soprano、300 por Hora、Rockstar 和 Forza 的片段，加上 WHYNOT LAB 和 Hora Bolas 的动态设计，剪成这支作品集。',
+      },
+      creditos: [
+        { rotulo: '格式', valor: '竖屏 Reel' },
+        { rotulo: '音乐', valor: 'Nikki Sixx（Azam、DJ Beco）' },
+      ],
+    },
+    'live-gta6': {
+      titulo: 'GTA 6 直播',
+      funcao: '主持、直播与剪辑',
+      texto: {
+        contexto: '在 GTA 6 发售时进行的马拉松直播，用 Xbox Series S 游玩。',
+        oQueFiz: '我主持了直播，并剪辑了带章节的长视频、主短视频、合集和 TikTok。',
+      },
+      creditos: [{ rotulo: '格式', valor: '直播、长视频、短视频和合集' }],
+    },
     'podcast-opiniao-segura-laad': {
       titulo: 'Opinião Segura 播客 LAAD 特辑',
       cliente: 'Podcast Opinião Segura',
@@ -930,6 +1065,18 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       creditos: [
         { rotulo: '品牌', valor: 'WhyNot Visuals' },
         { rotulo: '形式', valor: '竖版短片' },
+      ],
+    },
+    'site-whynot': {
+      titulo: 'WHYNOT 网站',
+      funcao: '设计与开发',
+      texto: {
+        contexto: 'WHYNOT LAB 和 WHYNOT DJ 的网站，提供各版本下载和每个测试版的更新内容。',
+        oQueFiz: '我设计并开发了这个网站，包括直接下载、每个应用的页面和每个版本的更新内容。',
+      },
+      creditos: [
+        { rotulo: '品牌', valor: 'WHYNOT LAB 和 WHYNOT DJ' },
+        { rotulo: '我的职责', valor: '网站设计与开发' },
       ],
     },
     'site-passem-a-respeitar': {
@@ -1050,7 +1197,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-whynot-lab': {
       titulo: 'WHYNOT LAB',
       funcao: '开发一款 DAW',
-      texto: { contexto: '用于制作 trap 和原创音乐的 DAW，拥有自己的视觉风格。', oQueFiz: '我开发了这款 DAW：channel rack、钢琴卷帘、播放列表、混音台、VST3 插件，以及导出 MP3、MIDI 和分轨。它还有一个 MCP 桥接，让 AI 可以操作这个应用。' },
+      texto: { contexto: '用于制作 trap 和原创音乐的 DAW，拥有自己的视觉风格。', oQueFiz: '我开发了这款 DAW：channel rack、钢琴卷帘、播放列表、混音台、VST3 插件、AI 分轨、自动更新，以及导出 MP3、MIDI 和分轨。测试版在 WHYNOT 网站上免费下载。' },
       creditos: [
         { rotulo: '平台', valor: 'Windows' },
         { rotulo: '开发工具', valor: 'C++、JUCE 和 Tracktion Engine' },
@@ -1060,7 +1207,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-whynot-dj': {
       titulo: 'WHYNOT DJ',
       funcao: '开发一款 DJ 应用',
-      texto: { contexto: '采用 WHYNOT LAB 视觉风格的 DJ 应用。', oQueFiz: '我开发了这个应用：两个唱盘，载入歌曲时自动检测 BPM 和节拍网格，同步、调性锁定、每个唱盘 8 个热点、循环、跟随节拍的效果、8 格采样器，以及带学习模式的 MIDI 控制器支持。' },
+      texto: { contexto: '采用 WHYNOT LAB 视觉风格的 DJ 应用。', oQueFiz: '我开发了这个应用：两个唱盘，三频波形，载入歌曲时自动检测 BPM 和调性，同步、调性锁定、AUTO DJ、导出到 rekordbox、8 格采样器和 MIDI 控制器支持。可以在 WHYNOT 网站下载。' },
       creditos: [
         { rotulo: '平台', valor: 'Windows' },
         { rotulo: '开发工具', valor: 'C++ 和 JUCE' },
@@ -1327,6 +1474,13 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
 /** Legendas das imagens (texto alternativo), pelo texto em português de media.json */
 export const legendasEm: Record<Traduzido, Record<string, string>> = {
   en: {
+    'WHYNOT DJ: visual neon com dois decks, mixer, biblioteca, sampler e microfone': 'WHYNOT DJ: neon look with two decks, mixer, library, sampler and microphone',
+    'WHYNOT DJ: onda em três faixas': 'WHYNOT DJ: three-band waveform',
+    'WHYNOT LAB: piano roll com o painel Ideias': 'WHYNOT LAB: piano roll with the Ideas panel',
+    'WHYNOT LAB: sintetizador, camadas': 'WHYNOT LAB: synthesizer, layers',
+    'WHYNOT LAB: plugin VST3 no insert do mixer': 'WHYNOT LAB: VST3 plugin on a mixer insert',
+    'Site da WHYNOT: página inicial da WHYNOT LAB': 'WHYNOT website: WHYNOT LAB home page',
+    'Site da WHYNOT: página do WHYNOT DJ': 'WHYNOT website: WHYNOT DJ page',
     'Jarvis: esfera em espera, tempo de resposta, sessões e pedido de aprovação': 'Jarvis: orb on standby, response time, sessions and an approval request',
     'WHYNOT DJ: dois decks, mixer no centro, biblioteca e sampler': 'WHYNOT DJ: two decks, mixer in the middle, library and sampler',
     'WHYNOT DJ: janela da controladora MIDI': 'WHYNOT DJ: MIDI controller window',
@@ -1367,6 +1521,13 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Entrevista em painel com marcas Protecta, UR, Flash, Milipol': 'Interview in front of a Protecta, UR, Flash and Milipol backdrop',
   },
   es: {
+    'WHYNOT DJ: visual neon com dois decks, mixer, biblioteca, sampler e microfone': 'WHYNOT DJ: estilo neón con dos decks, mezclador, biblioteca, sampler y micrófono',
+    'WHYNOT DJ: onda em três faixas': 'WHYNOT DJ: onda en tres bandas',
+    'WHYNOT LAB: piano roll com o painel Ideias': 'WHYNOT LAB: piano roll con el panel Ideas',
+    'WHYNOT LAB: sintetizador, camadas': 'WHYNOT LAB: sintetizador, capas',
+    'WHYNOT LAB: plugin VST3 no insert do mixer': 'WHYNOT LAB: plugin VST3 en un insert del mezclador',
+    'Site da WHYNOT: página inicial da WHYNOT LAB': 'Sitio de WHYNOT: página de inicio de WHYNOT LAB',
+    'Site da WHYNOT: página do WHYNOT DJ': 'Sitio de WHYNOT: página de WHYNOT DJ',
     'Jarvis: esfera em espera, tempo de resposta, sessões e pedido de aprovação': 'Jarvis: esfera en espera, tiempo de respuesta, sesiones y una solicitud de aprobación',
     'WHYNOT DJ: dois decks, mixer no centro, biblioteca e sampler': 'WHYNOT DJ: dos decks, mezclador en el centro, biblioteca y sampler',
     'WHYNOT DJ: janela da controladora MIDI': 'WHYNOT DJ: ventana de la controladora MIDI',
@@ -1407,6 +1568,13 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Entrevista em painel com marcas Protecta, UR, Flash, Milipol': 'Entrevista frente a un panel con las marcas Protecta, UR, Flash y Milipol',
   },
   zh: {
+    'WHYNOT DJ: visual neon com dois decks, mixer, biblioteca, sampler e microfone': 'WHYNOT DJ：霓虹风格界面，两个唱盘、混音台、曲库、采样器和麦克风',
+    'WHYNOT DJ: onda em três faixas': 'WHYNOT DJ：三频波形',
+    'WHYNOT LAB: piano roll com o painel Ideias': 'WHYNOT LAB：带“灵感”面板的钢琴卷帘',
+    'WHYNOT LAB: sintetizador, camadas': 'WHYNOT LAB：合成器，音色层',
+    'WHYNOT LAB: plugin VST3 no insert do mixer': 'WHYNOT LAB：混音台插入位上的 VST3 插件',
+    'Site da WHYNOT: página inicial da WHYNOT LAB': 'WHYNOT 网站：WHYNOT LAB 首页',
+    'Site da WHYNOT: página do WHYNOT DJ': 'WHYNOT 网站：WHYNOT DJ 页面',
     'Jarvis: esfera em espera, tempo de resposta, sessões e pedido de aprovação': 'Jarvis：待机中的球体、响应时间、会话和一个批准请求',
     'WHYNOT DJ: dois decks, mixer no centro, biblioteca e sampler': 'WHYNOT DJ：两个唱盘，中间是混音台，还有曲库和采样器',
     'WHYNOT DJ: janela da controladora MIDI': 'WHYNOT DJ：MIDI 控制器窗口',

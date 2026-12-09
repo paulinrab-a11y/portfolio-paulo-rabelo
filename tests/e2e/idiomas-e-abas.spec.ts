@@ -6,7 +6,7 @@ test.describe('abas de trabalhos', () => {
     await expect(page.getByRole('heading', { level: 1, name: 'Sites' })).toBeVisible();
     await expect(page.locator('[data-aba="sites"]')).toHaveAttribute('aria-current', 'page');
     const itens = page.locator('[data-item]');
-    await expect(itens).toHaveCount(3);
+    await expect(itens).toHaveCount(4);
     await expect(page.getByRole('link', { name: /Site OHC Motors/ })).toBeVisible();
 
     await page.locator('[data-aba="video"]').click();

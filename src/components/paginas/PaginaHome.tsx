@@ -4,6 +4,7 @@ import { Creditos } from '@/components/home/Creditos';
 import { Fim } from '@/components/home/Fim';
 import { Heroi } from '@/components/home/Heroi';
 import { Manifesto } from '@/components/home/Manifesto';
+import { Novidades } from '@/components/home/Novidades';
 import { Selecionados } from '@/components/home/Selecionados';
 import { SobreResumo } from '@/components/home/SobreResumo';
 import { Timeline } from '@/components/home/Timeline';
@@ -33,6 +34,7 @@ export function PaginaHome({ lang }: { lang: Idioma }) {
       <Abertura lang={lang} />
       <Heroi lang={lang} funcaoCurta={perfil.funcaoCurta} reel={reel} cortes={cortes} />
       <Manifesto lang={lang} linhas={perfil.manifesto} />
+      <Novidades lang={lang} lista={lista} />
       <Selecionados lang={lang} itens={destaques(lista)} />
       <Timeline lang={lang} lista={lista} />
       <Creditos lang={lang} />

@@ -151,6 +151,7 @@ export const trabalhos: Trabalho[] = [
     abas: ['video'],
     destaque: 1,
     midia: 'clipe-sopranos',
+    midiasExtras: ['sopranos-ja-saiu'],
     creditos: [
       { rotulo: 'Artistas', valor: 'Azam e OG Rich' },
       { rotulo: 'Faixa', valor: 'Sopranos' },
@@ -200,6 +201,57 @@ export const trabalhos: Trabalho[] = [
     texto: {
       contexto: 'Dois Reels para o Hora Bolas Club, em Lavras (MG): sinuca, pebolim, dardos, karaokê às terças, hambúrguer e open Chopp.',
       oQueFiz: 'Fiz o motion e a edição no beat. O primeiro tem tipografia cinética, cartões em 3D e o logo entrando no drop. O segundo, feito no After Effects, gira em torno do relógio da marca: "Que horas são?".',
+    },
+  },
+  {
+    slug: 'campanhas-hora-bolas',
+    titulo: 'Campanhas do Hora Bolas',
+    cliente: 'Hora Bolas Club',
+    funcao: 'Motion design e edição',
+    categorias: ['motion', 'social', 'edicao'],
+    trilha: 'V2',
+    abas: ['video', 'marketing'],
+    midia: 'hora-bolas-reveillon-2027',
+    midiasExtras: ['hora-bolas-confraternizacao', 'hora-bolas-aniversariantes', 'hora-bolas-terapia'],
+    creditos: [
+      { rotulo: 'Cliente', valor: 'Hora Bolas Club, Lavras (MG)' },
+      { rotulo: 'Formato', valor: 'Reels verticais' },
+      { rotulo: 'Peças', valor: 'Réveillon 2027, confraternização, aniversariantes do mês e "não é terapia"' },
+    ],
+    texto: {
+      contexto: 'Reels de campanha para o Hora Bolas Club, em Lavras (MG): o réveillon com música ao vivo, a confraternização de fim de ano, os aniversariantes do mês e a peça "não é terapia, mas é terapêutico".',
+      oQueFiz: 'Fiz o motion e a edição de cada peça, com tipografia animada, cartões e a chamada para reservar pelo direct.',
+    },
+  },
+  {
+    slug: 'agenda-aberta',
+    titulo: 'Agenda aberta',
+    funcao: 'Edição e motion',
+    categorias: ['edicao', 'motion', 'social'],
+    trilha: 'V1',
+    abas: ['video', 'marketing'],
+    midia: 'agenda-aberta',
+    creditos: [
+      { rotulo: 'Formato', valor: 'Reels vertical' },
+      { rotulo: 'Música', valor: 'Nikki Sixx (Azam, DJ Beco)' },
+    ],
+    texto: {
+      contexto: 'Vitrine dos clipes que gravei, editei e coloquei cor e VFX, para abrir a agenda de clipes.',
+      oQueFiz: 'Montei a vitrine com trechos de Coyote, Krueger, Tony Soprano, 300 por Hora, Rockstar e Forza, com o motion da WHYNOT LAB e do Hora Bolas.',
+    },
+  },
+  {
+    slug: 'live-gta6',
+    titulo: 'Live do GTA 6',
+    funcao: 'Apresentação, live e cortes',
+    categorias: ['edicao', 'social'],
+    trilha: 'V1',
+    abas: ['video'],
+    midia: 'live-gta6-short',
+    creditos: [{ rotulo: 'Formato', valor: 'Live, vídeo longo, short e compilados' }],
+    texto: {
+      contexto: 'Maratona ao vivo no lançamento do GTA 6, jogando no Xbox Series S.',
+      oQueFiz: 'Apresentei a live e editei o vídeo longo com capítulos, o short principal, os compilados e os TikToks.',
     },
   },
   {
@@ -305,6 +357,24 @@ export const trabalhos: Trabalho[] = [
       contexto: 'Reel da WhyNot Visuals que apresenta os sites que fazemos: OHC Motors, Passem a Respeitar e MH Phones.',
       oQueFiz: 'Fiz a edição e o motion do reel.',
     },
+  },
+  {
+    slug: 'site-whynot',
+    titulo: 'Site da WHYNOT',
+    funcao: 'Criação e implementação',
+    categorias: ['sites'],
+    trilha: 'V4',
+    abas: ['sites'],
+    midia: 'site-whynot',
+    creditos: [
+      { rotulo: 'Marca', valor: 'WHYNOT LAB e WHYNOT DJ' },
+      { rotulo: 'Minha função', valor: 'Criação e implementação do site' },
+    ],
+    texto: {
+      contexto: 'Site da WHYNOT LAB e do WHYNOT DJ, com o download das versões e as novidades de cada beta.',
+      oQueFiz: 'Criei e implementei o site, com download direto, a página de cada app e as novidades de cada versão.',
+    },
+    link: { rotulo: 'Ver o site no ar', href: 'https://whynot-site-gamma.vercel.app' },
   },
   {
     slug: 'site-passem-a-respeitar',
@@ -516,7 +586,7 @@ export const trabalhos: Trabalho[] = [
     categorias: ['apps'],
     trilha: 'V5',
     abas: ['apps'],
-    midia: 'app-whynot-lab',
+    midia: 'app-whynot-lab-beta',
     creditos: [
       { rotulo: 'Plataforma', valor: 'Windows' },
       { rotulo: 'Feito em', valor: 'C++, JUCE e Tracktion Engine' },
@@ -524,9 +594,9 @@ export const trabalhos: Trabalho[] = [
     ],
     texto: {
       contexto: 'DAW para produzir trap e música autoral, com identidade visual própria.',
-      oQueFiz: 'Criei a DAW: channel rack, piano roll, playlist, mixer, plugins VST3 e exportação em MP3, MIDI e stems. Ela também tem uma ponte MCP que deixa uma IA operar o app.',
+      oQueFiz: 'Criei a DAW: channel rack, piano roll, playlist, mixer, plugins VST3, separação de stems por IA, atualização automática e exportação em MP3, MIDI e stems. As betas saem no site da WHYNOT, com download grátis.',
     },
-    link: { rotulo: 'Ver o código no GitHub', href: 'https://github.com/paulinrab-a11y/whynot-lab' },
+    link: { rotulo: 'Baixar a beta grátis', href: 'https://whynot-site-gamma.vercel.app' },
   },
   {
     slug: 'app-whynot-dj',
@@ -535,15 +605,16 @@ export const trabalhos: Trabalho[] = [
     categorias: ['apps'],
     trilha: 'V5',
     abas: ['apps'],
-    midia: 'app-whynot-dj',
+    midia: 'app-whynot-dj-neon',
     creditos: [
       { rotulo: 'Plataforma', valor: 'Windows' },
       { rotulo: 'Feito em', valor: 'C++ e JUCE' },
     ],
     texto: {
       contexto: 'App de DJ com o visual da WHYNOT LAB.',
-      oQueFiz: 'Criei o app: dois decks com BPM e grade de batidas detectados ao abrir a música, sync, keylock, 8 hot cues por deck, loops, efeitos no tempo da música, sampler de 8 pads e controladora MIDI com modo aprender.',
+      oQueFiz: 'Criei o app: dois decks com onda em três faixas, BPM e tom detectados ao abrir a música, sync, keylock, AUTO DJ, exportação para o rekordbox, sampler de 8 pads e controladora MIDI. Ele se baixa no site da WHYNOT.',
     },
+    link: { rotulo: 'Baixar o WHYNOT DJ', href: 'https://whynot-site-gamma.vercel.app/dj' },
   },
   {
     slug: 'app-cortes-da-live',
@@ -594,4 +665,14 @@ export const trabalhos: Trabalho[] = [
       oQueFiz: 'Criei o app: ele avisa falando quando uma sessão termina e resume o que ela fez, pede aprovação por voz ou com um clique e responde perguntas rápidas. Atende por "Hey Jarvis" ou F2.',
     },
   },
+];
+
+/** Seção "Saiu agora" da home: os trabalhos mais recentes, com o mês e o link de baixar quando houver */
+export const novidades: Array<{ slug: string; mes: string; baixar?: string }> = [
+  { slug: 'app-whynot-lab', mes: '2026-12', baixar: 'https://whynot-site-gamma.vercel.app' },
+  { slug: 'app-whynot-dj', mes: '2026-12', baixar: 'https://whynot-site-gamma.vercel.app/dj' },
+  { slug: 'campanhas-hora-bolas', mes: '2026-12' },
+  { slug: 'fashion-film-the-invisible-force', mes: '2026-12' },
+  { slug: 'agenda-aberta', mes: '2026-11' },
+  { slug: 'live-gta6', mes: '2026-11' },
 ];

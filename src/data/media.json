@@ -1447,5 +1447,306 @@
     },
     "images": [],
     "source": "Criativo de direct response 3 (render do Paulo)"
+  },
+  "hora-bolas-terapia": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/hora-bolas-terapia/poster.avif",
+      "jpg": "/media/hora-bolas-terapia/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/hora-bolas-terapia/preview.mp4",
+      "webm": "/media/hora-bolas-terapia/preview.webm",
+      "duration": 7,
+      "in": "00:00:06:00",
+      "out": "00:00:13:00"
+    },
+    "full": {
+      "mp4": "/media/hora-bolas-terapia/full.mp4",
+      "duration": 25.4,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:25:00"
+    },
+    "images": [],
+    "source": "Hora Bolas, Terapia (render)"
+  },
+  "hora-bolas-reveillon-2027": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/hora-bolas-reveillon-2027/poster.avif",
+      "jpg": "/media/hora-bolas-reveillon-2027/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/hora-bolas-reveillon-2027/preview.mp4",
+      "webm": "/media/hora-bolas-reveillon-2027/preview.webm",
+      "duration": 7,
+      "in": "00:00:02:00",
+      "out": "00:00:09:00"
+    },
+    "full": {
+      "mp4": "/media/hora-bolas-reveillon-2027/full.mp4",
+      "duration": 38.1,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:38:00"
+    },
+    "images": [],
+    "source": "Hora Bolas, Réveillon 2027 v2 (render)"
+  },
+  "hora-bolas-aniversariantes": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/hora-bolas-aniversariantes/poster.avif",
+      "jpg": "/media/hora-bolas-aniversariantes/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/hora-bolas-aniversariantes/preview.mp4",
+      "webm": "/media/hora-bolas-aniversariantes/preview.webm",
+      "duration": 7,
+      "in": "00:00:03:00",
+      "out": "00:00:10:00"
+    },
+    "full": {
+      "mp4": "/media/hora-bolas-aniversariantes/full.mp4",
+      "duration": 16.37,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:16:00"
+    },
+    "images": [],
+    "source": "Hora Bolas, aniversariantes de dezembro (render)"
+  },
+  "hora-bolas-confraternizacao": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/hora-bolas-confraternizacao/poster.avif",
+      "jpg": "/media/hora-bolas-confraternizacao/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/hora-bolas-confraternizacao/preview.mp4",
+      "webm": "/media/hora-bolas-confraternizacao/preview.webm",
+      "duration": 7,
+      "in": "00:00:06:00",
+      "out": "00:00:13:00"
+    },
+    "full": {
+      "mp4": "/media/hora-bolas-confraternizacao/full.mp4",
+      "duration": 25.75,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:26:00"
+    },
+    "images": [],
+    "source": "Hora Bolas, confraternização v3 (render)"
+  },
+  "agenda-aberta": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/agenda-aberta/poster.avif",
+      "jpg": "/media/agenda-aberta/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/agenda-aberta/preview.mp4",
+      "webm": "/media/agenda-aberta/preview.webm",
+      "duration": 7,
+      "in": "00:00:10:00",
+      "out": "00:00:17:00"
+    },
+    "full": {
+      "mp4": "/media/agenda-aberta/full.mp4",
+      "duration": 45.9,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:46:00"
+    },
+    "images": [],
+    "source": "Agenda aberta v3 (render)"
+  },
+  "sopranos-ja-saiu": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/sopranos-ja-saiu/poster.avif",
+      "jpg": "/media/sopranos-ja-saiu/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/sopranos-ja-saiu/preview.mp4",
+      "webm": "/media/sopranos-ja-saiu/preview.webm",
+      "duration": 7,
+      "in": "00:00:01:00",
+      "out": "00:00:08:00"
+    },
+    "full": {
+      "mp4": "/media/sopranos-ja-saiu/full.mp4",
+      "duration": 15.86,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:16:00"
+    },
+    "images": [],
+    "source": "Sopranos, Já saiu v2 (render)"
+  },
+  "live-gta6-short": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/live-gta6-short/poster.avif",
+      "jpg": "/media/live-gta6-short/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/live-gta6-short/preview.mp4",
+      "webm": "/media/live-gta6-short/preview.webm",
+      "duration": 7,
+      "in": "00:00:08:00",
+      "out": "00:00:15:00"
+    },
+    "full": {
+      "mp4": "/media/live-gta6-short/full.mp4",
+      "duration": 39.5,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:40:00"
+    },
+    "images": [],
+    "source": "Live do GTA 6, short principal (render)"
+  },
+  "app-whynot-dj-neon": {
+    "orientation": "imagem",
+    "width": 1600,
+    "height": 940,
+    "poster": {
+      "avif": "/media/app-whynot-dj-neon/tela.avif",
+      "jpg": "/media/app-whynot-dj-neon/tela.jpg"
+    },
+    "preview": null,
+    "full": null,
+    "images": [
+      {
+        "src": "/media/app-whynot-dj-neon/tela.avif",
+        "fallback": "/media/app-whynot-dj-neon/tela.jpg",
+        "width": 1600,
+        "height": 940,
+        "label": "WHYNOT DJ: visual neon com dois decks, mixer, biblioteca, sampler e microfone"
+      },
+      {
+        "src": "/media/app-whynot-dj-neon/onda.avif",
+        "fallback": "/media/app-whynot-dj-neon/onda.jpg",
+        "width": 1600,
+        "height": 940,
+        "label": "WHYNOT DJ: onda em três faixas"
+      }
+    ],
+    "source": "App DJ/tela.png e tela-onda.png (capturas do app, 07/12/2026)"
+  },
+  "app-whynot-lab-beta": {
+    "orientation": "imagem",
+    "width": 1536,
+    "height": 793,
+    "poster": {
+      "avif": "/media/app-whynot-lab-beta/ideias.avif",
+      "jpg": "/media/app-whynot-lab-beta/ideias.jpg"
+    },
+    "preview": null,
+    "full": null,
+    "images": [
+      {
+        "src": "/media/app-whynot-lab-beta/ideias.avif",
+        "fallback": "/media/app-whynot-lab-beta/ideias.jpg",
+        "width": 1536,
+        "height": 793,
+        "label": "WHYNOT LAB: piano roll com o painel Ideias"
+      },
+      {
+        "src": "/media/app-whynot-lab-beta/mixer.avif",
+        "fallback": "/media/app-whynot-lab-beta/mixer.jpg",
+        "width": 1536,
+        "height": 793,
+        "label": "WHYNOT LAB: mixer"
+      },
+      {
+        "src": "/media/app-whynot-lab-beta/synth.avif",
+        "fallback": "/media/app-whynot-lab-beta/synth.jpg",
+        "width": 1180,
+        "height": 700,
+        "label": "WHYNOT LAB: sintetizador, camadas"
+      },
+      {
+        "src": "/media/app-whynot-lab-beta/navegador.avif",
+        "fallback": "/media/app-whynot-lab-beta/navegador.jpg",
+        "width": 1536,
+        "height": 793,
+        "label": "WHYNOT LAB: navegador de sons"
+      },
+      {
+        "src": "/media/app-whynot-lab-beta/channel-rack.avif",
+        "fallback": "/media/app-whynot-lab-beta/channel-rack.jpg",
+        "width": 1536,
+        "height": 793,
+        "label": "WHYNOT LAB: channel rack"
+      },
+      {
+        "src": "/media/app-whynot-lab-beta/vst3.avif",
+        "fallback": "/media/app-whynot-lab-beta/vst3.jpg",
+        "width": 1536,
+        "height": 793,
+        "label": "WHYNOT LAB: plugin VST3 no insert do mixer"
+      }
+    ],
+    "source": "whynot-lab docs/screenshots (capturas do app, 07/12/2026)"
+  },
+  "site-whynot": {
+    "orientation": "imagem",
+    "width": 1440,
+    "height": 900,
+    "poster": {
+      "avif": "/media/site-whynot/inicio.avif",
+      "jpg": "/media/site-whynot/inicio.jpg"
+    },
+    "preview": null,
+    "full": null,
+    "images": [
+      {
+        "src": "/media/site-whynot/inicio.avif",
+        "fallback": "/media/site-whynot/inicio.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da WHYNOT: página inicial da WHYNOT LAB"
+      },
+      {
+        "src": "/media/site-whynot/dj.avif",
+        "fallback": "/media/site-whynot/dj.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da WHYNOT: página do WHYNOT DJ"
+      }
+    ],
+    "source": "whynot-site-gamma.vercel.app, capturado no Chrome em 09/12/2026"
   }
 }

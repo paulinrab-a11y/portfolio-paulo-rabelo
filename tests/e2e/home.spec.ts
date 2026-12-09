@@ -289,3 +289,21 @@ test('manifesto: a agência inteira numa ilha de edição, em cada idioma', asyn
   await page.goto('/en');
   await expect(page.getByRole('region', { name: 'Manifesto' })).toContainText('A whole agency fits in one editing suite.');
 });
+
+test.describe('saiu agora', () => {
+  test.beforeEach(async ({ page }) => {
+    await page.addInitScript(() => sessionStorage.setItem('abertura-vista', '1'));
+  });
+
+  test('os trabalhos novos aparecem com o mês, e os apps com o botão de baixar', async ({ page }) => {
+    await page.goto('/');
+    const secao = page.locator('section[aria-labelledby="novidades-titulo"]');
+    await expect(secao.getByRole('heading', { level: 2, name: 'Saiu agora' })).toBeVisible();
+    await expect(secao.locator('li')).toHaveCount(6);
+    await expect(secao.getByRole('link', { name: 'WHYNOT LAB', exact: true })).toHaveAttribute('href', '/trabalhos/app-whynot-lab');
+    const baixar = secao.getByRole('link', { name: /Baixar grátis/ });
+    await expect(baixar).toHaveCount(2);
+    await expect(baixar.first()).toHaveAttribute('href', /^https:\/\/whynot-site-gamma\.vercel\.app/);
+    await expect(secao.locator('time').first()).toHaveAttribute('datetime', /^\d{4}-\d{2}$/);
+  });
+});
