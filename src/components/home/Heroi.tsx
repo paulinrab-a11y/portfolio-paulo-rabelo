@@ -43,7 +43,6 @@ export function Heroi({ lang, funcaoCurta, reel, cortes }: Props) {
   const video = useRef<HTMLVideoElement | null>(null);
   /** Luz ambiente: o vídeo em 32×18 px, ampliado e desfocado em volta do monitor */
   const ambiente = useRef<HTMLCanvasElement>(null);
-  const monitor = useRef<HTMLDivElement>(null);
   const [ativo, setAtivo] = useState(0);
   const indice = useRef(0);
   const total = cortes.length ? cortes[cortes.length - 1].fim : 1;
@@ -103,101 +102,91 @@ export function Heroi({ lang, funcaoCurta, reel, cortes }: Props) {
 
   const atual = cortes[ativo];
 
-  /** Mouse no herói inclina o monitor de leve, como uma tela no espaço (CSS desliga com movimento reduzido) */
-  const inclinar = (e: React.PointerEvent) => {
-    const m = monitor.current;
-    if (!m || e.pointerType !== 'mouse') return;
-    const x = e.clientX / window.innerWidth - 0.5;
-    const y = e.clientY / window.innerHeight - 0.5;
-    m.style.setProperty('--ry', `${x * 7}deg`);
-    m.style.setProperty('--rx', `${-y * 5}deg`);
-  };
-
   return (
-    <section
-      onPointerMove={inclinar}
-      aria-labelledby="heroi-nome"
-      className="margem grade relative min-h-[100svh] overflow-x-clip content-center gap-y-8 pt-[calc(var(--cabecalho)+clamp(24px,5vh,56px))] pb-[clamp(40px,7vh,80px)] lg:items-end"
-    >
-      {/* Monitor de programa */}
-      <div className="col-span-12 lg:order-2 lg:col-span-7 lg:col-start-6">
-        <div className="rotulo mb-3 flex items-center justify-between text-cinza">
-          <span className="flex items-center gap-2 text-creme">
-            <span className="rec-ponto rec-pisca" /> {tx.programa}
-          </span>
-          <span ref={tc} className="tc tc-vivo text-creme" aria-hidden="true">
-            00:00:00:00
-          </span>
-        </div>
-        <div ref={monitor} className="monitor monitor-espaco relative isolate">
-          <canvas
-            ref={ambiente}
-            width={32}
-            height={18}
-            className="monitor-ambiente pointer-events-none absolute -inset-[14%] -z-10 h-[128%] w-[128%]"
-            style={{ backgroundImage: `url(${reel.poster.jpg})` }}
-          />
-          <VideoLoop midia={reel} alt={tx.altVideo} prioridade sizes="(min-width: 1024px) 56vw, 100vw" aoMontar={ligarVideo} />
-          {/* Cantos do visor */}
+    <section aria-labelledby="heroi-nome" className="margem relative overflow-x-clip pt-[calc(var(--cabecalho)+clamp(16px,3vh,40px))] pb-[clamp(32px,6vh,72px)]">
+      <div className="rotulo mb-3 flex items-center justify-between text-cinza">
+        <span className="flex items-center gap-2 text-creme">
+          <span className="rec-ponto rec-pisca" /> {tx.programa}
+        </span>
+        <span ref={tc} className="tc tc-vivo text-creme" aria-hidden="true">
+          00:00:00:00
+        </span>
+      </div>
+
+      {/* Monitor em tela de cinema: no desktop o nome entra como cartela sobre o reel */}
+      <div className="relative isolate">
+        <canvas
+          ref={ambiente}
+          width={32}
+          height={18}
+          className="monitor-ambiente pointer-events-none absolute -inset-[10%] -z-10 h-[120%] w-[120%]"
+          style={{ backgroundImage: `url(${reel.poster.jpg})` }}
+        />
+        <div className="monitor relative aspect-video lg:aspect-auto lg:h-[min(66svh,52vw)]">
+          <VideoLoop midia={reel} alt={tx.altVideo} prioridade preencher sizes="100vw" aoMontar={ligarVideo} />
+          {/* Escurece só o pé do quadro, para a cartela ler bem sobre qualquer corte */}
+          <div aria-hidden="true" className="cartela-heroi pointer-events-none absolute inset-0 hidden lg:block" />
           <span aria-hidden="true" className="pointer-events-none absolute -top-2 -left-2 h-5 w-5 border-t-2 border-l-2 border-creme/70" />
           <span aria-hidden="true" className="pointer-events-none absolute -top-2 -right-2 h-5 w-5 border-t-2 border-r-2 border-creme/70" />
           <span aria-hidden="true" className="pointer-events-none absolute -bottom-2 -left-2 h-5 w-5 border-b-2 border-l-2 border-creme/70" />
           <span aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-2 h-5 w-5 border-r-2 border-b-2 border-creme/70" />
         </div>
 
-        {/* Mini timeline: cada corte do reel é um clipe (decorativa; o link acessível é o "No monitor") */}
-        <div className="trilha-reel relative mt-5 [container-type:inline-size]" aria-hidden="true">
-          <div className="flex h-11 gap-px bg-linha">
-            {cortes.map((c, i) => (
-              <a
-                key={`${c.slug}-${c.inicio}`}
-                href={c.href}
-                tabIndex={-1}
-                data-corte={i}
-                data-ativo={i === ativo ? '' : undefined}
-                style={{ flexGrow: c.fim - c.inicio }}
-                onPointerEnter={() => irParaCorte(c)}
-                className="corte-reel relative min-w-0 basis-0 overflow-hidden bg-carvao"
-              >
-                {/* biome-ignore lint/performance/noImgElement: miniatura decorativa de 40 px, o mesmo poster já usado na página */}
-                <img src={c.quadro} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
+        {/* Nome, função e chamadas: abaixo do vídeo no celular, cartela no pé do quadro no desktop */}
+        <div className="mt-8 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0 lg:flex lg:items-end lg:justify-between lg:gap-10 lg:p-[clamp(28px,3vw,48px)]">
+          <h1 id="heroi-nome" className="titulo-display text-[clamp(72px,19vw,120px)] text-creme lg:text-[clamp(104px,10.5vw,196px)]">
+            <span className="block">Paulo</span> <span className="block">Rabelo</span>
+          </h1>
+          <div className="lg:max-w-[440px] lg:pb-3 lg:text-right">
+            <p className="mt-5 font-mono text-[15px] text-creme md:text-lg lg:mt-0">
+              <span className="sr-only">{funcaoCurta}</span>
+              <span aria-hidden="true" className="digitar relative inline-block" style={{ '--letras': funcaoCurta.length } as React.CSSProperties}>
+                <span className="digitar-texto marca-texto">{funcaoCurta}</span>
+                <span className="cursor-digitacao digitar-cursor" />
+              </span>
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3 lg:mt-6 lg:justify-end">
+              <a href="#trabalhos" className="botao botao-rec">
+                {tx.verTrabalhos}
               </a>
-            ))}
+              <a href="#contato" className="botao text-creme lg:bg-preto/60">
+                {tx.falarComigo}
+              </a>
+            </div>
           </div>
-          <div ref={agulha} className="pointer-events-none absolute -top-1.5 -bottom-1.5 left-0 w-0.5 bg-rec will-change-transform" />
         </div>
-
-        {atual && (
-          <p className="mt-3 flex items-baseline gap-3 text-sm">
-            <span className="rotulo text-cinza">{tx.noMonitor}</span>
-            <Link href={atual.href} className="link-monitor text-creme hover:text-rec">
-              {atual.titulo} <span aria-hidden="true">↗</span>
-            </Link>
-          </p>
-        )}
       </div>
 
-      {/* Nome, função e chamadas */}
-      <div className="col-span-12 lg:order-1 lg:col-span-5">
-        <h1 id="heroi-nome" className="titulo-display text-[clamp(72px,19vw,120px)] text-creme lg:text-[clamp(96px,9.4vw,176px)]">
-          <span className="block">Paulo</span> <span className="block">Rabelo</span>
-        </h1>
-        <p className="mt-5 font-mono text-[15px] text-creme md:text-lg">
-          <span className="sr-only">{funcaoCurta}</span>
-          <span aria-hidden="true" className="digitar relative inline-block" style={{ '--letras': funcaoCurta.length } as React.CSSProperties}>
-            <span className="digitar-texto marca-texto">{funcaoCurta}</span>
-            <span className="cursor-digitacao digitar-cursor" />
-          </span>
+      {/* Mini timeline: cada corte do reel é um clipe (decorativa; o link acessível é o "No monitor") */}
+      <div className="trilha-reel relative mt-10 [container-type:inline-size] lg:mt-6" aria-hidden="true">
+        <div className="flex h-11 gap-px bg-linha">
+          {cortes.map((c, i) => (
+            <a
+              key={`${c.slug}-${c.inicio}`}
+              href={c.href}
+              tabIndex={-1}
+              data-corte={i}
+              data-ativo={i === ativo ? '' : undefined}
+              style={{ flexGrow: c.fim - c.inicio }}
+              onPointerEnter={() => irParaCorte(c)}
+              className="corte-reel relative min-w-0 basis-0 overflow-hidden bg-carvao"
+            >
+              {/* biome-ignore lint/performance/noImgElement: miniatura decorativa de 40 px, o mesmo poster já usado na página */}
+              <img src={c.quadro} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
+            </a>
+          ))}
+        </div>
+        <div ref={agulha} className="pointer-events-none absolute -top-1.5 -bottom-1.5 left-0 w-0.5 bg-rec will-change-transform" />
+      </div>
+
+      {atual && (
+        <p className="mt-3 flex items-baseline gap-3 text-sm">
+          <span className="rotulo text-cinza">{tx.noMonitor}</span>
+          <Link href={atual.href} className="link-monitor text-creme hover:text-rec">
+            {atual.titulo} <span aria-hidden="true">↗</span>
+          </Link>
         </p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <a href="#trabalhos" className="botao botao-rec">
-            {tx.verTrabalhos}
-          </a>
-          <a href="#contato" className="botao text-creme">
-            {tx.falarComigo}
-          </a>
-        </div>
-      </div>
+      )}
     </section>
   );
 }
