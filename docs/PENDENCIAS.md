@@ -44,5 +44,5 @@ O Paulo não vai enviar mais dados: o site fica como está.
 
 ## Abertas em 15/12/2026
 - Fashion film HUMAN ERROR: é de um TCC de terceiros. Confirmar a permissão de mostrar e a função (o site diz montagem, cor, glitch e som, tirado dos scripts do projeto, sem crédito escrito).
-- Contas da oficina: só a tela de entrada aparece, de propósito (o app guarda contas reais da Rabelo Design). Um print com dados fictícios deixaria o trabalho mais claro.
+- Contas da oficina: resolvido em 15/12. As telas são do app de verdade rodando com contas de exemplo (o banco foi interceptado; nenhum dado real). Script: Nova pasta/ferramentas-site/contas-demo.mjs.
 - Ficaram de fora por falta de tela real: Conversor de Arquivos, Checkout Pix Asaas, Escritório Virtual e Removedor de Legenda.

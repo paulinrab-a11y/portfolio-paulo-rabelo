@@ -642,14 +642,14 @@ export const trabalhos: Trabalho[] = [
     categorias: ['apps'],
     trilha: 'V5',
     abas: ['apps'],
-    midia: 'app-contas-rabelo',
+    midia: 'app-contas-rabelo-2',
     creditos: [
       { rotulo: 'Cliente', valor: 'Rabelo Design' },
       { rotulo: 'Plataforma', valor: 'Web, instala no celular' },
     ],
     texto: {
-      contexto: 'App de contas a pagar para a marcenaria Rabelo Design, com modo claro e escuro.',
-      oQueFiz: 'Criei o app: as contas ficam guardadas na nuvem e, todo dia às 8h, as vencidas e as que estão para vencer chegam no Telegram.',
+      contexto: 'App de contas a pagar e a receber para a marcenaria Rabelo Design, com modo claro e escuro. As telas mostram contas de exemplo, sem os dados reais da empresa.',
+      oQueFiz: 'Criei o app: as contas a pagar se separam em atrasadas, vencem hoje e próximos dias, cada uma com o botão de já paguei. Tem as contas a receber por obra, o resumo do mês, o mês a mês, o ponto dos funcionários e os contratos. Todo dia às 8h, o que vence chega no Telegram.',
     },
   },
   {
