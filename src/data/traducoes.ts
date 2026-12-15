@@ -503,8 +503,8 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Rabelo Design',
       funcao: 'Building a bills-to-pay app',
       texto: {
-        contexto: 'A bills-to-pay app for the Rabelo Design furniture workshop, with light and dark modes.',
-        oQueFiz: 'I built the app: bills are stored in the cloud and, every day at 8 am, the overdue ones and those about to fall due arrive on Telegram.',
+        contexto: "A bills-to-pay and bills-to-receive app for the Rabelo Design furniture workshop, with light and dark modes. The screens show sample bills, without the company's real data.",
+        oQueFiz: 'I built the app: bills to pay are split into overdue, due today and the next days, each with a paid button. It has money to receive by job, the monthly summary, month by month, the staff time clock and the contracts. Every day at 8 am, what falls due arrives on Telegram.',
       },
       creditos: [
         { rotulo: 'Client', valor: 'Rabelo Design' },
@@ -924,8 +924,8 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Rabelo Design',
       funcao: 'Creación de una app de cuentas por pagar',
       texto: {
-        contexto: 'App de cuentas por pagar para la carpintería Rabelo Design, con modo claro y oscuro.',
-        oQueFiz: 'Creé la app: las cuentas se guardan en la nube y, cada día a las 8 h, las vencidas y las que están por vencer llegan a Telegram.',
+        contexto: 'App de cuentas por pagar y por cobrar para la carpintería Rabelo Design, con modo claro y oscuro. Las pantallas muestran cuentas de ejemplo, sin los datos reales de la empresa.',
+        oQueFiz: 'Creé la app: las cuentas por pagar se separan en atrasadas, vencen hoy y próximos días, cada una con el botón de ya pagué. Tiene las cuentas por cobrar por obra, el resumen del mes, mes a mes, el fichaje de los empleados y los contratos. Cada día a las 8 h, lo que vence llega a Telegram.',
       },
       creditos: [
         { rotulo: 'Cliente', valor: 'Rabelo Design' },
@@ -1345,8 +1345,8 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Rabelo Design',
       funcao: '开发一款应付账款应用',
       texto: {
-        contexto: '为木作工坊 Rabelo Design 开发的应付账款应用，有浅色和深色模式。',
-        oQueFiz: '我开发了这个应用：账单存储在云端，每天早上 8 点，已逾期和即将到期的账单会发送到 Telegram。',
+        contexto: '为木作工坊 Rabelo Design 开发的应付和应收账款应用，有浅色和深色模式。截图里是示例账单，没有公司的真实数据。',
+        oQueFiz: '我开发了这个应用：应付账款分为已逾期、今天到期和近几天到期，每笔都有“已付款”按钮。还有按工程的应收账款、月度汇总、逐月对比、员工打卡和合同。每天早上 8 点，到期的账单会发送到 Telegram。',
       },
       creditos: [
         { rotulo: '客户', valor: 'Rabelo Design' },
@@ -1633,6 +1633,11 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
 /** Legendas das imagens (texto alternativo), pelo texto em português de media.json */
 export const legendasEm: Record<Traduzido, Record<string, string>> = {
   en: {
+    'Contas da oficina: contas a pagar separadas em atrasadas, vencem hoje e próximos dias (contas de exemplo)': 'Workshop bills: bills to pay split into overdue, due today and next days (sample bills)',
+    'Contas da oficina no celular (contas de exemplo)': 'Workshop bills on the phone (sample bills)',
+    'Contas da oficina: o que os clientes vão pagar, por obra (contas de exemplo)': 'Workshop bills: what clients will pay, by job (sample bills)',
+    'Contas da oficina: resumo do mês, com o que entrou, saiu e o saldo (contas de exemplo)': 'Workshop bills: monthly summary with money in, money out and balance (sample bills)',
+    'Contas da oficina: entrou e saiu mês a mês (contas de exemplo)': 'Workshop bills: money in and out month by month (sample bills)',
     'Site da Rabelo Design: capa com a cadeira em 3D': 'Rabelo Design website: home page with the 3D chair',
     'Site da Rabelo Design: a vitrine troca de móvel com a rolagem': 'Rabelo Design website: the showcase changes furniture as you scroll',
     'Site da Rabelo Design: poltrona em 3D na vitrine': 'Rabelo Design website: 3D armchair in the showcase',
@@ -1686,6 +1691,11 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Entrevista em painel com marcas Protecta, UR, Flash, Milipol': 'Interview in front of a Protecta, UR, Flash and Milipol backdrop',
   },
   es: {
+    'Contas da oficina: contas a pagar separadas em atrasadas, vencem hoje e próximos dias (contas de exemplo)': 'Cuentas del taller: cuentas por pagar separadas en atrasadas, vencen hoy y próximos días (cuentas de ejemplo)',
+    'Contas da oficina no celular (contas de exemplo)': 'Cuentas del taller en el móvil (cuentas de ejemplo)',
+    'Contas da oficina: o que os clientes vão pagar, por obra (contas de exemplo)': 'Cuentas del taller: lo que pagarán los clientes, por obra (cuentas de ejemplo)',
+    'Contas da oficina: resumo do mês, com o que entrou, saiu e o saldo (contas de exemplo)': 'Cuentas del taller: resumen del mes, con lo que entró, salió y el saldo (cuentas de ejemplo)',
+    'Contas da oficina: entrou e saiu mês a mês (contas de exemplo)': 'Cuentas del taller: entró y salió mes a mes (cuentas de ejemplo)',
     'Site da Rabelo Design: capa com a cadeira em 3D': 'Sitio de Rabelo Design: portada con la silla en 3D',
     'Site da Rabelo Design: a vitrine troca de móvel com a rolagem': 'Sitio de Rabelo Design: la vitrina cambia de mueble con el scroll',
     'Site da Rabelo Design: poltrona em 3D na vitrine': 'Sitio de Rabelo Design: sillón en 3D en la vitrina',
@@ -1739,6 +1749,11 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Entrevista em painel com marcas Protecta, UR, Flash, Milipol': 'Entrevista frente a un panel con las marcas Protecta, UR, Flash y Milipol',
   },
   zh: {
+    'Contas da oficina: contas a pagar separadas em atrasadas, vencem hoje e próximos dias (contas de exemplo)': '工坊账单：应付账款分为已逾期、今天到期和近几天到期（示例账单）',
+    'Contas da oficina no celular (contas de exemplo)': '手机上的工坊账单（示例账单）',
+    'Contas da oficina: o que os clientes vão pagar, por obra (contas de exemplo)': '工坊账单：按工程列出客户应付的款项（示例账单）',
+    'Contas da oficina: resumo do mês, com o que entrou, saiu e o saldo (contas de exemplo)': '工坊账单：月度汇总，含收入、支出和结余（示例账单）',
+    'Contas da oficina: entrou e saiu mês a mês (contas de exemplo)': '工坊账单：逐月收入和支出（示例账单）',
     'Site da Rabelo Design: capa com a cadeira em 3D': 'Rabelo Design 网站：带 3D 椅子的首页',
     'Site da Rabelo Design: a vitrine troca de móvel com a rolagem': 'Rabelo Design 网站：展示的家具随滚动切换',
     'Site da Rabelo Design: poltrona em 3D na vitrine': 'Rabelo Design 网站：展示中的 3D 扶手椅',

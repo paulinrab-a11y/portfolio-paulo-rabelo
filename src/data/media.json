@@ -1948,5 +1948,54 @@
       }
     ],
     "source": "whynot-site docs/prints-22 (depois do redesign 3D, 10/12/2026) e captura da página do DJ"
+  },
+  "app-contas-rabelo-2": {
+    "orientation": "imagem",
+    "width": 1366,
+    "height": 860,
+    "poster": {
+      "avif": "/media/app-contas-rabelo-2/a-pagar.avif",
+      "jpg": "/media/app-contas-rabelo-2/a-pagar.jpg"
+    },
+    "preview": null,
+    "full": null,
+    "images": [
+      {
+        "src": "/media/app-contas-rabelo-2/a-pagar.avif",
+        "fallback": "/media/app-contas-rabelo-2/a-pagar.jpg",
+        "width": 1366,
+        "height": 860,
+        "label": "Contas da oficina: contas a pagar separadas em atrasadas, vencem hoje e próximos dias (contas de exemplo)"
+      },
+      {
+        "src": "/media/app-contas-rabelo-2/celular.avif",
+        "fallback": "/media/app-contas-rabelo-2/celular.jpg",
+        "width": 780,
+        "height": 1688,
+        "label": "Contas da oficina no celular (contas de exemplo)"
+      },
+      {
+        "src": "/media/app-contas-rabelo-2/a-receber.avif",
+        "fallback": "/media/app-contas-rabelo-2/a-receber.jpg",
+        "width": 1366,
+        "height": 860,
+        "label": "Contas da oficina: o que os clientes vão pagar, por obra (contas de exemplo)"
+      },
+      {
+        "src": "/media/app-contas-rabelo-2/resumo.avif",
+        "fallback": "/media/app-contas-rabelo-2/resumo.jpg",
+        "width": 1366,
+        "height": 860,
+        "label": "Contas da oficina: resumo do mês, com o que entrou, saiu e o saldo (contas de exemplo)"
+      },
+      {
+        "src": "/media/app-contas-rabelo-2/mes-a-mes.avif",
+        "fallback": "/media/app-contas-rabelo-2/mes-a-mes.jpg",
+        "width": 1366,
+        "height": 860,
+        "label": "Contas da oficina: entrou e saiu mês a mês (contas de exemplo)"
+      }
+    ],
+    "source": "App Boletos/index.html rodando com contas fictícias (Supabase interceptado), 15/12/2026"
   }
 }
