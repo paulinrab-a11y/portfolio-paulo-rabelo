@@ -41,3 +41,8 @@ O Paulo não vai enviar mais dados: o site fica como está.
 3. Clipe Sopranos (Azam x OG Rich): entrou em 05/11 com o arquivo "AZAM x OG RICH - SOPRANOS 4K.mp4". Confirmar a função (o site diz edição, tela dividida no beat e VFX no Fusion).
 4. Fábrica de Phonk: falta imagem real. O Jarvis entrou em 05/11 com a captura do app (sessões de teste).
 5. Apps sem o selo "Feito com IA": o selo é para mídia gerada por IA. Confirmar se quer algum aviso de que os apps foram feitos com ajuda do Claude.
+
+## Abertas em 15/12/2026
+- Fashion film HUMAN ERROR: é de um TCC de terceiros. Confirmar a permissão de mostrar e a função (o site diz montagem, cor, glitch e som, tirado dos scripts do projeto, sem crédito escrito).
+- Contas da oficina: só a tela de entrada aparece, de propósito (o app guarda contas reais da Rabelo Design). Um print com dados fictícios deixaria o trabalho mais claro.
+- Ficaram de fora por falta de tela real: Conversor de Arquivos, Checkout Pix Asaas, Escritório Virtual e Removedor de Legenda.

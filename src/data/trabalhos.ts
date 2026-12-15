@@ -255,6 +255,42 @@ export const trabalhos: Trabalho[] = [
     },
   },
   {
+    slug: 'fashion-film-human-error',
+    titulo: 'Fashion film HUMAN ERROR',
+    funcao: 'Montagem, cor, glitch e som',
+    categorias: ['edicao', 'cor', 'motion'],
+    trilha: 'V1',
+    abas: ['video'],
+    midia: 'fashion-film-human-error',
+    creditos: [
+      { rotulo: 'Formato', valor: 'Fashion film em três atos' },
+      { rotulo: 'Minha função', valor: 'Montagem, cor, glitch e som' },
+    ],
+    texto: {
+      contexto: 'Fashion film de jeans para um TCC, em três atos: controle, falha e liberdade.',
+      oQueFiz: 'Montei o filme, fiz a cor de cada ato, o glitch do segundo ato e o som.',
+    },
+  },
+  {
+    slug: 'reels-rabelo-design',
+    titulo: 'Reels da Rabelo Design',
+    cliente: 'Rabelo Design',
+    funcao: 'Edição e motion',
+    categorias: ['social', 'edicao'],
+    trilha: 'V2',
+    abas: ['video', 'marketing'],
+    midia: 'reel-rabelo-oficina',
+    midiasExtras: ['reel-rabelo-aparador'],
+    creditos: [
+      { rotulo: 'Cliente', valor: 'Rabelo Design' },
+      { rotulo: 'Formato', valor: 'Reels verticais' },
+    ],
+    texto: {
+      contexto: 'Reels para o Instagram da Rabelo Design, marcenaria sob medida: o caminho da oficina até a casa do cliente e um aparador sob medida.',
+      oQueFiz: 'Editei os Reels, com os títulos e a assinatura da marca.',
+    },
+  },
+  {
     slug: 'podcast-opiniao-segura-laad',
     titulo: 'Opinião Segura na LAAD',
     cliente: 'Podcast Opinião Segura',
@@ -359,20 +395,39 @@ export const trabalhos: Trabalho[] = [
     },
   },
   {
+    slug: 'site-rabelo-design',
+    titulo: 'Site da Rabelo Design',
+    cliente: 'Rabelo Design',
+    funcao: 'Criação e implementação',
+    categorias: ['sites'],
+    trilha: 'V4',
+    abas: ['sites'],
+    midia: 'site-rabelo-design',
+    creditos: [
+      { rotulo: 'Cliente', valor: 'Rabelo Design' },
+      { rotulo: 'Minha função', valor: 'Criação e implementação do site e da loja' },
+    ],
+    texto: {
+      contexto: 'Site da Rabelo Design, marcenaria em Embu das Artes, com uma vitrine de móveis em 3D que troca com a rolagem, coleção com filtro, antes e depois e loja com sacola e pedidos.',
+      oQueFiz: 'Criei e implementei o site, a vitrine 3D, a loja e o painel de pedidos.',
+    },
+    link: { rotulo: 'Ver o site no ar', href: 'https://rabelo-design.vercel.app' },
+  },
+  {
     slug: 'site-whynot',
     titulo: 'Site da WHYNOT',
     funcao: 'Criação e implementação',
     categorias: ['sites'],
     trilha: 'V4',
     abas: ['sites'],
-    midia: 'site-whynot',
+    midia: 'site-whynot-3d',
     creditos: [
       { rotulo: 'Marca', valor: 'WHYNOT LAB e WHYNOT DJ' },
       { rotulo: 'Minha função', valor: 'Criação e implementação do site' },
     ],
     texto: {
       contexto: 'Site da WHYNOT LAB e do WHYNOT DJ, com o download das versões e as novidades de cada beta.',
-      oQueFiz: 'Criei e implementei o site, com download direto, a página de cada app e as novidades de cada versão.',
+      oQueFiz: 'Criei e implementei o site, com download direto, a página de cada app, as novidades de cada versão e um estúdio 3D atrás da página, atravessado pela rolagem.',
     },
     link: { rotulo: 'Ver o site no ar', href: 'https://whynot-site-gamma.vercel.app' },
   },
@@ -580,6 +635,24 @@ export const trabalhos: Trabalho[] = [
     },
   },
   {
+    slug: 'app-contas-rabelo',
+    titulo: 'Contas da oficina',
+    cliente: 'Rabelo Design',
+    funcao: 'Criação de um app de contas a pagar',
+    categorias: ['apps'],
+    trilha: 'V5',
+    abas: ['apps'],
+    midia: 'app-contas-rabelo',
+    creditos: [
+      { rotulo: 'Cliente', valor: 'Rabelo Design' },
+      { rotulo: 'Plataforma', valor: 'Web, instala no celular' },
+    ],
+    texto: {
+      contexto: 'App de contas a pagar para a marcenaria Rabelo Design, com modo claro e escuro.',
+      oQueFiz: 'Criei o app: as contas ficam guardadas na nuvem e, todo dia às 8h, as vencidas e as que estão para vencer chegam no Telegram.',
+    },
+  },
+  {
     slug: 'app-whynot-lab',
     titulo: 'WHYNOT LAB',
     funcao: 'Criação de uma DAW',
@@ -588,7 +661,7 @@ export const trabalhos: Trabalho[] = [
     abas: ['apps'],
     midia: 'app-whynot-lab-beta',
     creditos: [
-      { rotulo: 'Plataforma', valor: 'Windows' },
+      { rotulo: 'Plataforma', valor: 'Windows, Mac e Android' },
       { rotulo: 'Feito em', valor: 'C++, JUCE e Tracktion Engine' },
       { rotulo: 'Licença', valor: 'Código aberto (AGPL-3.0)' },
     ],
@@ -640,11 +713,11 @@ export const trabalhos: Trabalho[] = [
     categorias: ['apps'],
     trilha: 'V5',
     abas: ['apps'],
-    midia: 'app-baixador',
+    midia: 'app-baixador-2',
     creditos: [{ rotulo: 'Plataforma', valor: 'Windows' }],
     texto: {
-      contexto: 'App que baixa vídeo em MP4 ou áudio em MP3 a partir de um link.',
-      oQueFiz: 'Criei o app: fila de links, playlist inteira, escolha de qualidade e uma linha de comando para assistentes de IA usarem.',
+      contexto: 'App e extensão de navegador que baixam vídeo em MP4 ou áudio em MP3 a partir de um link.',
+      oQueFiz: 'Criei o app: fila de links, playlist inteira, escolha de qualidade e uma linha de comando para assistentes de IA usarem. A extensão funciona no Chrome, Edge, Brave, Opera e Firefox, no Windows e no Mac.',
     },
   },
   {
@@ -670,9 +743,9 @@ export const trabalhos: Trabalho[] = [
 /** Seção "Saiu agora" da home: os trabalhos mais recentes, com o mês e o link de baixar quando houver */
 export const novidades: Array<{ slug: string; mes: string; baixar?: string }> = [
   { slug: 'app-whynot-lab', mes: '2026-12', baixar: 'https://whynot-site-gamma.vercel.app' },
-  { slug: 'app-whynot-dj', mes: '2026-12', baixar: 'https://whynot-site-gamma.vercel.app/dj' },
+  { slug: 'site-rabelo-design', mes: '2026-12' },
+  { slug: 'fashion-film-human-error', mes: '2026-12' },
+  { slug: 'app-contas-rabelo', mes: '2026-12' },
+  { slug: 'reels-rabelo-design', mes: '2026-12' },
   { slug: 'campanhas-hora-bolas', mes: '2026-12' },
-  { slug: 'fashion-film-the-invisible-force', mes: '2026-12' },
-  { slug: 'agenda-aberta', mes: '2026-11' },
-  { slug: 'live-gta6', mes: '2026-11' },
 ];

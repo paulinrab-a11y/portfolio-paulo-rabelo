@@ -276,6 +276,31 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       },
       creditos: [{ rotulo: 'Format', valor: 'Livestream, long video, short and compilations' }],
     },
+    'fashion-film-human-error': {
+      titulo: 'HUMAN ERROR fashion film',
+      funcao: 'Editing, color, glitch and sound',
+      texto: {
+        contexto: 'A denim fashion film for a final-year university project, in three acts: control, failure and freedom.',
+        oQueFiz: 'I edited the film, did the color of each act, the glitch in the second act and the sound.',
+      },
+      creditos: [
+        { rotulo: 'Format', valor: 'Fashion film in three acts' },
+        { rotulo: 'My role', valor: 'Editing, color, glitch and sound' },
+      ],
+    },
+    'reels-rabelo-design': {
+      titulo: 'Rabelo Design Reels',
+      cliente: 'Rabelo Design',
+      funcao: 'Editing and motion',
+      texto: {
+        contexto: "Instagram Reels for Rabelo Design, a custom furniture workshop: the path from the workshop to the client's home and a custom sideboard.",
+        oQueFiz: 'I edited the Reels, with the titles and the brand signature.',
+      },
+      creditos: [
+        { rotulo: 'Client', valor: 'Rabelo Design' },
+        { rotulo: 'Format', valor: 'Vertical Reels' },
+      ],
+    },
     'podcast-opiniao-segura-laad': {
       titulo: 'Opinião Segura at LAAD',
       cliente: 'Podcast Opinião Segura',
@@ -333,12 +358,25 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
         { rotulo: 'Format', valor: 'Vertical reel' },
       ],
     },
+    'site-rabelo-design': {
+      titulo: 'Rabelo Design website',
+      cliente: 'Rabelo Design',
+      funcao: 'Design and build',
+      texto: {
+        contexto: 'Website for Rabelo Design, a furniture workshop in Embu das Artes, with a 3D furniture showcase that changes as you scroll, a filterable collection, before and after, and a shop with a bag and orders.',
+        oQueFiz: 'I designed and built the website, the 3D showcase, the shop and the orders panel.',
+      },
+      creditos: [
+        { rotulo: 'Client', valor: 'Rabelo Design' },
+        { rotulo: 'My role', valor: 'Website and shop design and build' },
+      ],
+    },
     'site-whynot': {
       titulo: 'WHYNOT website',
       funcao: 'Design and build',
       texto: {
         contexto: 'Website for WHYNOT LAB and WHYNOT DJ, with version downloads and the news of each beta.',
-        oQueFiz: 'I designed and built the website, with direct downloads, a page for each app and the news of each version.',
+        oQueFiz: 'I designed and built the website, with direct downloads, a page for each app, the news of each version and a 3D studio behind the page that you cross as you scroll.',
       },
       creditos: [
         { rotulo: 'Brand', valor: 'WHYNOT LAB and WHYNOT DJ' },
@@ -460,6 +498,19 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       texto: { contexto: 'Photos from a track event, a trade fair, food, a wedding and a studio.', oQueFiz: 'I took the photos and did the color.' },
       creditos: [{ rotulo: 'My role', valor: 'Photography and color' }],
     },
+    'app-contas-rabelo': {
+      titulo: 'Workshop bills',
+      cliente: 'Rabelo Design',
+      funcao: 'Building a bills-to-pay app',
+      texto: {
+        contexto: 'A bills-to-pay app for the Rabelo Design furniture workshop, with light and dark modes.',
+        oQueFiz: 'I built the app: bills are stored in the cloud and, every day at 8 am, the overdue ones and those about to fall due arrive on Telegram.',
+      },
+      creditos: [
+        { rotulo: 'Client', valor: 'Rabelo Design' },
+        { rotulo: 'Platform', valor: 'Web, installs on the phone' },
+      ],
+    },
     'app-whynot-lab': {
       titulo: 'WHYNOT LAB',
       funcao: 'Building a DAW',
@@ -468,7 +519,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
         oQueFiz: 'I built the DAW: channel rack, piano roll, playlist, mixer, VST3 plugins, AI stem separation, automatic updates and export to MP3, MIDI and stems. The betas come out on the WHYNOT website as a free download.',
       },
       creditos: [
-        { rotulo: 'Platform', valor: 'Windows' },
+        { rotulo: 'Platform', valor: 'Windows, Mac and Android' },
         { rotulo: 'Built with', valor: 'C++, JUCE and Tracktion Engine' },
         { rotulo: 'License', valor: 'Open source (AGPL-3.0)' },
       ],
@@ -497,7 +548,10 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-baixador': {
       titulo: 'Baixador',
       funcao: 'Building an app',
-      texto: { contexto: 'An app that downloads video as MP4 or audio as MP3 from a link.', oQueFiz: 'I built the app: a link queue, whole playlists, quality selection and a command line for AI assistants to use.' },
+      texto: {
+        contexto: 'An app and a browser extension that download video as MP4 or audio as MP3 from a link.',
+        oQueFiz: 'I built the app: a link queue, whole playlists, quality selection and a command line for AI assistants to use. The extension works in Chrome, Edge, Brave, Opera and Firefox, on Windows and Mac.',
+      },
       creditos: [{ rotulo: 'Platform', valor: 'Windows' }],
     },
     'app-jarvis': {
@@ -643,6 +697,31 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       },
       creditos: [{ rotulo: 'Formato', valor: 'Directo, vídeo largo, short y recopilatorios' }],
     },
+    'fashion-film-human-error': {
+      titulo: 'Fashion film HUMAN ERROR',
+      funcao: 'Montaje, color, glitch y sonido',
+      texto: {
+        contexto: 'Fashion film de jeans para un trabajo de fin de carrera, en tres actos: control, fallo y libertad.',
+        oQueFiz: 'Monté la película, hice el color de cada acto, el glitch del segundo acto y el sonido.',
+      },
+      creditos: [
+        { rotulo: 'Formato', valor: 'Fashion film en tres actos' },
+        { rotulo: 'Mi rol', valor: 'Montaje, color, glitch y sonido' },
+      ],
+    },
+    'reels-rabelo-design': {
+      titulo: 'Reels de Rabelo Design',
+      cliente: 'Rabelo Design',
+      funcao: 'Edición y motion',
+      texto: {
+        contexto: 'Reels para el Instagram de Rabelo Design, carpintería a medida: el camino del taller a la casa del cliente y un aparador a medida.',
+        oQueFiz: 'Edité los Reels, con los títulos y la firma de la marca.',
+      },
+      creditos: [
+        { rotulo: 'Cliente', valor: 'Rabelo Design' },
+        { rotulo: 'Formato', valor: 'Reels verticales' },
+      ],
+    },
     'podcast-opiniao-segura-laad': {
       titulo: 'Opinião Segura en LAAD',
       cliente: 'Podcast Opinião Segura',
@@ -700,12 +779,25 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
         { rotulo: 'Formato', valor: 'Reel vertical' },
       ],
     },
+    'site-rabelo-design': {
+      titulo: 'Sitio web de Rabelo Design',
+      cliente: 'Rabelo Design',
+      funcao: 'Diseño e implementación',
+      texto: {
+        contexto: 'Sitio web de Rabelo Design, carpintería en Embu das Artes, con una vitrina de muebles en 3D que cambia con el scroll, colección con filtro, antes y después y tienda con bolsa y pedidos.',
+        oQueFiz: 'Diseñé e implementé el sitio, la vitrina 3D, la tienda y el panel de pedidos.',
+      },
+      creditos: [
+        { rotulo: 'Cliente', valor: 'Rabelo Design' },
+        { rotulo: 'Mi rol', valor: 'Diseño e implementación del sitio y la tienda' },
+      ],
+    },
     'site-whynot': {
       titulo: 'Sitio web de WHYNOT',
       funcao: 'Diseño e implementación',
       texto: {
         contexto: 'Sitio web de WHYNOT LAB y WHYNOT DJ, con la descarga de las versiones y las novedades de cada beta.',
-        oQueFiz: 'Diseñé e implementé el sitio, con descarga directa, una página para cada app y las novedades de cada versión.',
+        oQueFiz: 'Diseñé e implementé el sitio, con descarga directa, una página para cada app, las novedades de cada versión y un estudio 3D detrás de la página que se atraviesa con el scroll.',
       },
       creditos: [
         { rotulo: 'Marca', valor: 'WHYNOT LAB y WHYNOT DJ' },
@@ -827,6 +919,19 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       texto: { contexto: 'Fotos de un evento de pista, una feria, gastronomía, una boda y un estudio.', oQueFiz: 'Tomé las fotos e hice el color.' },
       creditos: [{ rotulo: 'Mi rol', valor: 'Fotografía y color' }],
     },
+    'app-contas-rabelo': {
+      titulo: 'Cuentas del taller',
+      cliente: 'Rabelo Design',
+      funcao: 'Creación de una app de cuentas por pagar',
+      texto: {
+        contexto: 'App de cuentas por pagar para la carpintería Rabelo Design, con modo claro y oscuro.',
+        oQueFiz: 'Creé la app: las cuentas se guardan en la nube y, cada día a las 8 h, las vencidas y las que están por vencer llegan a Telegram.',
+      },
+      creditos: [
+        { rotulo: 'Cliente', valor: 'Rabelo Design' },
+        { rotulo: 'Plataforma', valor: 'Web, se instala en el móvil' },
+      ],
+    },
     'app-whynot-lab': {
       titulo: 'WHYNOT LAB',
       funcao: 'Creación de una DAW',
@@ -835,7 +940,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
         oQueFiz: 'Creé la DAW: channel rack, piano roll, playlist, mezclador, plugins VST3, separación de stems con IA, actualización automática y exportación a MP3, MIDI y stems. Las betas salen en el sitio de WHYNOT con descarga gratuita.',
       },
       creditos: [
-        { rotulo: 'Plataforma', valor: 'Windows' },
+        { rotulo: 'Plataforma', valor: 'Windows, Mac y Android' },
         { rotulo: 'Hecha con', valor: 'C++, JUCE y Tracktion Engine' },
         { rotulo: 'Licencia', valor: 'Código abierto (AGPL-3.0)' },
       ],
@@ -864,7 +969,10 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-baixador': {
       titulo: 'Baixador',
       funcao: 'Creación de una app',
-      texto: { contexto: 'App que descarga vídeo en MP4 o audio en MP3 desde un enlace.', oQueFiz: 'Creé la app: cola de enlaces, playlists completas, elección de calidad y una línea de comandos para que la usen asistentes de IA.' },
+      texto: {
+        contexto: 'App y extensión de navegador que descargan vídeo en MP4 o audio en MP3 desde un enlace.',
+        oQueFiz: 'Creé la app: cola de enlaces, playlists completas, elección de calidad y una línea de comandos para que la usen asistentes de IA. La extensión funciona en Chrome, Edge, Brave, Opera y Firefox, en Windows y Mac.',
+      },
       creditos: [{ rotulo: 'Plataforma', valor: 'Windows' }],
     },
     'app-jarvis': {
@@ -1010,6 +1118,31 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       },
       creditos: [{ rotulo: '格式', valor: '直播、长视频、短视频和合集' }],
     },
+    'fashion-film-human-error': {
+      titulo: 'HUMAN ERROR 时装短片',
+      funcao: '剪辑、调色、故障特效与声音',
+      texto: {
+        contexto: '为一个毕业设计拍摄的牛仔时装短片，分三幕：控制、失误和自由。',
+        oQueFiz: '我剪辑了这部短片，为每一幕调色，制作了第二幕的故障特效和声音。',
+      },
+      creditos: [
+        { rotulo: '格式', valor: '三幕时装短片' },
+        { rotulo: '我的职责', valor: '剪辑、调色、故障特效与声音' },
+      ],
+    },
+    'reels-rabelo-design': {
+      titulo: 'Rabelo Design Reels',
+      cliente: 'Rabelo Design',
+      funcao: '剪辑与动态设计',
+      texto: {
+        contexto: '为定制木作工坊 Rabelo Design 的 Instagram 制作的 Reels：从工坊到客户家中的过程，以及一件定制边柜。',
+        oQueFiz: '我剪辑了这些 Reels，并加上标题和品牌签名。',
+      },
+      creditos: [
+        { rotulo: '客户', valor: 'Rabelo Design' },
+        { rotulo: '格式', valor: '竖屏 Reels' },
+      ],
+    },
     'podcast-opiniao-segura-laad': {
       titulo: 'Opinião Segura 播客 LAAD 特辑',
       cliente: 'Podcast Opinião Segura',
@@ -1067,12 +1200,25 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
         { rotulo: '形式', valor: '竖版短片' },
       ],
     },
+    'site-rabelo-design': {
+      titulo: 'Rabelo Design 网站',
+      cliente: 'Rabelo Design',
+      funcao: '设计与开发',
+      texto: {
+        contexto: '位于恩布达斯阿尔特斯的木作工坊 Rabelo Design 的网站，有随滚动切换的 3D 家具展示、可筛选的作品集、前后对比，以及带购物袋和订单的商店。',
+        oQueFiz: '我设计并开发了网站、3D 展示、商店和订单面板。',
+      },
+      creditos: [
+        { rotulo: '客户', valor: 'Rabelo Design' },
+        { rotulo: '我的职责', valor: '网站与商店的设计和开发' },
+      ],
+    },
     'site-whynot': {
       titulo: 'WHYNOT 网站',
       funcao: '设计与开发',
       texto: {
         contexto: 'WHYNOT LAB 和 WHYNOT DJ 的网站，提供各版本下载和每个测试版的更新内容。',
-        oQueFiz: '我设计并开发了这个网站，包括直接下载、每个应用的页面和每个版本的更新内容。',
+        oQueFiz: '我设计并开发了这个网站，包括直接下载、每个应用的页面、每个版本的更新内容，以及页面背后随滚动穿越的 3D 工作室。',
       },
       creditos: [
         { rotulo: '品牌', valor: 'WHYNOT LAB 和 WHYNOT DJ' },
@@ -1194,12 +1340,25 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       texto: { contexto: '赛道活动、展会、美食、婚礼和影棚的照片。', oQueFiz: '我负责拍摄和调色。' },
       creditos: [{ rotulo: '我的职责', valor: '摄影与调色' }],
     },
+    'app-contas-rabelo': {
+      titulo: '工坊账单',
+      cliente: 'Rabelo Design',
+      funcao: '开发一款应付账款应用',
+      texto: {
+        contexto: '为木作工坊 Rabelo Design 开发的应付账款应用，有浅色和深色模式。',
+        oQueFiz: '我开发了这个应用：账单存储在云端，每天早上 8 点，已逾期和即将到期的账单会发送到 Telegram。',
+      },
+      creditos: [
+        { rotulo: '客户', valor: 'Rabelo Design' },
+        { rotulo: '平台', valor: '网页，可安装到手机' },
+      ],
+    },
     'app-whynot-lab': {
       titulo: 'WHYNOT LAB',
       funcao: '开发一款 DAW',
       texto: { contexto: '用于制作 trap 和原创音乐的 DAW，拥有自己的视觉风格。', oQueFiz: '我开发了这款 DAW：channel rack、钢琴卷帘、播放列表、混音台、VST3 插件、AI 分轨、自动更新，以及导出 MP3、MIDI 和分轨。测试版在 WHYNOT 网站上免费下载。' },
       creditos: [
-        { rotulo: '平台', valor: 'Windows' },
+        { rotulo: '平台', valor: 'Windows、Mac 和 Android' },
         { rotulo: '开发工具', valor: 'C++、JUCE 和 Tracktion Engine' },
         { rotulo: '许可证', valor: '开源（AGPL-3.0）' },
       ],
@@ -1225,7 +1384,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-baixador': {
       titulo: 'Baixador',
       funcao: '开发一款应用',
-      texto: { contexto: '通过链接下载 MP4 视频或 MP3 音频的应用。', oQueFiz: '我开发了这个应用：链接队列、整个播放列表、画质选择，以及供 AI 助手使用的命令行。' },
+      texto: { contexto: '通过链接下载 MP4 视频或 MP3 音频的应用和浏览器扩展。', oQueFiz: '我开发了这个应用：链接队列、整个播放列表、画质选择，以及供 AI 助手使用的命令行。扩展可用于 Windows 和 Mac 上的 Chrome、Edge、Brave、Opera 和 Firefox。' },
       creditos: [{ rotulo: '平台', valor: 'Windows' }],
     },
     'app-jarvis': {
@@ -1474,6 +1633,12 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
 /** Legendas das imagens (texto alternativo), pelo texto em português de media.json */
 export const legendasEm: Record<Traduzido, Record<string, string>> = {
   en: {
+    'Site da Rabelo Design: capa com a cadeira em 3D': 'Rabelo Design website: home page with the 3D chair',
+    'Site da Rabelo Design: a vitrine troca de móvel com a rolagem': 'Rabelo Design website: the showcase changes furniture as you scroll',
+    'Site da Rabelo Design: poltrona em 3D na vitrine': 'Rabelo Design website: 3D armchair in the showcase',
+    'Contas da oficina: tela de entrada com a marca da Rabelo Design': 'Workshop bills: sign-in screen with the Rabelo Design brand',
+    'Baixador: a extensão de navegador, com vídeo MP4 ou áudio MP3': 'Baixador: the browser extension, with MP4 video or MP3 audio',
+    'Site da WHYNOT: os apps em profundidade, no redesign 3D': 'WHYNOT website: the apps in depth, in the 3D redesign',
     'WHYNOT DJ: visual neon com dois decks, mixer, biblioteca, sampler e microfone': 'WHYNOT DJ: neon look with two decks, mixer, library, sampler and microphone',
     'WHYNOT DJ: onda em três faixas': 'WHYNOT DJ: three-band waveform',
     'WHYNOT LAB: piano roll com o painel Ideias': 'WHYNOT LAB: piano roll with the Ideas panel',
@@ -1521,6 +1686,12 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Entrevista em painel com marcas Protecta, UR, Flash, Milipol': 'Interview in front of a Protecta, UR, Flash and Milipol backdrop',
   },
   es: {
+    'Site da Rabelo Design: capa com a cadeira em 3D': 'Sitio de Rabelo Design: portada con la silla en 3D',
+    'Site da Rabelo Design: a vitrine troca de móvel com a rolagem': 'Sitio de Rabelo Design: la vitrina cambia de mueble con el scroll',
+    'Site da Rabelo Design: poltrona em 3D na vitrine': 'Sitio de Rabelo Design: sillón en 3D en la vitrina',
+    'Contas da oficina: tela de entrada com a marca da Rabelo Design': 'Cuentas del taller: pantalla de acceso con la marca de Rabelo Design',
+    'Baixador: a extensão de navegador, com vídeo MP4 ou áudio MP3': 'Baixador: la extensión de navegador, con vídeo MP4 o audio MP3',
+    'Site da WHYNOT: os apps em profundidade, no redesign 3D': 'Sitio de WHYNOT: las apps en profundidad, en el rediseño 3D',
     'WHYNOT DJ: visual neon com dois decks, mixer, biblioteca, sampler e microfone': 'WHYNOT DJ: estilo neón con dos decks, mezclador, biblioteca, sampler y micrófono',
     'WHYNOT DJ: onda em três faixas': 'WHYNOT DJ: onda en tres bandas',
     'WHYNOT LAB: piano roll com o painel Ideias': 'WHYNOT LAB: piano roll con el panel Ideas',
@@ -1568,6 +1739,12 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Entrevista em painel com marcas Protecta, UR, Flash, Milipol': 'Entrevista frente a un panel con las marcas Protecta, UR, Flash y Milipol',
   },
   zh: {
+    'Site da Rabelo Design: capa com a cadeira em 3D': 'Rabelo Design 网站：带 3D 椅子的首页',
+    'Site da Rabelo Design: a vitrine troca de móvel com a rolagem': 'Rabelo Design 网站：展示的家具随滚动切换',
+    'Site da Rabelo Design: poltrona em 3D na vitrine': 'Rabelo Design 网站：展示中的 3D 扶手椅',
+    'Contas da oficina: tela de entrada com a marca da Rabelo Design': '工坊账单：带 Rabelo Design 品牌的登录界面',
+    'Baixador: a extensão de navegador, com vídeo MP4 ou áudio MP3': 'Baixador：浏览器扩展，可选 MP4 视频或 MP3 音频',
+    'Site da WHYNOT: os apps em profundidade, no redesign 3D': 'WHYNOT 网站：3D 改版中有景深的应用展示',
     'WHYNOT DJ: visual neon com dois decks, mixer, biblioteca, sampler e microfone': 'WHYNOT DJ：霓虹风格界面，两个唱盘、混音台、曲库、采样器和麦克风',
     'WHYNOT DJ: onda em três faixas': 'WHYNOT DJ：三频波形',
     'WHYNOT LAB: piano roll com o painel Ideias': 'WHYNOT LAB：带“灵感”面板的钢琴卷帘',

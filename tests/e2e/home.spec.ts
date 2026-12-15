@@ -302,7 +302,7 @@ test.describe('saiu agora', () => {
     await expect(secao.locator('li')).toHaveCount(6);
     await expect(secao.getByRole('link', { name: 'WHYNOT LAB', exact: true })).toHaveAttribute('href', '/trabalhos/app-whynot-lab');
     const baixar = secao.getByRole('link', { name: /Baixar grátis/ });
-    await expect(baixar).toHaveCount(2);
+    await expect(baixar).toHaveCount(1);
     await expect(baixar.first()).toHaveAttribute('href', /^https:\/\/whynot-site-gamma\.vercel\.app/);
     await expect(secao.locator('time').first()).toHaveAttribute('datetime', /^\d{4}-\d{2}$/);
   });
