@@ -1748,5 +1748,205 @@
       }
     ],
     "source": "whynot-site-gamma.vercel.app, capturado no Chrome em 09/12/2026"
+  },
+  "reel-rabelo-aparador": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/reel-rabelo-aparador/poster.avif",
+      "jpg": "/media/reel-rabelo-aparador/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/reel-rabelo-aparador/preview.mp4",
+      "webm": "/media/reel-rabelo-aparador/preview.webm",
+      "duration": 7,
+      "in": "00:00:03:00",
+      "out": "00:00:10:00"
+    },
+    "full": {
+      "mp4": "/media/reel-rabelo-aparador/full.mp4",
+      "duration": 27.49,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:27:00"
+    },
+    "images": [],
+    "source": "Rabelo Design, Reels aparador (render)"
+  },
+  "reel-rabelo-oficina": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/reel-rabelo-oficina/poster.avif",
+      "jpg": "/media/reel-rabelo-oficina/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/reel-rabelo-oficina/preview.mp4",
+      "webm": "/media/reel-rabelo-oficina/preview.webm",
+      "duration": 7,
+      "in": "00:00:02:00",
+      "out": "00:00:09:00"
+    },
+    "full": {
+      "mp4": "/media/reel-rabelo-oficina/full.mp4",
+      "duration": 24.24,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:24:00"
+    },
+    "images": [],
+    "source": "Rabelo Design, Reels da oficina à casa (render)"
+  },
+  "fashion-film-human-error": {
+    "orientation": "horizontal",
+    "width": 960,
+    "height": 540,
+    "poster": {
+      "avif": "/media/fashion-film-human-error/poster.avif",
+      "jpg": "/media/fashion-film-human-error/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/fashion-film-human-error/preview.mp4",
+      "webm": "/media/fashion-film-human-error/preview.webm",
+      "duration": 7,
+      "in": "00:01:40:00",
+      "out": "00:01:47:00"
+    },
+    "full": {
+      "mp4": "/media/fashion-film-human-error/full.mp4",
+      "duration": 60.03,
+      "width": 1280,
+      "height": 720,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:01:00:00"
+    },
+    "images": [],
+    "source": "Fashion film HUMAN ERROR, final leve (render)"
+  },
+  "site-rabelo-design": {
+    "orientation": "imagem",
+    "width": 1440,
+    "height": 900,
+    "poster": {
+      "avif": "/media/site-rabelo-design/inicio.avif",
+      "jpg": "/media/site-rabelo-design/inicio.jpg"
+    },
+    "preview": null,
+    "full": null,
+    "images": [
+      {
+        "src": "/media/site-rabelo-design/inicio.avif",
+        "fallback": "/media/site-rabelo-design/inicio.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da Rabelo Design: capa com a cadeira em 3D"
+      },
+      {
+        "src": "/media/site-rabelo-design/mesa.avif",
+        "fallback": "/media/site-rabelo-design/mesa.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da Rabelo Design: a vitrine troca de móvel com a rolagem"
+      },
+      {
+        "src": "/media/site-rabelo-design/poltrona.avif",
+        "fallback": "/media/site-rabelo-design/poltrona.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da Rabelo Design: poltrona em 3D na vitrine"
+      }
+    ],
+    "source": "rabelo-design.vercel.app, capturado no Chrome em 15/12/2026"
+  },
+  "app-contas-rabelo": {
+    "orientation": "imagem",
+    "width": 1440,
+    "height": 900,
+    "poster": {
+      "avif": "/media/app-contas-rabelo/entrada.avif",
+      "jpg": "/media/app-contas-rabelo/entrada.jpg"
+    },
+    "preview": null,
+    "full": null,
+    "images": [
+      {
+        "src": "/media/app-contas-rabelo/entrada.avif",
+        "fallback": "/media/app-contas-rabelo/entrada.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Contas da oficina: tela de entrada com a marca da Rabelo Design"
+      }
+    ],
+    "source": "contas-a-pagar-rabelo.vercel.app, tela de entrada capturada em 15/12/2026 (sem dados)"
+  },
+  "app-baixador-2": {
+    "orientation": "imagem",
+    "width": 722,
+    "height": 762,
+    "poster": {
+      "avif": "/media/app-baixador-2/tela.avif",
+      "jpg": "/media/app-baixador-2/tela.jpg"
+    },
+    "preview": null,
+    "full": null,
+    "images": [
+      {
+        "src": "/media/app-baixador-2/tela.avif",
+        "fallback": "/media/app-baixador-2/tela.jpg",
+        "width": 722,
+        "height": 762,
+        "label": "Baixador: links, formato MP4 ou MP3 e qualidade"
+      },
+      {
+        "src": "/media/app-baixador-2/extensao.avif",
+        "fallback": "/media/app-baixador-2/extensao.jpg",
+        "width": 380,
+        "height": 560,
+        "label": "Baixador: a extensão de navegador, com vídeo MP4 ou áudio MP3"
+      }
+    ],
+    "source": "Baixador YouTube/design_preview.png e Baixador Chrome/extensao/popup.html (capturado em 15/12/2026)"
+  },
+  "site-whynot-3d": {
+    "orientation": "imagem",
+    "width": 1440,
+    "height": 900,
+    "poster": {
+      "avif": "/media/site-whynot-3d/inicio.avif",
+      "jpg": "/media/site-whynot-3d/inicio.jpg"
+    },
+    "preview": null,
+    "full": null,
+    "images": [
+      {
+        "src": "/media/site-whynot-3d/inicio.avif",
+        "fallback": "/media/site-whynot-3d/inicio.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da WHYNOT: página inicial da WHYNOT LAB"
+      },
+      {
+        "src": "/media/site-whynot-3d/apps.avif",
+        "fallback": "/media/site-whynot-3d/apps.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da WHYNOT: os apps em profundidade, no redesign 3D"
+      },
+      {
+        "src": "/media/site-whynot-3d/dj.avif",
+        "fallback": "/media/site-whynot-3d/dj.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da WHYNOT: página do WHYNOT DJ"
+      }
+    ],
+    "source": "whynot-site docs/prints-22 (depois do redesign 3D, 10/12/2026) e captura da página do DJ"
   }
 }
