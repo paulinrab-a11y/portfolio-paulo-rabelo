@@ -5,12 +5,13 @@ import { clientes, contato, experiencias, perfil } from '@/data/perfil';
 import { servicos } from '@/data/servicos';
 import { abas, idiomas, slugAba, slugServicos } from '@/data/idiomas';
 import { textos } from '@/data/textos';
-import { trabalhos } from '@/data/trabalhos';
+import { novidades, trabalhos } from '@/data/trabalhos';
 import { legendasEm, perfilEm, servicosEm, trabalhosEm } from '@/data/traducoes';
 import { midia, temMidia, todasAsMidias } from '@/lib/midia';
 import { mesesDoPeriodo } from '@/lib/carreira';
 import { cortesDoReel, trabalhoDoTrecho } from '@/lib/reel';
 import { trabalhosDoServico } from '@/lib/servicos';
+import { daAba } from '@/lib/trabalhos';
 
 const raiz = join(__dirname, '..', '..');
 const publico = (url: string) => join(raiz, 'public', ...url.split('/').filter(Boolean));
@@ -128,6 +129,35 @@ describe('páginas de serviço', () => {
   it('toda categoria usada em trabalho tem página de serviço', () => {
     const cobertas = new Set(servicos.flatMap((s) => s.categorias));
     for (const t of trabalhos) for (const c of t.categorias) expect(cobertas.has(c), `${t.slug}: ${c}`).toBe(true);
+  });
+});
+
+describe('direct response, novidades e títulos de busca', () => {
+  it('aba e página de serviço mostram os mesmos trabalhos, com o anúncio da WHYNOT LAB primeiro', () => {
+    const esperado = ['whynot-lab-presta', 'vsl-e-anuncios', 'anuncio-ohc-ia'];
+    expect(daAba(trabalhos, 'direct-response').map((t) => t.slug)).toEqual(esperado);
+    const servico = servicos.find((s) => s.slug === 'direct-response');
+    expect(servico && trabalhosDoServico(servico, trabalhos).map((t) => t.slug)).toEqual(esperado);
+  });
+
+  it('toda novidade é um trabalho do site, e as duas primeiras são horizontais', () => {
+    for (const n of novidades) expect(trabalhos.map((t) => t.slug)).toContain(n.slug);
+    for (const n of novidades.slice(0, 2)) {
+      const m = midia(trabalhos.find((t) => t.slug === n.slug)?.midia ?? '');
+      expect(m.width, n.slug).toBeGreaterThan(m.height);
+    }
+  });
+
+  it('título da home e das abas cabem em 60 caracteres e as descrições em 160', () => {
+    for (const lang of idiomas) {
+      const { meta, abas: porAba, descricaoAba } = textos[lang];
+      expect(meta.tituloPadrao.length, lang).toBeLessThanOrEqual(60);
+      for (const d of [meta.descricao, meta.trabalhosDescricao, meta.servicosDescricao]) expect(d.length, d).toBeLessThanOrEqual(160);
+      for (const a of abas) {
+        expect(`${porAba[a].titulo} · Paulo Rabelo`.length, `${lang}: ${a}`).toBeLessThanOrEqual(60);
+        expect(descricaoAba(porAba[a].descricao).length, `${lang}: ${a}`).toBeLessThanOrEqual(160);
+      }
+    }
   });
 });
 

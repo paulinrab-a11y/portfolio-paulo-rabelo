@@ -11,6 +11,8 @@ const rotas = [
   '/sobre',
   '/cv',
   '/trabalhos/video',
+  '/trabalhos/direct-response',
+  '/trabalhos/app-financeiro',
   '/en',
   '/en/work/websites',
   '/es/servicios/sitios-web',

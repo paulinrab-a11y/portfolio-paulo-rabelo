@@ -41,13 +41,14 @@ export const caminhos: Record<Idioma, { base: string } & Record<Exclude<Pagina, 
  * Abas de trabalhos: cada uma fala com um tipo de vaga. Um trabalho pode
  * estar em mais de uma (ex.: UGC com IA é vídeo e marketing).
  */
-export const abas = ['video', 'sites', 'marketing', 'apps'] as const;
+export const abas = ['video', 'direct-response', 'sites', 'marketing', 'apps'] as const;
 
 export type Aba = (typeof abas)[number];
 
 /** Slug da aba na URL, por idioma: /trabalhos/video, /en/work/websites… */
 export const slugAba: Record<Aba, Record<Idioma, string>> = {
   video: { pt: 'video', en: 'video', es: 'video', zh: 'video' },
+  'direct-response': { pt: 'direct-response', en: 'direct-response', es: 'direct-response', zh: 'direct-response' },
   sites: { pt: 'sites', en: 'websites', es: 'sitios-web', zh: 'websites' },
   marketing: { pt: 'marketing', en: 'marketing', es: 'marketing', zh: 'marketing' },
   apps: { pt: 'apps', en: 'apps', es: 'apps', zh: 'apps' },

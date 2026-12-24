@@ -41,6 +41,14 @@ describe('metadadosPagina', () => {
   });
 });
 
+describe('metadadosPagina: abas de /trabalhos', () => {
+  it('a aba usa o título de busca dela, também no compartilhamento', () => {
+    const m = metadadosPagina('pt', { pagina: 'trabalhos', aba: 'direct-response' }, { titulo: 'Trabalhos: Direct response', descricao: 'd' });
+    expect(m.title).toBe('Direct response: VSL e anúncios');
+    expect(m.openGraph?.title).toBe('Direct response: VSL e anúncios');
+  });
+});
+
 describe('resumir', () => {
   it('não mexe no que cabe', () => {
     expect(resumir('Curto.')).toBe('Curto.');
