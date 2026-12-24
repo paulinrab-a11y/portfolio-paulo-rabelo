@@ -7,7 +7,7 @@ import { SeloIA } from '@/components/SeloIA';
 import type { Idioma } from '@/data/idiomas';
 import { textos } from '@/data/textos';
 import { type Categoria, categorias, type Trabalho } from '@/data/trabalhos';
-import { ehVideo, midia } from '@/lib/midia';
+import { ehVideo, enquadramento, midia, posterParaOtimizar } from '@/lib/midia';
 import { Flip } from '@/lib/flip';
 import { lerEstado, type Modo, montarBusca } from '@/lib/filtroUrl';
 import { gsap, useGSAP } from '@/lib/motion';
@@ -123,12 +123,11 @@ export function Indice({ lista, lang }: { lista: Trabalho[]; lang: Idioma }) {
                 <span className={`relative block overflow-hidden bg-carvao ${modo === 'lista' ? 'col-span-4 aspect-video sm:col-span-2' : 'aspect-[4/3]'}`}>
                   <ViewTransition name={`trabalho-${t.slug}`} share="trabalho" default="none">
                     <Image
-                      src={m.poster.avif}
+                      src={posterParaOtimizar(m)}
                       alt=""
                       fill
-                      unoptimized
-                      sizes={modo === 'lista' ? '200px' : '(min-width: 1024px) 33vw, 100vw'}
-                      className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                      sizes={modo === 'lista' ? '(min-width: 640px) 17vw, 33vw' : '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw'}
+                      className={`object-cover ${enquadramento(m)} transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100`}
                     />
                   </ViewTransition>
                   {t.feitoComIA && <SeloIA lang={lang} className="absolute top-2 left-2 scale-90 origin-top-left" />}

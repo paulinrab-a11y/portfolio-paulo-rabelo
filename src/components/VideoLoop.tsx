@@ -4,6 +4,8 @@ import Image from 'next/image';
 import { useEffect, useRef } from 'react';
 import { type Midia, proporcao } from '@/lib/midia';
 
+const AJUSTES = { cover: 'object-cover', contain: 'object-contain', topo: 'object-cover object-left-top' } as const;
+
 interface Props {
   midia: Midia;
   /** Texto alternativo do poster (o vídeo é mudo e decorativo em relação a ele) */
@@ -19,8 +21,8 @@ interface Props {
   preencher?: boolean;
   className?: string;
   sizes?: string;
-  /** contain: mostra o quadro inteiro (vertical dentro de monitor horizontal) */
-  ajuste?: 'cover' | 'contain';
+  /** contain: mostra o quadro inteiro (vertical dentro de monitor horizontal). topo: recorta a partir do canto de cima à esquerda (telas) */
+  ajuste?: keyof typeof AJUSTES;
   /** Recebe o elemento de vídeo (timecode do HUD) */
   aoMontar?: (v: HTMLVideoElement | null) => void;
 }
@@ -114,14 +116,14 @@ export function VideoLoop({ midia, alt, tocar = 'auto', prioridade = false, pree
         fill
         unoptimized
         sizes={sizes}
-        className={ajuste === 'contain' ? 'object-contain' : 'object-cover'}
+        className={AJUSTES[ajuste]}
         loading={prioridade ? 'eager' : 'lazy'}
         fetchPriority={prioridade ? 'high' : 'auto'}
       />
       {midia.preview && (
         <video
           ref={video}
-          className={`absolute inset-0 h-full w-full ${ajuste === 'contain' ? 'object-contain' : 'object-cover'} opacity-0 transition-opacity duration-300 data-[tocando]:opacity-100`}
+          className={`absolute inset-0 h-full w-full ${AJUSTES[ajuste]} opacity-0 transition-opacity duration-300 data-[tocando]:opacity-100`}
           muted
           loop
           playsInline

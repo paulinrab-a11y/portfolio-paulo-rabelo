@@ -9,7 +9,7 @@ import { abas, type Idioma } from '@/data/idiomas';
 import { textos } from '@/data/textos';
 import type { Trabalho } from '@/data/trabalhos';
 import { ehVideo, midia } from '@/lib/midia';
-import { gsap, MIDIA, type ScrollTrigger, useGSAP } from '@/lib/motion';
+import { gsap, MIDIA, ScrollTrigger, useGSAP } from '@/lib/motion';
 import { caminho } from '@/lib/rotas';
 
 interface Props {
@@ -34,6 +34,8 @@ export function Selecionados({ itens, lang }: Props) {
   const s = tx.selecionados;
   const raiz = useRef<HTMLElement>(null);
   const trilho = useRef<HTMLDivElement>(null);
+  /** Espaço vazio depois da seção: é a rolagem que ela passa presa (position: sticky) */
+  const pista = useRef<HTMLDivElement>(null);
   const gatilho = useRef<ScrollTrigger | null>(null);
   /** Centro de cada quadro (e do fim do rolo) em px, na coordenada do trilho */
   const centros = useRef<number[]>([]);
@@ -55,16 +57,23 @@ export function Selecionados({ itens, lang }: Props) {
       gsap.matchMedia().add(CONSULTA_PELICULA, () => {
         const el = trilho.current;
         const secao = raiz.current;
-        if (!el || !secao) return;
+        const espaco = pista.current;
+        if (!el || !secao || !espaco) return;
         const medir = () => {
           centros.current = [...el.querySelectorAll<HTMLElement>('[data-quadro], [data-fim-rolo]')].map((q) => q.offsetLeft + q.offsetWidth / 2);
         };
-        medir();
         // Da agulha sobre o primeiro quadro até a agulha sobre o fim do rolo
         const distancia = () => {
           const c = centros.current;
           return c.length > 1 ? c[c.length - 1] - c[0] : 0;
         };
+        // Antes de cada medição do ScrollTrigger: as seções de baixo já contam com a pista
+        const preparar = () => {
+          medir();
+          espaco.style.height = `${distancia()}px`;
+        };
+        preparar();
+        ScrollTrigger.addEventListener('refreshInit', preparar);
         const quadroNoAr = (x: number) => {
           const c = centros.current;
           const agulha = c[0] - x;
@@ -84,17 +93,23 @@ export function Selecionados({ itens, lang }: Props) {
             gsap.set(q, { rotateY: -d * 32, z: -Math.abs(d) * 260, transformPerspective: 1400, transformOrigin: d > 0 ? 'left center' : 'right center' });
           });
         };
+        const acompanhar = () => {
+          const x = Number(gsap.getProperty(el, 'x'));
+          acender(quadroNoAr(x));
+          inclinar(x);
+        };
         const tween = gsap.to(el, {
           x: () => -distancia(),
           ease: 'none',
+          // Também aqui, e não só no ScrollTrigger: o scrub continua depois da última rolagem, e o quadro aceso ficava para trás
+          onUpdate: acompanhar,
           scrollTrigger: {
-            trigger: secao,
+            // O pai, e não a seção: presa por sticky, ela muda de lugar com a rolagem
+            trigger: secao.parentElement,
             start: 'top top',
             end: () => `+=${distancia()}`,
-            pin: true,
             scrub: 0.5,
             invalidateOnRefresh: true,
-            onRefresh: medir,
             // Cada parada deixa um quadro inteiro sob a agulha
             snap: {
               snapTo: (p: number) => {
@@ -109,9 +124,7 @@ export function Selecionados({ itens, lang }: Props) {
             },
             onUpdate: (self) => {
               progresso.current = self.progress;
-              const x = Number(gsap.getProperty(el, 'x'));
-              acender(quadroNoAr(x));
-              inclinar(x);
+              acompanhar();
             },
           },
         });
@@ -120,6 +133,8 @@ export function Selecionados({ itens, lang }: Props) {
         acender(0);
         setPalco(true);
         return () => {
+          ScrollTrigger.removeEventListener('refreshInit', preparar);
+          espaco.style.height = '';
           gatilho.current = null;
           acender(null);
           setPalco(false);
@@ -159,82 +174,87 @@ export function Selecionados({ itens, lang }: Props) {
   };
 
   return (
-    <section ref={raiz} id="trabalhos" aria-labelledby="selecionados-titulo" className="pelicula margem relative isolate py-[clamp(72px,12vh,140px)]">
-      {palco && (
-        <div aria-hidden="true" className="absolute inset-0 -z-10">
-          <Palco3D posters={posters} progresso={progresso} />
+    <div>
+      <section ref={raiz} id="trabalhos" aria-labelledby="selecionados-titulo" className="pelicula margem relative isolate py-[clamp(72px,12vh,140px)]">
+        {palco && (
+          <div aria-hidden="true" className="absolute inset-0 -z-10">
+            <Palco3D posters={posters} progresso={progresso} />
+          </div>
+        )}
+        <div className="mb-10 flex items-end justify-between lg:mb-6 gap-6 border-b border-linha pb-6">
+          <div>
+            <p className="rotulo mb-3 text-rec">{s.rotulo}</p>
+            <h2 id="selecionados-titulo" className="titulo-display text-[clamp(48px,8vw,128px)]">
+              {s.titulo}
+            </h2>
+          </div>
+          <nav aria-label={tx.indice.abasAria} className="hidden shrink-0 md:block">
+            <ul className="rotulo flex gap-5 text-cinza">
+              {abas.map((a) => (
+                <li key={a}>
+                  <Link href={caminho(lang, { pagina: 'trabalhos', aba: a })} className="hover:text-creme">
+                    {tx.abas[a].nome}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link href={caminho(lang, { pagina: 'trabalhos' })} className="text-creme hover:text-rec">
+                  {s.todos}
+                </Link>
+              </li>
+            </ul>
+          </nav>
         </div>
-      )}
-      <div className="mb-10 flex items-end justify-between gap-6 border-b border-linha pb-6">
-        <div>
-          <p className="rotulo mb-3 text-rec">{s.rotulo}</p>
-          <h2 id="selecionados-titulo" className="titulo-display text-[clamp(48px,8vw,128px)]">
-            {s.titulo}
-          </h2>
+
+        <div className="pelicula-janela relative">
+          <div ref={trilho} className="pelicula-trilho" style={{ '--razao-primeiro': razao(itens[0]) } as React.CSSProperties}>
+            <ol className="pelicula-quadros">
+              {itens.map((t, i) => {
+                const m = midia(t.midia);
+                return (
+                  <li key={t.slug} data-quadro={i} data-ativo={ativo === i ? '' : undefined} className="pelicula-quadro" style={{ '--razao': razao(t) } as React.CSSProperties}>
+                    <Link href={caminho(lang, { pagina: 'trabalhos', trabalho: t.slug })} className="group block" onFocus={() => focar(i)}>
+                      <span className="pelicula-midia relative block overflow-hidden bg-carvao">
+                        <VideoLoop midia={m} alt="" tocar={ativo === i} preencher sizes="(min-width: 1024px) 60vw, 100vw" />
+                        {t.feitoComIA && <SeloIA lang={lang} className="absolute top-3 left-3" />}
+                        {ehVideo(m) && <span className="rotulo absolute right-3 bottom-3 bg-preto/80 px-2 py-1 text-creme">{tx.assistir}</span>}
+                      </span>
+                      <span className="mt-4 flex items-baseline gap-3">
+                        <span className="rotulo text-cinza tabular-nums">{String(i + 1).padStart(2, '0')}</span>
+                        <span className="titulo-display text-[clamp(30px,3vw,48px)] lg:text-[clamp(26px,2.4vw,42px)] transition-colors group-hover:text-rec group-focus-visible:text-rec">
+                          {t.titulo}
+                        </span>
+                      </span>
+                      <span className="mt-1 block text-cinza">{[t.cliente, t.funcao].filter(Boolean).join(' · ')}</span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ol>
+            {/* Fim do rolo: a última parada leva a todos os trabalhos */}
+            <div data-fim-rolo className="pelicula-fim">
+              <Link href={caminho(lang, { pagina: 'trabalhos' })} className="botao botao-rec">
+                {s.todos}
+              </Link>
+            </div>
+          </div>
+          <div aria-hidden="true" className="pelicula-agulha" />
         </div>
-        <nav aria-label={tx.indice.abasAria} className="hidden shrink-0 md:block">
-          <ul className="rotulo flex gap-5 text-cinza">
+
+        <nav aria-label={tx.indice.abasAria} className="mt-10 lg:hidden">
+          <ul className="flex flex-wrap gap-2">
             {abas.map((a) => (
               <li key={a}>
-                <Link href={caminho(lang, { pagina: 'trabalhos', aba: a })} className="hover:text-creme">
+                <Link href={caminho(lang, { pagina: 'trabalhos', aba: a })} className="botao text-creme">
                   {tx.abas[a].nome}
                 </Link>
               </li>
             ))}
-            <li>
-              <Link href={caminho(lang, { pagina: 'trabalhos' })} className="text-creme hover:text-rec">
-                {s.todos}
-              </Link>
-            </li>
           </ul>
         </nav>
-      </div>
-
-      <div className="pelicula-janela relative">
-        <div ref={trilho} className="pelicula-trilho" style={{ '--razao-primeiro': razao(itens[0]) } as React.CSSProperties}>
-          <ol className="pelicula-quadros">
-            {itens.map((t, i) => {
-              const m = midia(t.midia);
-              return (
-                <li key={t.slug} data-quadro={i} data-ativo={ativo === i ? '' : undefined} className="pelicula-quadro" style={{ '--razao': razao(t) } as React.CSSProperties}>
-                  <Link href={caminho(lang, { pagina: 'trabalhos', trabalho: t.slug })} className="group block" onFocus={() => focar(i)}>
-                    <span className="pelicula-midia relative block overflow-hidden bg-carvao">
-                      <VideoLoop midia={m} alt="" tocar={ativo === i} preencher sizes="(min-width: 1024px) 60vw, 100vw" />
-                      {t.feitoComIA && <SeloIA lang={lang} className="absolute top-3 left-3" />}
-                      {ehVideo(m) && <span className="rotulo absolute right-3 bottom-3 bg-preto/80 px-2 py-1 text-creme">{tx.assistir}</span>}
-                    </span>
-                    <span className="mt-4 flex items-baseline gap-3">
-                      <span className="rotulo text-cinza tabular-nums">{String(i + 1).padStart(2, '0')}</span>
-                      <span className="titulo-display text-[clamp(30px,3vw,48px)] transition-colors group-hover:text-rec group-focus-visible:text-rec">{t.titulo}</span>
-                    </span>
-                    <span className="mt-1 block text-cinza">{[t.cliente, t.funcao].filter(Boolean).join(' · ')}</span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ol>
-          {/* Fim do rolo: a última parada leva a todos os trabalhos */}
-          <div data-fim-rolo className="pelicula-fim">
-            <Link href={caminho(lang, { pagina: 'trabalhos' })} className="botao botao-rec">
-              {s.todos}
-            </Link>
-          </div>
-        </div>
-        <div aria-hidden="true" className="pelicula-agulha" />
-      </div>
-
-      <nav aria-label={tx.indice.abasAria} className="mt-10 lg:hidden">
-        <ul className="flex flex-wrap gap-2">
-          {abas.map((a) => (
-            <li key={a}>
-              <Link href={caminho(lang, { pagina: 'trabalhos', aba: a })} className="botao text-creme">
-                {tx.abas[a].nome}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
-    </section>
+      </section>
+      <div ref={pista} aria-hidden="true" />
+    </div>
   );
 }
 

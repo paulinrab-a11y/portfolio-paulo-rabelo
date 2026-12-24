@@ -5,7 +5,7 @@ import { SeloIA } from '@/components/SeloIA';
 import type { Idioma } from '@/data/idiomas';
 import type { Trabalho } from '@/data/trabalhos';
 import { t } from '@/lib/i18n';
-import { ehVideo, midia } from '@/lib/midia';
+import { ehVideo, enquadramento, midia, posterParaOtimizar } from '@/lib/midia';
 import { caminho } from '@/lib/rotas';
 
 /** Card simples de trabalho (páginas de serviço): poster, título e função. Recebe o trabalho já no idioma. O poster liga com a página do trabalho na troca de página (trabalho-<slug>). */
@@ -17,12 +17,11 @@ export function CardTrabalho({ trabalho, lang }: { trabalho: Trabalho; lang: Idi
         {/* Mesmo nome do índice: o poster voa até o topo da página do trabalho */}
         <ViewTransition name={`trabalho-${trabalho.slug}`} share="trabalho" default="none">
           <Image
-            src={m.poster.avif}
+            src={posterParaOtimizar(m)}
             alt=""
             fill
-            unoptimized
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-            className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+            className={`object-cover ${enquadramento(m)} transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100`}
           />
         </ViewTransition>
         {trabalho.feitoComIA && <SeloIA lang={lang} className="absolute top-2 left-2" />}

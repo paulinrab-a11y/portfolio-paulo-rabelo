@@ -42,7 +42,7 @@ export function PaginaLinks() {
       <p className="rotulo flex items-center gap-3 text-cinza">
         <span className="rec-ponto rec-pisca" /> Live de games
       </p>
-      <h1 className="titulo-display mt-3 text-[clamp(72px,22vw,148px)]">Paulinrab</h1>
+      <h1 className="titulo-display mt-3 text-[clamp(56px,20vw,118px)]">Paulinrab</h1>
       <p className="mt-5 max-w-[36ch] text-cinza">A live passa nos quatro canais ao mesmo tempo. Escolha onde assistir.</p>
 
       <section aria-labelledby="canais" className="mt-10">
@@ -79,7 +79,7 @@ export function PaginaLinks() {
         <h2 id="comunidade" className="rotulo text-cinza">
           Comunidade e apoio
         </h2>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+        <div className="mt-4 grid gap-3">
           <a href={live.discord.href} {...externo} className="botao botao-rec justify-between">
             Entrar no Discord <span className="tc normal-case tracking-normal">{live.discord.valor.replace('discord.gg/', '')}</span>
           </a>

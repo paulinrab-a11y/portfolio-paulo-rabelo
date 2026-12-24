@@ -10,8 +10,8 @@ import { ProximoCorte } from '@/components/trabalhos/ProximoCorte';
 import { abas, type Idioma, slugAba } from '@/data/idiomas';
 import { servicos } from '@/data/servicos';
 import { trabalhos } from '@/data/trabalhos';
-import { legendaEm, servicoEm, t as textosDe, trabalhoEm } from '@/lib/i18n';
-import { metadadosPagina } from '@/lib/metadados';
+import { legendaEm, perfilNo, servicoEm, t as textosDe, trabalhoEm } from '@/lib/i18n';
+import { imagemPeca, metadadosPagina } from '@/lib/metadados';
 import { ehVideo, fonteParaOtimizar, midia } from '@/lib/midia';
 import { caminho } from '@/lib/rotas';
 import { breadcrumbLd, trabalhoLd } from '@/lib/seo';
@@ -29,12 +29,11 @@ export function metadadosTrabalho(lang: Idioma, slug: string): Metadata {
   const base = buscar(trabalhos, slug);
   if (!base) return {};
   const t = trabalhoEm(base, lang);
-  const m = midia(t.midia);
   const tx = textosDe(lang);
   return metadadosPagina(
     lang,
     { pagina: 'trabalhos', trabalho: slug },
-    { titulo: t.titulo, descricao: `${t.texto.contexto}${tx.entrePalavras}${t.texto.oQueFiz}`, imagem: { url: m.poster.jpg, width: m.width, height: m.height } },
+    { titulo: t.titulo, descricao: `${t.texto.contexto}${tx.entrePalavras}${t.texto.oQueFiz}`, imagem: imagemPeca(lang, 'trabalhos', slug, t.titulo) },
   );
 }
 
@@ -49,13 +48,14 @@ export function PaginaTrabalho({ lang, slug }: { lang: Idioma; slug: string }) {
   const seguinte = trabalhoEm(proximo(trabalhos, t.slug), lang);
   const vertical = m.orientation === 'vertical';
   const video = ehVideo(m);
+  const trecho = m.full?.width && m.full.height ? { width: m.full.width, height: m.full.height } : m;
   // Duração do clipe no player (o trecho mostrado no site, não a obra original)
   const duracao = video ? (m.full?.duration ?? m.preview?.duration ?? 0) : 0;
   // A imagem principal já está no palco: não repete na galeria
   const galeria = (m.images ?? []).filter((i) => (i.label !== 'thumb' || !video) && i.src !== m.poster.avif);
 
   const palco = video ? (
-    <Player midia={m} titulo={t.titulo} lang={lang} className={vertical ? 'mx-auto max-h-[78svh] lg:mx-0' : 'w-full'} />
+    <Player midia={m} titulo={t.titulo} lang={lang} className="w-full" />
   ) : (
     <div className="relative bg-carvao" style={{ aspectRatio: `${m.width} / ${m.height}` }}>
       <Image src={m.poster.avif} alt={t.titulo} fill unoptimized sizes="(min-width: 1024px) 60vw, 100vw" className="object-contain" loading="eager" fetchPriority="high" />
@@ -86,25 +86,28 @@ export function PaginaTrabalho({ lang, slug }: { lang: Idioma; slug: string }) {
       />
       <div className={vertical || !video ? 'margem grade gap-y-10 pt-8 pb-16 lg:pt-12' : 'pb-12'}>
         {/* Player no topo: o trabalho é o conteúdo principal */}
-        <div className={vertical || !video ? 'relative col-span-12 lg:col-span-5' : 'relative mx-auto max-w-[1600px] lg:px-[var(--margem)] lg:pt-8'}>
-          {/* Monitor de fonte: o clipe na ilha de edição, com a trilha e a duração */}
-          <p className="rotulo mb-3 flex items-center justify-between gap-4 px-[var(--margem)] text-cinza lg:px-0">
-            <span className="flex items-center gap-2 text-creme">
-              <span className="rec-ponto" /> {tx.trabalho.fonte} · {t.trilha} {tx.trilhas[t.trilha]}
-            </span>
-            {duracao > 0 && <span className="tc text-creme">{timecode(duracao * 1000)}</span>}
-          </p>
-          <ViewTransition name={`trabalho-${t.slug}`} share="trabalho" default="none">
-            <div className="monitor relative">
-              {palco}
-              {/* Cantos do visor (só no desktop: no celular o vídeo vai de ponta a ponta) */}
-              <span aria-hidden="true" className="pointer-events-none absolute -top-2 -left-2 hidden h-5 w-5 border-t-2 border-l-2 border-creme/70 lg:block" />
-              <span aria-hidden="true" className="pointer-events-none absolute -top-2 -right-2 hidden h-5 w-5 border-t-2 border-r-2 border-creme/70 lg:block" />
-              <span aria-hidden="true" className="pointer-events-none absolute -bottom-2 -left-2 hidden h-5 w-5 border-b-2 border-l-2 border-creme/70 lg:block" />
-              <span aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-2 hidden h-5 w-5 border-r-2 border-b-2 border-creme/70 lg:block" />
-            </div>
-          </ViewTransition>
-          {t.feitoComIA && <SeloIA lang={lang} className="absolute top-3 left-3 lg:left-[calc(var(--margem)+12px)]" />}
+        <div className={vertical || !video ? 'col-span-12 lg:col-span-5' : 'mx-auto max-w-[1600px] lg:px-[var(--margem)] lg:pt-8'}>
+          {/* Peça vertical: rótulo e moldura na largura do quadro, que cabe na altura da tela */}
+          <div className="mx-auto lg:mx-0" style={video && vertical ? { width: `min(100%, calc(78svh * ${(trecho.width / trecho.height).toFixed(3)}))` } : undefined}>
+            {/* Monitor de fonte: o clipe na ilha de edição, com a trilha e a duração */}
+            <p className={`rotulo mb-3 flex items-center justify-between gap-4 text-cinza ${vertical || !video ? '' : 'px-[var(--margem)] lg:px-0'}`}>
+              <span className="flex items-center gap-2 text-creme">
+                <span className="rec-ponto" /> {tx.trabalho.fonte} · {t.trilha} {tx.trilhas[t.trilha]}
+              </span>
+              {duracao > 0 && <span className="tc text-creme">{timecode(duracao * 1000)}</span>}
+            </p>
+            <ViewTransition name={`trabalho-${t.slug}`} share="trabalho" default="none">
+              <div className="monitor relative">
+                {palco}
+                {/* Cantos do visor (só no desktop: no celular o vídeo vai de ponta a ponta) */}
+                <span aria-hidden="true" className="pointer-events-none absolute -top-2 -left-2 hidden h-5 w-5 border-t-2 border-l-2 border-creme/70 lg:block" />
+                <span aria-hidden="true" className="pointer-events-none absolute -top-2 -right-2 hidden h-5 w-5 border-t-2 border-r-2 border-creme/70 lg:block" />
+                <span aria-hidden="true" className="pointer-events-none absolute -bottom-2 -left-2 hidden h-5 w-5 border-b-2 border-l-2 border-creme/70 lg:block" />
+                <span aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-2 hidden h-5 w-5 border-r-2 border-b-2 border-creme/70 lg:block" />
+                {t.feitoComIA && <SeloIA lang={lang} className="pointer-events-none absolute top-3 left-3" />}
+              </div>
+            </ViewTransition>
+          </div>
         </div>
 
         <div className={vertical || !video ? 'col-span-12 lg:col-span-6 lg:col-start-7' : 'margem grade mt-10 gap-y-10'}>
@@ -139,22 +142,24 @@ export function PaginaTrabalho({ lang, slug }: { lang: Idioma; slug: string }) {
             )}
           </div>
 
-          <aside
-            aria-labelledby="creditos"
-            className={`cartela p-6 md:p-8 ${vertical || !video ? 'mt-12' : 'col-span-12 self-start lg:col-span-4 lg:col-start-9 lg:row-start-1 lg:row-span-2'}`}
-          >
-            <h2 id="creditos" className="rotulo mb-5 text-rec-escuro">
-              {tx.trabalho.creditos}
-            </h2>
-            <dl className="space-y-4">
-              {t.creditos.map((c) => (
-                <div key={c.rotulo} className="border-t border-preto/15 pt-3">
-                  <dt className="rotulo secundario">{c.rotulo}</dt>
-                  <dd className="mt-1 text-lg">{c.valor}</dd>
-                </div>
-              ))}
-            </dl>
-          </aside>
+          <div className={vertical || !video ? 'mt-12' : 'col-span-12 self-start lg:col-span-4 lg:col-start-9 lg:row-start-1 lg:row-span-2'}>
+            <aside aria-labelledby="creditos" className="cartela p-6 md:p-8">
+              <h2 id="creditos" className="rotulo mb-5 text-rec-escuro">
+                {tx.trabalho.creditos}
+              </h2>
+              <dl className="space-y-4">
+                {t.creditos.map((c) => (
+                  <div key={c.rotulo} className="border-t border-preto/15 pt-3">
+                    <dt className="rotulo secundario">{c.rotulo}</dt>
+                    <dd className="mt-1 text-lg">{c.valor}</dd>
+                  </div>
+                ))}
+              </dl>
+            </aside>
+            <a href={perfilNo(lang).contato.whatsapp.href} target="_blank" rel="noopener noreferrer" className="botao botao-rec mt-6">
+              {tx.servicos.whatsapp}
+            </a>
+          </div>
         </div>
       </div>
 

@@ -87,9 +87,14 @@ body {
 .titulo-display {
   font-family: var(--font-titulo);
   font-weight: 900;
-  line-height: 0.82;
+  /* Cedilha, til e circunflexo não encostam na linha vizinha */
+  line-height: 0.98;
   letter-spacing: -0.01em;
   text-transform: uppercase;
+}
+/* Só para título sem acento (o nome no herói e a cartela final): linhas coladas, como cartaz */
+.titulo-colado {
+  line-height: 0.82;
 }
 
 /*
@@ -484,11 +489,15 @@ html[data-abertura]:not([data-abertura-fim]) .abertura {
   display: none;
 }
 @media (min-width: 1024px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  /* Presa por sticky, e não pelo pin do ScrollTrigger: trocar position: fixed e relative contava como layout shift */
   .pelicula {
+    position: sticky;
+    top: 0;
     --altura-quadro: min(50vh, 520px);
     --vao: clamp(40px, 5vw, 96px);
     min-height: 100svh;
-    overflow: hidden;
+    /* clip, e não hidden: com hidden o foco do teclado rolava a seção para o lado */
+    overflow: clip;
     padding-top: calc(var(--cabecalho) + 24px);
     padding-bottom: 32px;
   }
