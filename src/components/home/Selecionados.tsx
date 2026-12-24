@@ -117,10 +117,13 @@ export function Selecionados({ itens, lang }: Props) {
                 const d = distancia();
                 if (!d) return p;
                 const alvos = c.map((x) => (x - c[0]) / d);
-                // p já vem com a velocidade projetada. O salto do foco no teclado para certo num quadro, mas conta como
-                // velocidade enorme e, em máquina lenta, o ímã levava até o fim do rolo: parado numa parada, fica nela.
-                const parada = alvos.find((a) => Math.abs(a - (st?.progress ?? p)) * d < 2);
-                return parada ?? alvos.reduce((a, b) => (Math.abs(b - p) < Math.abs(a - p) ? b : a), alvos[0]);
+                const perto = (v: number) => alvos.reduce((m, a, i) => (Math.abs(a - v) < Math.abs(alvos[m] - v) ? i : m), 0);
+                // p já vem com a velocidade projetada, que pode levar de uma vez ao fim do rolo. O embalo passa no
+                // máximo um quadro de onde a rolagem está; parada em cima de um quadro (foco do teclado), fica nele.
+                const real = st?.progress ?? p;
+                const aqui = perto(real);
+                if (Math.abs(alvos[aqui] - real) * d < 2) return alvos[aqui];
+                return alvos[Math.max(aqui - 1, Math.min(aqui + 1, perto(p)))];
               },
               duration: { min: 0.2, max: 0.5 },
               ease: 'power2.out',
@@ -200,12 +203,12 @@ export function Selecionados({ itens, lang }: Props) {
         <div className="mb-10 flex items-end justify-between lg:mb-6 gap-6 border-b border-linha pb-6">
           <div>
             <p className="rotulo mb-3 text-rec">{s.rotulo}</p>
-            <h2 id="selecionados-titulo" className="titulo-display text-[clamp(48px,8vw,128px)]">
+            <h2 id="selecionados-titulo" className="titulo-display text-[clamp(48px,8vw,128px)] lg:whitespace-nowrap">
               {s.titulo}
             </h2>
           </div>
-          <nav aria-label={tx.indice.abasAria} className="hidden shrink-0 md:block">
-            <ul className="rotulo flex gap-5 text-cinza">
+          <nav aria-label={tx.indice.abasAria} className="hidden md:block">
+            <ul className="rotulo flex flex-wrap justify-end gap-x-5 gap-y-2 text-cinza">
               {abas.map((a) => (
                 <li key={a}>
                   <Link href={caminho(lang, { pagina: 'trabalhos', aba: a })} className="hover:text-creme">
