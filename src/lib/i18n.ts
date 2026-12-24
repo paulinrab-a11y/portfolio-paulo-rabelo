@@ -33,6 +33,11 @@ export function legendaEm(legenda: string | undefined, lang: Idioma): string | u
 
 const MENSAGEM_PT = 'Oi, Paulo! Vi seu portfólio e quero falar sobre um projeto.';
 
+/** Conversa no WhatsApp do Paulo com a mensagem já escrita */
+export function linkWhatsapp(mensagem: string): string {
+  return `https://wa.me/5511975231957?text=${encodeURIComponent(mensagem)}`;
+}
+
 /** Perfil, contato, experiência e formação no idioma */
 export function perfilNo(lang: Idioma) {
   const tr = lang === 'pt' ? null : perfilEm[lang];
@@ -56,7 +61,7 @@ export function perfilNo(lang: Idioma) {
     bio: tr?.bio ?? [...perfil.bio],
     manifesto: tr?.manifesto ?? manifesto,
     contato: {
-      whatsapp: { ...contato.whatsapp, rotulo: rotulos.whatsapp, href: `https://wa.me/5511975231957?text=${encodeURIComponent(mensagem)}` },
+      whatsapp: { ...contato.whatsapp, rotulo: rotulos.whatsapp, href: linkWhatsapp(mensagem) },
       email: { ...contato.email, rotulo: rotulos.email },
       linkedin: { ...contato.linkedin, rotulo: rotulos.linkedin },
       instagram: { ...contato.instagram, rotulo: rotulos.instagram },

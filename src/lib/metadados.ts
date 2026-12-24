@@ -63,7 +63,11 @@ export const viewport: Viewport = {
  * Metadados de uma página interna. O Next não mescla o openGraph do layout
  * com o da página: tudo que o layout define precisa ser repetido aqui.
  */
-export function metadadosPagina(lang: Idioma, ref: Ref, dados: { titulo: string; descricao: string; imagem?: { url: string; width?: number; height?: number } }): Metadata {
+export function metadadosPagina(
+  lang: Idioma,
+  ref: Ref,
+  dados: { titulo: string; descricao: string; imagem?: { url: string; width?: number; height?: number; alt?: string } },
+): Metadata {
   const descricao = resumir(dados.descricao);
   // Aba de /trabalhos tem título de busca próprio ("Trabalhos: Vídeo" não diz o que há na página)
   const titulo = ref.aba ? t(lang).abas[ref.aba].titulo : dados.titulo;

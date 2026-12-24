@@ -40,6 +40,12 @@ O brief está em `docs/BRIEF-ORIGINAL.md` e o plano com as decisões em `docs/PL
 - Texto em português do Brasil, primeira pessoa, frases curtas. Sem travessão. Sem frase de anúncio.
 - A pasta acima de `site/` é material bruto, só leitura. Nunca abra nem copie arquivos `.env*`.
 
+## Vitrines
+
+- `/direct-response`, `/edicao`, `/marketing`, `/apps` e `/sites` (e equivalentes em `/en`, `/es`, `/zh`) são links que o Paulo manda a quem contrata aquele tipo de trabalho. Mostram só aquele tipo: sem o menu, sem o rodapé e sem link para outras áreas. Ficam `noindex` e fora do sitemap.
+- Lista de trabalhos e textos em `src/data/vitrines.ts`; slugs em `src/data/idiomas.ts`. O texto não afirma nada que os trabalhos da lista não mostrem. O primeiro trabalho com vídeo abre a página.
+- Mudou o título ou o trabalho que abre a vitrine: rode `npm run og`.
+
 ## Visual
 
 - Uma cor de acento só (`--color-rec`). Fontes: Big Shoulders, JetBrains Mono e Instrument Sans. Proibidas: Inter, Roboto, Arial, Poppins, Space Grotesk, Montserrat.
@@ -64,7 +70,7 @@ O brief está em `docs/BRIEF-ORIGINAL.md` e o plano com as decisões em `docs/PL
 ## Scripts
 
 - `npm run cv:pdf`: gera o PDF do CV em todos os idiomas (`public/paulo-rabelo-cv*.pdf`) a partir das páginas de CV. Rode depois de mudar experiência, formação ou contato.
-- `npm run og`: gera `public/og/home*.jpg` (imagem de compartilhamento em todos os idiomas) com o servidor em `localhost:3400`.
+- `npm run og`: gera `public/og/home*.jpg` (imagem de compartilhamento em todos os idiomas) e `public/og/vitrine-*.jpg` com o servidor em `localhost:3400`.
 - `node scripts/prints.mjs`: prints de conferência em `reports/prints/`.
 - `node scripts/gravar-sites.mjs`: grava os sites no ar (precisa de `FFMPEG`). A gravação do Passem a Respeitar tem de parar antes da seção do clipe inédito.
 - `node scripts/grao.mjs`: tile do grão.
