@@ -196,7 +196,7 @@ test.describe('herói: monitor e mini timeline do reel', () => {
     await expect(cortes).toHaveCount(16);
     for (const href of await cortes.evaluateAll((els) => els.map((e) => e.getAttribute('href')))) expect(href).toMatch(/^\/trabalhos\/[a-z0-9-]+$/);
     const noMonitor = page.locator('section[aria-labelledby="heroi-nome"] a.link-monitor');
-    await expect(noMonitor).toHaveAttribute('href', '/trabalhos/clipe-eu-sou-coyote');
+    await expect(noMonitor).toHaveAttribute('href', '/trabalhos/fashion-film-the-invisible-force');
   });
 
   test('o nome do trabalho em tela troca no corte e bate com o clipe aceso', { tag: '@video' }, async ({ page, browserName }) => {
@@ -208,7 +208,7 @@ test.describe('herói: monitor e mini timeline do reel', () => {
         link: document.querySelector('section[aria-labelledby="heroi-nome"] a.link-monitor')?.getAttribute('href'),
         clipe: document.querySelector('[data-corte][data-ativo]')?.getAttribute('href'),
       }));
-    await expect.poll(async () => (await estado()).link, { timeout: 15_000 }).not.toBe('/trabalhos/clipe-eu-sou-coyote');
+    await expect.poll(async () => (await estado()).link, { timeout: 15_000 }).not.toBe('/trabalhos/fashion-film-the-invisible-force');
     await expect
       .poll(async () => {
         const e = await estado();

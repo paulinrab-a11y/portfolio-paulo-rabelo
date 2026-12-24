@@ -1,102 +1,102 @@
 {
   "hero": {
     "orientation": "horizontal",
-    "width": 960,
-    "height": 540,
+    "width": 1600,
+    "height": 900,
     "poster": {
-      "avif": "/media/hero/poster-3.avif",
-      "jpg": "/media/hero/poster-3.jpg"
+      "avif": "/media/hero/poster-4.avif",
+      "jpg": "/media/hero/poster-4.jpg"
     },
     "preview": {
-      "mp4": "/media/hero/loop-3.mp4",
-      "webm": "/media/hero/loop-3.webm",
+      "mp4": "/media/hero/loop-4.mp4",
+      "webm": "/media/hero/loop-4.webm",
       "duration": 19.2,
       "in": null,
       "out": null
     },
     "full": null,
     "images": [],
-    "source": "Clipes Sopranos, Eu Sou Coyote e Santxx, Reels do Hora Bolas, vídeos da WHYNOT LAB, sites, podcast, YouTube, visualizer e UGC (full.mp4 de cada um)",
+    "source": "Originais em alta: fashion film The Invisible Force, clipes Sopranos e Eu Sou Coyote, A última tacada, escada 3D, reels e campanhas do Hora Bolas, WHYNOT LAB, Rabelo Design, visualizer, YouTube e os sites OHC e MH Phones",
     "shots": [
       {
-        "from": "coy",
-        "in": "00:00:00:18",
-        "out": "00:00:01:24"
+        "from": "fil",
+        "in": "00:00:14:00",
+        "out": "00:00:15:18"
       },
       {
-        "from": "hb",
+        "from": "tac",
+        "in": "00:00:04:03",
+        "out": "00:00:05:13"
+      },
+      {
+        "from": "esc",
         "in": "00:00:04:00",
-        "out": "00:00:05:06"
+        "out": "00:00:05:18"
       },
       {
         "from": "sop",
-        "in": "00:01:36:00",
-        "out": "00:01:37:06"
+        "in": "00:02:09:27",
+        "out": "00:02:11:03"
       },
       {
-        "from": "wnl",
-        "in": "00:00:12:00",
-        "out": "00:00:13:06"
+        "from": "hb",
+        "in": "00:00:19:03",
+        "out": "00:00:20:03"
+      },
+      {
+        "from": "coy",
+        "in": "00:00:48:12",
+        "out": "00:00:49:15"
+      },
+      {
+        "from": "rab",
+        "in": "00:00:10:12",
+        "out": "00:00:11:24"
       },
       {
         "from": "ohc",
-        "in": "00:00:03:00",
-        "out": "00:00:04:06"
+        "in": "00:00:01:21",
+        "out": "00:00:02:27"
       },
       {
-        "from": "coy",
-        "in": "00:00:40:00",
-        "out": "00:00:41:06"
+        "from": "cam",
+        "in": "00:00:01:00",
+        "out": "00:00:02:00"
       },
       {
-        "from": "hb",
-        "in": "00:00:06:00",
-        "out": "00:00:07:06"
-      },
-      {
-        "from": "yt",
-        "in": "00:00:20:00",
-        "out": "00:00:21:06"
-      },
-      {
-        "from": "sop",
-        "in": "00:01:20:00",
-        "out": "00:01:21:06"
-      },
-      {
-        "from": "vis",
-        "in": "00:00:10:00",
-        "out": "00:00:11:06"
+        "from": "fil",
+        "in": "00:01:24:09",
+        "out": "00:01:25:21"
       },
       {
         "from": "wnl",
-        "in": "00:00:08:00",
-        "out": "00:00:09:06"
-      },
-      {
-        "from": "clip",
-        "in": "00:03:49:03",
-        "out": "00:03:50:09"
-      },
-      {
-        "from": "pod",
-        "in": "00:00:30:00",
-        "out": "00:00:31:06"
-      },
-      {
-        "from": "ugc",
-        "in": "00:00:10:00",
-        "out": "00:00:11:06"
+        "in": "00:00:02:09",
+        "out": "00:00:03:12"
       },
       {
         "from": "sop",
-        "in": "00:01:44:00",
-        "out": "00:01:45:06"
+        "in": "00:01:37:12",
+        "out": "00:01:38:15"
+      },
+      {
+        "from": "vis",
+        "in": "00:00:19:00",
+        "out": "00:00:20:06"
+      },
+      {
+        "from": "yt",
+        "in": "00:00:01:00",
+        "out": "00:00:02:06"
       },
       {
         "from": "mh",
-        "in": "00:00:04:00",
-        "out": "00:00:05:06"
+        "in": "00:00:00:20",
+        "out": "00:00:01:17"
+      },
+      {
+        "from": "fil",
+        "in": "00:01:36:18",
+        "out": "00:01:37:14"
       }
     ],
     "note": "Reel montado em 05/11/2026 com takes de vários trabalhos; verticais sobre fundo desfocado."
