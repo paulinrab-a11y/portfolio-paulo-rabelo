@@ -45,7 +45,7 @@ export const perfilEm: Record<Traduzido, TraducaoPerfil> = {
     disponibilidade: 'I make ad creatives for advertisers and I am open to video editor or motion designer roles, in São Paulo or remote.',
     funcaoCurta: 'editing · motion · art direction',
     cidade: 'São Paulo, Brazil',
-    servicos: ['Video editing', 'Direct response', 'Motion design and VFX', 'Color grading', 'Art direction', 'Generative AI video', 'Websites', 'Social media', 'Photography'],
+    servicos: ['Video editing', 'Direct response', 'Motion design and VFX', 'Color grading', 'Art direction', 'Generative AI video', 'Websites', 'Apps', 'Social media', 'Photography'],
     ferramentas: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Canva', 'Generative AI (Higgsfield)'],
     bio: [
       'I am a video editor, motion designer and art director based in São Paulo, Brazil.',
@@ -79,7 +79,7 @@ export const perfilEm: Record<Traduzido, TraducaoPerfil> = {
     disponibilidade: 'Hago creatividades para anunciantes y sigo abierto a puestos de editor o motion designer, en São Paulo o remoto.',
     funcaoCurta: 'edición · motion · dirección de arte',
     cidade: 'São Paulo, Brasil',
-    servicos: ['Edición de vídeo', 'Direct response', 'Motion design y VFX', 'Color grading', 'Dirección de arte', 'Vídeo con IA generativa', 'Sitios web', 'Redes sociales', 'Fotografía'],
+    servicos: ['Edición de vídeo', 'Direct response', 'Motion design y VFX', 'Color grading', 'Dirección de arte', 'Vídeo con IA generativa', 'Sitios web', 'Apps', 'Redes sociales', 'Fotografía'],
     ferramentas: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Canva', 'IA generativa (Higgsfield)'],
     bio: [
       'Soy editor de vídeo, motion designer y director de arte en São Paulo, Brasil.',
@@ -113,7 +113,7 @@ export const perfilEm: Record<Traduzido, TraducaoPerfil> = {
     disponibilidade: '我为广告主制作广告素材，也欢迎视频剪辑师或动态设计师的职位，圣保罗或远程均可。',
     funcaoCurta: '剪辑 · 动态设计 · 艺术指导',
     cidade: '巴西圣保罗',
-    servicos: ['视频剪辑', '直接响应广告', '动态设计与视觉特效', '调色', '艺术指导', '生成式 AI 视频', '网站', '社交媒体', '摄影'],
+    servicos: ['视频剪辑', '直接响应广告', '动态设计与视觉特效', '调色', '艺术指导', '生成式 AI 视频', '网站', '应用', '社交媒体', '摄影'],
     ferramentas: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Canva', '生成式 AI（Higgsfield）'],
     bio: [
       '我是巴西圣保罗的视频剪辑师、动态设计师和艺术总监。',
@@ -147,6 +147,62 @@ export const perfilEm: Record<Traduzido, TraducaoPerfil> = {
 
 export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = {
   en: {
+    'whynot-lab-presta': {
+      titulo: 'Any good or not?',
+      cliente: 'WHYNOT LAB',
+      funcao: 'Editing and motion, with AI narration',
+      texto: {
+        contexto: 'Direct response ad for WHYNOT LAB, the free DAW I am building. It starts from an objection, "a free DAW is no good", and answers by testing the app.',
+        oQueFiz: 'I built the ad in four steps: the objection, the demo of a beat made from scratch, the zero price and the call to comment and get the link. I did the edit, the motion and the word-by-word captions. The narration was generated with AI.',
+      },
+      creditos: [
+        { rotulo: 'Brand', valor: 'WHYNOT LAB' },
+        { rotulo: 'Format', valor: 'Vertical direct response ad, 38 s' },
+        { rotulo: 'Voice', valor: 'AI-generated narration' },
+        { rotulo: 'My role', valor: 'Editing, motion, captions and a soundtrack made in WHYNOT LAB' },
+      ],
+    },
+    'hora-bolas-ultima-tacada': {
+      titulo: 'The last shot of 2026',
+      cliente: 'Hora Bolas Club',
+      funcao: '3D animation and editing',
+      texto: {
+        contexto: "3D Reel for New Year's Eve at Hora Bolas Club in Lavras (MG): a game of pool closes 2026 and opens 2027.",
+        oQueFiz: 'I made the table, the balls and the bar lighting in 3D. The break lands on the drop, the balls carry scenes from the year and, from the pocket, 2027 rises with the call to book. The table sounds were created for the video.',
+      },
+      creditos: [
+        { rotulo: 'Client', valor: 'Hora Bolas Club, Lavras (MG)' },
+        { rotulo: 'Format', valor: 'Vertical Reel, 22 s' },
+        { rotulo: 'Made with', valor: 'Blender (Cycles)' },
+        { rotulo: 'Music', valor: 'Baile Noturno, by WHYNOT LAB' },
+      ],
+    },
+    'reel-escada-3d': {
+      titulo: '3D staircase Reel',
+      cliente: 'Rabelo Design',
+      funcao: '3D animation and editing',
+      texto: {
+        contexto: 'Reel for the Rabelo Design furniture workshop: a wooden staircase breaks into floating pieces and puts itself back together, step by step.',
+        oQueFiz: 'I started from real footage of the staircase. I animated the steps, balusters and handrail in 3D, one fit per beat, and went back to the real footage on the last fit.',
+      },
+      creditos: [
+        { rotulo: 'Client', valor: 'Rabelo Design' },
+        { rotulo: 'Format', valor: 'Vertical Reel, 12 s' },
+        { rotulo: 'Soundtrack', valor: 'Made for the video' },
+      ],
+    },
+    'app-financeiro': {
+      titulo: 'Finance app',
+      funcao: 'Building an app for small businesses',
+      texto: {
+        contexto: 'Finance app for small businesses, with an open demo anyone can use without signing in. Everything on the screens is fictional: the company, the names and the amounts.',
+        oQueFiz: 'I built the app: bills to pay and to receive, the monthly profit with the owner’s withdrawal, a cash simulation for the coming weeks, charging with Pix, the bank statement, the calendar and alerts for what needs attention. In the demo, you can set the company’s name, color and line of business.',
+      },
+      creditos: [
+        { rotulo: 'Platform', valor: 'Web, on desktop and phone' },
+        { rotulo: 'Demo', valor: 'Open, no sign-in, with a fictional company' },
+      ],
+    },
     'fashion-film-the-invisible-force': {
       titulo: 'The Invisible Force fashion film',
       funcao: 'Filming, editing, color and sound',
@@ -259,7 +315,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Booking open',
       funcao: 'Editing and motion',
       texto: {
-        contexto: 'A showcase of the music videos I shot, edited, colored and did VFX for, to open bookings for new videos.',
+        contexto: 'A showcase of the music videos I edited, with color and VFX, to open bookings for new videos.',
         oQueFiz: 'I put the showcase together with moments from Coyote, Krueger, Tony Soprano, 300 por Hora, Rockstar and Forza, plus the WHYNOT LAB and Hora Bolas motion.',
       },
       creditos: [
@@ -293,8 +349,8 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Rabelo Design',
       funcao: 'Editing and motion',
       texto: {
-        contexto: "Instagram Reels for Rabelo Design, a custom furniture workshop: the path from the workshop to the client's home and a custom sideboard.",
-        oQueFiz: 'I edited the Reels, with the titles and the brand signature.',
+        contexto: "Instagram Reels for Rabelo Design, a custom furniture workshop: the path from the workshop to the client's home, a custom sideboard and the sideboard box that lights up when it opens.",
+        oQueFiz: 'I edited the Reels. Two have on-screen titles, one tells it all with images only, and all of them end with the brand signature.',
       },
       creditos: [
         { rotulo: 'Client', valor: 'Rabelo Design' },
@@ -501,7 +557,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-contas-rabelo': {
       titulo: 'Workshop bills',
       cliente: 'Rabelo Design',
-      funcao: 'Building a bills-to-pay app',
+      funcao: 'Building a bills-to-pay and bills-to-receive app',
       texto: {
         contexto: "A bills-to-pay and bills-to-receive app for the Rabelo Design furniture workshop, with light and dark modes. The screens show sample bills, without the company's real data.",
         oQueFiz: 'I built the app: bills to pay are split into overdue, due today and the next days, each with a paid button. It has money to receive by job, the monthly summary, month by month, the staff time clock and the contracts. Every day at 8 am, what falls due arrives on Telegram.',
@@ -552,7 +608,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
         contexto: 'An app and a browser extension that download video as MP4 or audio as MP3 from a link.',
         oQueFiz: 'I built the app: a link queue, whole playlists, quality selection and a command line for AI assistants to use. The extension works in Chrome, Edge, Brave, Opera and Firefox, on Windows and Mac.',
       },
-      creditos: [{ rotulo: 'Platform', valor: 'Windows' }],
+      creditos: [{ rotulo: 'Platform', valor: 'Windows; on Mac, through the browser extension' }],
     },
     'app-jarvis': {
       titulo: 'Jarvis',
@@ -568,6 +624,63 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     },
   },
   es: {
+    'whynot-lab-presta': {
+      titulo: '¿Sirve o no sirve?',
+      cliente: 'WHYNOT LAB',
+      funcao: 'Edición y motion, con narración de IA',
+      texto: {
+        contexto: 'Anuncio de respuesta directa de WHYNOT LAB, la DAW gratuita que estoy creando. Parte de una objeción, "una DAW gratis no sirve", y responde probando la app.',
+        oQueFiz: 'Armé el anuncio en cuatro pasos: la objeción, la demostración de un beat hecho desde cero, el precio cero y la llamada para comentar y recibir el enlace. Hice la edición, el motion y los subtítulos palabra por palabra. La narración se generó con IA.',
+      },
+      creditos: [
+        { rotulo: 'Marca', valor: 'WHYNOT LAB' },
+        { rotulo: 'Formato', valor: 'Anuncio vertical de respuesta directa, 38 s' },
+        { rotulo: 'Voz', valor: 'Narración generada con IA' },
+        { rotulo: 'Mi rol', valor: 'Edición, motion, subtítulos y música hecha en WHYNOT LAB' },
+      ],
+    },
+    'hora-bolas-ultima-tacada': {
+      titulo: 'El último tiro de 2026',
+      cliente: 'Hora Bolas Club',
+      funcao: 'Animación 3D y edición',
+      texto: {
+        contexto: 'Reel en 3D para la Nochevieja de Hora Bolas Club, en Lavras (MG): una partida de billar cierra 2026 y abre 2027.',
+        oQueFiz: 'Hice la mesa, las bolas y la luz del bar en 3D. El tiro estalla en el drop de la música, las bolas traen escenas del año y, de la tronera, sube 2027 con la llamada para reservar. Los sonidos de la mesa se crearon para el vídeo.',
+      },
+      creditos: [
+        { rotulo: 'Cliente', valor: 'Hora Bolas Club, Lavras (MG)' },
+        { rotulo: 'Formato', valor: 'Reel vertical, 22 s' },
+        { rotulo: 'Hecho en', valor: 'Blender (Cycles)' },
+        { rotulo: 'Música', valor: 'Baile Noturno, de WHYNOT LAB' },
+      ],
+    },
+    'reel-escada-3d': {
+      titulo: 'Reel de la escalera en 3D',
+      cliente: 'Rabelo Design',
+      funcao: 'Animación 3D y edición',
+      texto: {
+        contexto: 'Reel para la carpintería Rabelo Design: una escalera de madera se suelta en piezas en el aire y vuelve a montarse, peldaño a peldaño.',
+        oQueFiz: 'Partí de un vídeo real de la escalera. Animé en 3D los peldaños, los balaustres y el pasamanos, con un encaje por golpe de ritmo, y volví al vídeo real en el último encaje.',
+      },
+      creditos: [
+        { rotulo: 'Cliente', valor: 'Rabelo Design' },
+        { rotulo: 'Formato', valor: 'Reel vertical, 12 s' },
+        { rotulo: 'Banda sonora', valor: 'Hecha para el vídeo' },
+      ],
+    },
+    'app-financeiro': {
+      titulo: 'App financiera',
+      funcao: 'Creación de una app para pequeñas empresas',
+      texto: {
+        contexto: 'App financiera para pequeñas empresas, con una demostración abierta que cualquiera usa sin iniciar sesión. Todo en las pantallas es ficticio: la empresa, los nombres y los importes.',
+        oQueFiz:
+          'Creé la app: cuentas por pagar y por cobrar, el beneficio del mes con el retiro del dueño, la simulación de la caja de las próximas semanas, el cobro con Pix, el extracto del banco, la agenda y los avisos de lo que merece atención. En la demostración se puede poner el nombre, el color y el ramo de la empresa.',
+      },
+      creditos: [
+        { rotulo: 'Plataforma', valor: 'Web, en el ordenador y en el móvil' },
+        { rotulo: 'Demostración', valor: 'Abierta, sin iniciar sesión, con empresa ficticia' },
+      ],
+    },
     'fashion-film-the-invisible-force': {
       titulo: 'Fashion film The Invisible Force',
       funcao: 'Rodaje, edición, color y sonido',
@@ -680,7 +793,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Agenda abierta',
       funcao: 'Edición y motion',
       texto: {
-        contexto: 'Vitrina de los videoclips que grabé, edité, coloreé y a los que hice VFX, para abrir la agenda de clips.',
+        contexto: 'Vitrina de los videoclips que edité, con color y VFX, para abrir la agenda de clips.',
         oQueFiz: 'Armé la vitrina con fragmentos de Coyote, Krueger, Tony Soprano, 300 por Hora, Rockstar y Forza, con el motion de WHYNOT LAB y de Hora Bolas.',
       },
       creditos: [
@@ -714,8 +827,8 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Rabelo Design',
       funcao: 'Edición y motion',
       texto: {
-        contexto: 'Reels para el Instagram de Rabelo Design, carpintería a medida: el camino del taller a la casa del cliente y un aparador a medida.',
-        oQueFiz: 'Edité los Reels, con los títulos y la firma de la marca.',
+        contexto: 'Reels para el Instagram de Rabelo Design, carpintería a medida: el camino del taller a la casa del cliente, un aparador a medida y la caja del aparador que se enciende al abrirse.',
+        oQueFiz: 'Edité los Reels. Dos tienen títulos en pantalla, uno lo cuenta todo solo con imágenes, y todos cierran con la firma de la marca.',
       },
       creditos: [
         { rotulo: 'Cliente', valor: 'Rabelo Design' },
@@ -922,7 +1035,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-contas-rabelo': {
       titulo: 'Cuentas del taller',
       cliente: 'Rabelo Design',
-      funcao: 'Creación de una app de cuentas por pagar',
+      funcao: 'Creación de una app de cuentas por pagar y por cobrar',
       texto: {
         contexto: 'App de cuentas por pagar y por cobrar para la carpintería Rabelo Design, con modo claro y oscuro. Las pantallas muestran cuentas de ejemplo, sin los datos reales de la empresa.',
         oQueFiz: 'Creé la app: las cuentas por pagar se separan en atrasadas, vencen hoy y próximos días, cada una con el botón de ya pagué. Tiene las cuentas por cobrar por obra, el resumen del mes, mes a mes, el fichaje de los empleados y los contratos. Cada día a las 8 h, lo que vence llega a Telegram.',
@@ -973,7 +1086,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
         contexto: 'App y extensión de navegador que descargan vídeo en MP4 o audio en MP3 desde un enlace.',
         oQueFiz: 'Creé la app: cola de enlaces, playlists completas, elección de calidad y una línea de comandos para que la usen asistentes de IA. La extensión funciona en Chrome, Edge, Brave, Opera y Firefox, en Windows y Mac.',
       },
-      creditos: [{ rotulo: 'Plataforma', valor: 'Windows' }],
+      creditos: [{ rotulo: 'Plataforma', valor: 'Windows; en Mac, con la extensión de navegador' }],
     },
     'app-jarvis': {
       titulo: 'Jarvis',
@@ -989,6 +1102,62 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     },
   },
   zh: {
+    'whynot-lab-presta': {
+      titulo: '好用还是不好用？',
+      cliente: 'WHYNOT LAB',
+      funcao: '剪辑与动态设计，AI 配音',
+      texto: {
+        contexto: '我正在开发的免费 DAW WHYNOT LAB 的直接响应广告。从“免费的 DAW 不好用”这个质疑出发，用实测来回答。',
+        oQueFiz: '广告分四步：质疑、从零做一段 beat 的演示、零价格，以及引导评论获取链接。我负责剪辑、动态设计和逐字字幕。旁白由 AI 生成。',
+      },
+      creditos: [
+        { rotulo: '品牌', valor: 'WHYNOT LAB' },
+        { rotulo: '格式', valor: '竖屏直接响应广告，38 秒' },
+        { rotulo: '配音', valor: 'AI 生成的旁白' },
+        { rotulo: '我的职责', valor: '剪辑、动态设计、字幕，以及用 WHYNOT LAB 制作的配乐' },
+      ],
+    },
+    'hora-bolas-ultima-tacada': {
+      titulo: '2026 年的最后一杆',
+      cliente: 'Hora Bolas Club',
+      funcao: '3D 动画与剪辑',
+      texto: {
+        contexto: '为位于拉夫拉斯（米纳斯吉拉斯州）的 Hora Bolas Club 跨年夜制作的 3D Reel：一局台球送走 2026，迎来 2027。',
+        oQueFiz: '我用 3D 制作了球台、台球和酒吧灯光。开球正好落在音乐的 drop 上，球里映出这一年的画面，最后 2027 从球袋中升起，并引导订位。球台的音效是为这支视频专门制作的。',
+      },
+      creditos: [
+        { rotulo: '客户', valor: 'Hora Bolas Club，拉夫拉斯（米纳斯吉拉斯州）' },
+        { rotulo: '格式', valor: '竖屏 Reel，22 秒' },
+        { rotulo: '制作工具', valor: 'Blender（Cycles）' },
+        { rotulo: '音乐', valor: 'Baile Noturno，来自 WHYNOT LAB' },
+      ],
+    },
+    'reel-escada-3d': {
+      titulo: '3D 楼梯 Reel',
+      cliente: 'Rabelo Design',
+      funcao: '3D 动画与剪辑',
+      texto: {
+        contexto: '为木作工坊 Rabelo Design 制作的 Reel：一座木楼梯在空中散成零件，再一级一级重新拼好。',
+        oQueFiz: '素材来自楼梯的真实视频。我用 3D 制作了踏板、栏杆柱和扶手的动画，每一拍装上一件，最后一件装好时回到真实画面。',
+      },
+      creditos: [
+        { rotulo: '客户', valor: 'Rabelo Design' },
+        { rotulo: '格式', valor: '竖屏 Reel，12 秒' },
+        { rotulo: '配乐', valor: '为这支视频制作' },
+      ],
+    },
+    'app-financeiro': {
+      titulo: '财务应用',
+      funcao: '为小企业开发一款应用',
+      texto: {
+        contexto: '面向小企业的财务应用，有一个无需登录、人人可用的公开演示。截图中的公司、姓名和金额全部是虚构的。',
+        oQueFiz: '我开发了这个应用：应付和应收账款、含老板提款的月度利润、未来几周的现金模拟、Pix 收款、银行对账单、日程，以及需要关注事项的提醒。在演示中可以设置公司的名称、颜色和行业。',
+      },
+      creditos: [
+        { rotulo: '平台', valor: '网页，支持电脑和手机' },
+        { rotulo: '演示', valor: '公开，无需登录，使用虚构公司' },
+      ],
+    },
     'fashion-film-the-invisible-force': {
       titulo: 'The Invisible Force 时装短片',
       funcao: '拍摄、剪辑、调色与声音',
@@ -1101,7 +1270,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: '档期开放',
       funcao: '剪辑与动态设计',
       texto: {
-        contexto: '展示我拍摄、剪辑、调色并制作特效的音乐录影带，用来开放新的拍摄档期。',
+        contexto: '展示我剪辑、调色并制作特效的音乐录影带，用来开放新的档期。',
         oQueFiz: '我用 Coyote、Krueger、Tony Soprano、300 por Hora、Rockstar 和 Forza 的片段，加上 WHYNOT LAB 和 Hora Bolas 的动态设计，剪成这支作品集。',
       },
       creditos: [
@@ -1135,8 +1304,8 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Rabelo Design',
       funcao: '剪辑与动态设计',
       texto: {
-        contexto: '为定制木作工坊 Rabelo Design 的 Instagram 制作的 Reels：从工坊到客户家中的过程，以及一件定制边柜。',
-        oQueFiz: '我剪辑了这些 Reels，并加上标题和品牌签名。',
+        contexto: '为定制木作工坊 Rabelo Design 的 Instagram 制作的 Reels：从工坊到客户家中的过程、一件定制边柜，以及打开时会亮灯的边柜箱体。',
+        oQueFiz: '我剪辑了这些 Reels。两支有屏幕标题，一支只用画面讲述，结尾都有品牌签名。',
       },
       creditos: [
         { rotulo: '客户', valor: 'Rabelo Design' },
@@ -1343,7 +1512,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'app-contas-rabelo': {
       titulo: '工坊账单',
       cliente: 'Rabelo Design',
-      funcao: '开发一款应付账款应用',
+      funcao: '开发一款应付和应收账款应用',
       texto: {
         contexto: '为木作工坊 Rabelo Design 开发的应付和应收账款应用，有浅色和深色模式。截图里是示例账单，没有公司的真实数据。',
         oQueFiz: '我开发了这个应用：应付账款分为已逾期、今天到期和近几天到期，每笔都有“已付款”按钮。还有按工程的应收账款、月度汇总、逐月对比、员工打卡和合同。每天早上 8 点，到期的账单会发送到 Telegram。',
@@ -1385,7 +1554,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Baixador',
       funcao: '开发一款应用',
       texto: { contexto: '通过链接下载 MP4 视频或 MP3 音频的应用和浏览器扩展。', oQueFiz: '我开发了这个应用：链接队列、整个播放列表、画质选择，以及供 AI 助手使用的命令行。扩展可用于 Windows 和 Mac 上的 Chrome、Edge、Brave、Opera 和 Firefox。' },
-      creditos: [{ rotulo: '平台', valor: 'Windows' }],
+      creditos: [{ rotulo: '平台', valor: 'Windows；Mac 上可用浏览器扩展' }],
     },
     'app-jarvis': {
       titulo: 'Jarvis',
@@ -1441,6 +1610,7 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
       texto: [
         'I make English-language sales creatives for the US market, with VSLs, UGC and AI-made avatars.',
         'I generate the AI voice, the avatar and the lip sync, and I edit with hard cuts at the end of each sentence, split screen and floating avatar.',
+        'I also make direct response ads in Portuguese, like the one for WHYNOT LAB: objection, demo, price and call to action.',
         'I build variation batches (new hook, visual hook, another avatar, stacked hooks) to find which version holds attention and sells best.',
       ],
     },
@@ -1448,15 +1618,19 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
       nome: 'Websites',
       titulo: 'Custom websites',
       tituloSeo: 'Custom website design and build',
-      descricao: 'Custom website design and build: OHC Motors, Passem a Respeitar and MH Phones. Paulo Rabelo, WhyNot Visuals.',
-      texto: ['I design and build custom websites through WhyNot Visuals, the audiovisual and marketing company I founded.', 'A few that are live: OHC Motors, Passem a Respeitar and MH Phones.'],
+      descricao: 'Custom website design and build: OHC Motors, Rabelo Design, WHYNOT, Passem a Respeitar and MH Phones. Paulo Rabelo, WhyNot Visuals.',
+      texto: ['I design and build custom websites through WhyNot Visuals, the audiovisual and marketing company I founded.', 'Live now: OHC Motors, Rabelo Design, with a shop and a 3D showcase, WHYNOT, Passem a Respeitar and MH Phones.'],
     },
     'criacao-de-apps': {
       nome: 'Apps',
-      titulo: 'Audio and video apps',
-      tituloSeo: 'Audio and video app development',
-      descricao: 'Windows apps I built: the WHYNOT LAB DAW, WHYNOT DJ, Cortes da Live and Baixador. Paulo Rabelo, São Paulo.',
-      texto: ['I build apps for my audio and video work.', 'A few: the open source WHYNOT LAB DAW, the WHYNOT DJ app, Cortes da Live, which makes vertical clips from livestreams, and Baixador.'],
+      titulo: 'App development',
+      tituloSeo: 'App development for desktop, phone and web',
+      descricao: 'Apps I built for Windows, Mac, Android and the web: the WHYNOT LAB DAW, WHYNOT DJ, Cortes da Live and finance apps. Paulo Rabelo, São Paulo.',
+      texto: [
+        'I build apps for my audio and video work and for businesses.',
+        'For audio and video: the open source WHYNOT LAB DAW, on Windows, Mac and Android, the WHYNOT DJ app, Cortes da Live, which makes vertical clips from livestreams, and Baixador.',
+        'For businesses, on the web: bills to pay and to receive for the Rabelo Design furniture workshop, and a finance app with an open demo.',
+      ],
     },
     'social-media-e-direcao-de-arte': {
       nome: 'Social media and art direction',
@@ -1517,6 +1691,7 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
       texto: [
         'Hago creatividades de venta en inglés para el mercado estadounidense, con VSL, UGC y avatar hecho con IA.',
         'Genero la voz con IA, el avatar y el lip sync, y edito con corte seco al final de la frase, pantalla dividida y avatar flotante.',
+        'También hago anuncios de respuesta directa en portugués, como el de WHYNOT LAB: objeción, demostración, precio y llamada.',
         'Armo tandas de variaciones (hook nuevo, hook visual, otro avatar, hooks apilados) para descubrir qué versión retiene y vende más.',
       ],
     },
@@ -1524,15 +1699,19 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
       nome: 'Sitios web',
       titulo: 'Sitios web a medida',
       tituloSeo: 'Diseño e implementación de sitios web a medida',
-      descricao: 'Diseño e implementación de sitios web a medida: OHC Motors, Passem a Respeitar y MH Phones. Paulo Rabelo, WhyNot Visuals.',
-      texto: ['Diseño e implemento sitios web a medida con WhyNot Visuals, empresa de audiovisual y marketing que fundé.', 'Algunos en línea: OHC Motors, Passem a Respeitar y MH Phones.'],
+      descricao: 'Diseño e implementación de sitios web a medida: OHC Motors, Rabelo Design, WHYNOT, Passem a Respeitar y MH Phones. Paulo Rabelo, WhyNot Visuals.',
+      texto: ['Diseño e implemento sitios web a medida con WhyNot Visuals, empresa de audiovisual y marketing que fundé.', 'En línea: OHC Motors, Rabelo Design, con tienda y vitrina 3D, WHYNOT, Passem a Respeitar y MH Phones.'],
     },
     'criacao-de-apps': {
       nome: 'Apps',
-      titulo: 'Apps de audio y vídeo',
-      tituloSeo: 'Creación de apps de audio y vídeo',
-      descricao: 'Apps para Windows que creé: la DAW WHYNOT LAB, WHYNOT DJ, Cortes da Live y Baixador. Paulo Rabelo, São Paulo.',
-      texto: ['Creo apps para mi trabajo con audio y vídeo.', 'Algunas: la DAW de código abierto WHYNOT LAB, la app de DJ WHYNOT DJ, Cortes da Live, que genera clips verticales de directos, y Baixador.'],
+      titulo: 'Creación de apps',
+      tituloSeo: 'Creación de apps para ordenador, móvil y web',
+      descricao: 'Apps que creé para Windows, Mac, Android y web: la DAW WHYNOT LAB, WHYNOT DJ, Cortes da Live y apps financieras. Paulo Rabelo, São Paulo.',
+      texto: [
+        'Creo apps para mi trabajo con audio y vídeo y para empresas.',
+        'Para audio y vídeo: la DAW de código abierto WHYNOT LAB, en Windows, Mac y Android, la app de DJ WHYNOT DJ, Cortes da Live, que genera clips verticales de directos, y Baixador.',
+        'Para empresas, en la web: las cuentas por pagar y por cobrar de la carpintería Rabelo Design y una app financiera con demostración abierta.',
+      ],
     },
     'social-media-e-direcao-de-arte': {
       nome: 'Redes sociales y dirección de arte',
@@ -1590,21 +1769,26 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
       titulo: '直接响应广告素材',
       tituloSeo: '直接响应广告素材：VSL、UGC 和 AI 虚拟形象',
       descricao: '为美国市场制作的英文销售素材：VSL、UGC 和 AI 虚拟形象广告，按多版本批量测试。Paulo Rabelo，圣保罗。',
-      texto: ['我为美国市场制作英文销售素材，包括 VSL、UGC 和 AI 制作的虚拟形象。', '我用 AI 生成配音、虚拟形象和对口型，剪辑时句末硬切，并使用分屏和悬浮虚拟形象。', '我会做多版本测试（新开场钩子、视觉钩子、换虚拟形象、叠加钩子），找出最能留住观众、卖得最好的版本。'],
+      texto: [
+        '我为美国市场制作英文销售素材，包括 VSL、UGC 和 AI 制作的虚拟形象。',
+        '我用 AI 生成配音、虚拟形象和对口型，剪辑时句末硬切，并使用分屏和悬浮虚拟形象。',
+        '我也制作葡萄牙语的直接响应广告，例如 WHYNOT LAB 的那支：质疑、演示、价格和行动号召。',
+        '我会做多版本测试（新开场钩子、视觉钩子、换虚拟形象、叠加钩子），找出最能留住观众、卖得最好的版本。',
+      ],
     },
     'criacao-de-sites': {
       nome: '网站',
       titulo: '定制网站',
       tituloSeo: '定制网站设计与开发',
-      descricao: '定制网站的设计与开发：OHC Motors、Passem a Respeitar 和 MH Phones。Paulo Rabelo，WhyNot Visuals。',
-      texto: ['我通过自己创办的视听与营销公司 WhyNot Visuals 设计并开发定制网站。', '部分已上线的网站：OHC Motors、Passem a Respeitar 和 MH Phones。'],
+      descricao: '定制网站的设计与开发：OHC Motors、Rabelo Design、WHYNOT、Passem a Respeitar 和 MH Phones。Paulo Rabelo，WhyNot Visuals。',
+      texto: ['我通过自己创办的视听与营销公司 WhyNot Visuals 设计并开发定制网站。', '已上线：OHC Motors、带商店和 3D 展示的 Rabelo Design、WHYNOT、Passem a Respeitar 和 MH Phones。'],
     },
     'criacao-de-apps': {
       nome: '应用开发',
-      titulo: '音频与视频应用',
-      tituloSeo: '音频与视频应用开发',
-      descricao: '我开发的 Windows 应用：DAW WHYNOT LAB、WHYNOT DJ、Cortes da Live 和 Baixador。Paulo Rabelo，圣保罗。',
-      texto: ['我为自己的音频和视频工作开发应用。', '其中包括：开源 DAW WHYNOT LAB、DJ 应用 WHYNOT DJ、把直播做成竖屏切片的 Cortes da Live，以及 Baixador。'],
+      titulo: '应用开发',
+      tituloSeo: '电脑、手机和网页应用开发',
+      descricao: '我为 Windows、Mac、Android 和网页开发的应用：DAW WHYNOT LAB、WHYNOT DJ、Cortes da Live 和财务应用。Paulo Rabelo，圣保罗。',
+      texto: ['我为自己的音频和视频工作以及企业开发应用。', '音频和视频方面：支持 Windows、Mac 和 Android 的开源 DAW WHYNOT LAB、DJ 应用 WHYNOT DJ、把直播做成竖屏切片的 Cortes da Live，以及 Baixador。', '企业方面（网页）：木作工坊 Rabelo Design 的应付和应收账款应用，以及一款带公开演示的财务应用。'],
     },
     'social-media-e-direcao-de-arte': {
       nome: '社交媒体与艺术指导',
@@ -1633,6 +1817,13 @@ export const servicosEm: Record<Traduzido, Record<string, TraducaoServico>> = {
 /** Legendas das imagens (texto alternativo), pelo texto em português de media.json */
 export const legendasEm: Record<Traduzido, Record<string, string>> = {
   en: {
+    'App financeiro: o caixa das próximas semanas, com simulação (empresa fictícia)': 'Finance app: cash for the coming weeks, with a simulation (fictional company)',
+    'App financeiro no celular: contas de hoje e o que merece atenção (empresa fictícia)': 'Finance app on the phone: today’s bills and what needs attention (fictional company)',
+    'App financeiro: tela Hoje, com o que vence, os avisos e a agenda (empresa fictícia)': 'Finance app: Today screen, with what is due, alerts and the calendar (fictional company)',
+    'App financeiro: lucro do mês, com a retirada do dono (empresa fictícia)': 'Finance app: monthly profit, with the owner’s withdrawal (fictional company)',
+    'App financeiro no celular: resumo do mês por categoria (empresa fictícia)': 'Finance app on the phone: monthly summary by category (fictional company)',
+    'Site da Rabelo Design: a oficina em Embu das Artes': 'Rabelo Design website: the workshop in Embu das Artes',
+    'Site da Rabelo Design: página de um projeto entregue': 'Rabelo Design website: page of a delivered project',
     'Contas da oficina: contas a pagar separadas em atrasadas, vencem hoje e próximos dias (contas de exemplo)': 'Workshop bills: bills to pay split into overdue, due today and next days (sample bills)',
     'Contas da oficina no celular (contas de exemplo)': 'Workshop bills on the phone (sample bills)',
     'Contas da oficina: o que os clientes vão pagar, por obra (contas de exemplo)': 'Workshop bills: what clients will pay, by job (sample bills)',
@@ -1640,8 +1831,6 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Contas da oficina: entrou e saiu mês a mês (contas de exemplo)': 'Workshop bills: money in and out month by month (sample bills)',
     'Site da Rabelo Design: capa com a cadeira em 3D': 'Rabelo Design website: home page with the 3D chair',
     'Site da Rabelo Design: a vitrine troca de móvel com a rolagem': 'Rabelo Design website: the showcase changes furniture as you scroll',
-    'Site da Rabelo Design: poltrona em 3D na vitrine': 'Rabelo Design website: 3D armchair in the showcase',
-    'Contas da oficina: tela de entrada com a marca da Rabelo Design': 'Workshop bills: sign-in screen with the Rabelo Design brand',
     'Baixador: a extensão de navegador, com vídeo MP4 ou áudio MP3': 'Baixador: the browser extension, with MP4 video or MP3 audio',
     'Site da WHYNOT: os apps em profundidade, no redesign 3D': 'WHYNOT website: the apps in depth, in the 3D redesign',
     'WHYNOT DJ: visual neon com dois decks, mixer, biblioteca, sampler e microfone': 'WHYNOT DJ: neon look with two decks, mixer, library, sampler and microphone',
@@ -1652,14 +1841,9 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Site da WHYNOT: página inicial da WHYNOT LAB': 'WHYNOT website: WHYNOT LAB home page',
     'Site da WHYNOT: página do WHYNOT DJ': 'WHYNOT website: WHYNOT DJ page',
     'Jarvis: esfera em espera, tempo de resposta, sessões e pedido de aprovação': 'Jarvis: orb on standby, response time, sessions and an approval request',
-    'WHYNOT DJ: dois decks, mixer no centro, biblioteca e sampler': 'WHYNOT DJ: two decks, mixer in the middle, library and sampler',
-    'WHYNOT DJ: janela da controladora MIDI': 'WHYNOT DJ: MIDI controller window',
     'WHYNOT LAB: mixer': 'WHYNOT LAB: mixer',
-    'WHYNOT LAB: piano roll com a linha de 808': 'WHYNOT LAB: piano roll with the 808 line',
     'WHYNOT LAB: channel rack': 'WHYNOT LAB: channel rack',
-    'WHYNOT LAB: playlist': 'WHYNOT LAB: playlist',
     'WHYNOT LAB: navegador de sons': 'WHYNOT LAB: sound browser',
-    'WHYNOT LAB: sintetizador, modulação': 'WHYNOT LAB: synthesizer, modulation',
     'Cortes da Live: tela de novo corte, com o arquivo da live ou um link do YouTube': 'Cortes da Live: new clip screen, from the livestream file or a YouTube link',
     'Baixador: links, formato MP4 ou MP3 e qualidade': 'Baixador: links, MP4 or MP3 format and quality',
     capa: 'cover art',
@@ -1691,6 +1875,13 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Entrevista em painel com marcas Protecta, UR, Flash, Milipol': 'Interview in front of a Protecta, UR, Flash and Milipol backdrop',
   },
   es: {
+    'App financeiro: o caixa das próximas semanas, com simulação (empresa fictícia)': 'App financiera: la caja de las próximas semanas, con simulación (empresa ficticia)',
+    'App financeiro no celular: contas de hoje e o que merece atenção (empresa fictícia)': 'App financiera en el móvil: cuentas de hoy y lo que merece atención (empresa ficticia)',
+    'App financeiro: tela Hoje, com o que vence, os avisos e a agenda (empresa fictícia)': 'App financiera: pantalla Hoy, con lo que vence, los avisos y la agenda (empresa ficticia)',
+    'App financeiro: lucro do mês, com a retirada do dono (empresa fictícia)': 'App financiera: beneficio del mes, con el retiro del dueño (empresa ficticia)',
+    'App financeiro no celular: resumo do mês por categoria (empresa fictícia)': 'App financiera en el móvil: resumen del mes por categoría (empresa ficticia)',
+    'Site da Rabelo Design: a oficina em Embu das Artes': 'Sitio de Rabelo Design: el taller en Embu das Artes',
+    'Site da Rabelo Design: página de um projeto entregue': 'Sitio de Rabelo Design: página de un proyecto entregado',
     'Contas da oficina: contas a pagar separadas em atrasadas, vencem hoje e próximos dias (contas de exemplo)': 'Cuentas del taller: cuentas por pagar separadas en atrasadas, vencen hoy y próximos días (cuentas de ejemplo)',
     'Contas da oficina no celular (contas de exemplo)': 'Cuentas del taller en el móvil (cuentas de ejemplo)',
     'Contas da oficina: o que os clientes vão pagar, por obra (contas de exemplo)': 'Cuentas del taller: lo que pagarán los clientes, por obra (cuentas de ejemplo)',
@@ -1698,8 +1889,6 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Contas da oficina: entrou e saiu mês a mês (contas de exemplo)': 'Cuentas del taller: entró y salió mes a mes (cuentas de ejemplo)',
     'Site da Rabelo Design: capa com a cadeira em 3D': 'Sitio de Rabelo Design: portada con la silla en 3D',
     'Site da Rabelo Design: a vitrine troca de móvel com a rolagem': 'Sitio de Rabelo Design: la vitrina cambia de mueble con el scroll',
-    'Site da Rabelo Design: poltrona em 3D na vitrine': 'Sitio de Rabelo Design: sillón en 3D en la vitrina',
-    'Contas da oficina: tela de entrada com a marca da Rabelo Design': 'Cuentas del taller: pantalla de acceso con la marca de Rabelo Design',
     'Baixador: a extensão de navegador, com vídeo MP4 ou áudio MP3': 'Baixador: la extensión de navegador, con vídeo MP4 o audio MP3',
     'Site da WHYNOT: os apps em profundidade, no redesign 3D': 'Sitio de WHYNOT: las apps en profundidad, en el rediseño 3D',
     'WHYNOT DJ: visual neon com dois decks, mixer, biblioteca, sampler e microfone': 'WHYNOT DJ: estilo neón con dos decks, mezclador, biblioteca, sampler y micrófono',
@@ -1710,14 +1899,9 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Site da WHYNOT: página inicial da WHYNOT LAB': 'Sitio de WHYNOT: página de inicio de WHYNOT LAB',
     'Site da WHYNOT: página do WHYNOT DJ': 'Sitio de WHYNOT: página de WHYNOT DJ',
     'Jarvis: esfera em espera, tempo de resposta, sessões e pedido de aprovação': 'Jarvis: esfera en espera, tiempo de respuesta, sesiones y una solicitud de aprobación',
-    'WHYNOT DJ: dois decks, mixer no centro, biblioteca e sampler': 'WHYNOT DJ: dos decks, mezclador en el centro, biblioteca y sampler',
-    'WHYNOT DJ: janela da controladora MIDI': 'WHYNOT DJ: ventana de la controladora MIDI',
     'WHYNOT LAB: mixer': 'WHYNOT LAB: mezclador',
-    'WHYNOT LAB: piano roll com a linha de 808': 'WHYNOT LAB: piano roll con la línea de 808',
     'WHYNOT LAB: channel rack': 'WHYNOT LAB: channel rack',
-    'WHYNOT LAB: playlist': 'WHYNOT LAB: playlist',
     'WHYNOT LAB: navegador de sons': 'WHYNOT LAB: navegador de sonidos',
-    'WHYNOT LAB: sintetizador, modulação': 'WHYNOT LAB: sintetizador, modulación',
     'Cortes da Live: tela de novo corte, com o arquivo da live ou um link do YouTube': 'Cortes da Live: pantalla de nuevo clip, desde el archivo del directo o un enlace de YouTube',
     'Baixador: links, formato MP4 ou MP3 e qualidade': 'Baixador: enlaces, formato MP4 o MP3 y calidad',
     capa: 'portada',
@@ -1749,6 +1933,13 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Entrevista em painel com marcas Protecta, UR, Flash, Milipol': 'Entrevista frente a un panel con las marcas Protecta, UR, Flash y Milipol',
   },
   zh: {
+    'App financeiro: o caixa das próximas semanas, com simulação (empresa fictícia)': '财务应用：未来几周的现金及模拟（虚构公司）',
+    'App financeiro no celular: contas de hoje e o que merece atenção (empresa fictícia)': '手机上的财务应用：今日账单和需要关注的事项（虚构公司）',
+    'App financeiro: tela Hoje, com o que vence, os avisos e a agenda (empresa fictícia)': '财务应用：“今天”界面，含到期账单、提醒和日程（虚构公司）',
+    'App financeiro: lucro do mês, com a retirada do dono (empresa fictícia)': '财务应用：月度利润，含老板提款（虚构公司）',
+    'App financeiro no celular: resumo do mês por categoria (empresa fictícia)': '手机上的财务应用：按类别的月度汇总（虚构公司）',
+    'Site da Rabelo Design: a oficina em Embu das Artes': 'Rabelo Design 网站：位于恩布达斯阿尔特斯的工坊',
+    'Site da Rabelo Design: página de um projeto entregue': 'Rabelo Design 网站：已交付项目的页面',
     'Contas da oficina: contas a pagar separadas em atrasadas, vencem hoje e próximos dias (contas de exemplo)': '工坊账单：应付账款分为已逾期、今天到期和近几天到期（示例账单）',
     'Contas da oficina no celular (contas de exemplo)': '手机上的工坊账单（示例账单）',
     'Contas da oficina: o que os clientes vão pagar, por obra (contas de exemplo)': '工坊账单：按工程列出客户应付的款项（示例账单）',
@@ -1756,8 +1947,6 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Contas da oficina: entrou e saiu mês a mês (contas de exemplo)': '工坊账单：逐月收入和支出（示例账单）',
     'Site da Rabelo Design: capa com a cadeira em 3D': 'Rabelo Design 网站：带 3D 椅子的首页',
     'Site da Rabelo Design: a vitrine troca de móvel com a rolagem': 'Rabelo Design 网站：展示的家具随滚动切换',
-    'Site da Rabelo Design: poltrona em 3D na vitrine': 'Rabelo Design 网站：展示中的 3D 扶手椅',
-    'Contas da oficina: tela de entrada com a marca da Rabelo Design': '工坊账单：带 Rabelo Design 品牌的登录界面',
     'Baixador: a extensão de navegador, com vídeo MP4 ou áudio MP3': 'Baixador：浏览器扩展，可选 MP4 视频或 MP3 音频',
     'Site da WHYNOT: os apps em profundidade, no redesign 3D': 'WHYNOT 网站：3D 改版中有景深的应用展示',
     'WHYNOT DJ: visual neon com dois decks, mixer, biblioteca, sampler e microfone': 'WHYNOT DJ：霓虹风格界面，两个唱盘、混音台、曲库、采样器和麦克风',
@@ -1768,14 +1957,9 @@ export const legendasEm: Record<Traduzido, Record<string, string>> = {
     'Site da WHYNOT: página inicial da WHYNOT LAB': 'WHYNOT 网站：WHYNOT LAB 首页',
     'Site da WHYNOT: página do WHYNOT DJ': 'WHYNOT 网站：WHYNOT DJ 页面',
     'Jarvis: esfera em espera, tempo de resposta, sessões e pedido de aprovação': 'Jarvis：待机中的球体、响应时间、会话和一个批准请求',
-    'WHYNOT DJ: dois decks, mixer no centro, biblioteca e sampler': 'WHYNOT DJ：两个唱盘，中间是混音台，还有曲库和采样器',
-    'WHYNOT DJ: janela da controladora MIDI': 'WHYNOT DJ：MIDI 控制器窗口',
     'WHYNOT LAB: mixer': 'WHYNOT LAB：混音台',
-    'WHYNOT LAB: piano roll com a linha de 808': 'WHYNOT LAB：带 808 旋律线的钢琴卷帘',
     'WHYNOT LAB: channel rack': 'WHYNOT LAB：channel rack',
-    'WHYNOT LAB: playlist': 'WHYNOT LAB：播放列表',
     'WHYNOT LAB: navegador de sons': 'WHYNOT LAB：音色浏览器',
-    'WHYNOT LAB: sintetizador, modulação': 'WHYNOT LAB：合成器，调制',
     'Cortes da Live: tela de novo corte, com o arquivo da live ou um link do YouTube': 'Cortes da Live：新建切片界面，可用直播文件或 YouTube 链接',
     'Baixador: links, formato MP4 ou MP3 e qualidade': 'Baixador：链接、MP4 或 MP3 格式和画质',
     capa: '封面',

@@ -25,6 +25,22 @@ test.describe('abas de trabalhos', () => {
     await expect(page.getByRole('link', { name: /Clipe Santxx e Azam MC/ })).toHaveCount(0);
   });
 
+  test('a aba direct response abre com os anúncios, o da WHYNOT LAB primeiro', async ({ page }) => {
+    await page.goto('/trabalhos/direct-response');
+    await expect(page).toHaveTitle(/^Direct response: VSL e anúncios/);
+    await expect(page.getByRole('heading', { level: 1, name: 'Direct response' })).toBeVisible();
+    const itens = page.locator('[data-item]');
+    await expect(itens).toHaveCount(3);
+    await expect(
+      itens
+        .first()
+        .getByRole('link', { name: /Presta ou não presta/ })
+        .first(),
+    ).toHaveAttribute('href', '/trabalhos/whynot-lab-presta');
+    await page.goto('/zh/work/direct-response');
+    await expect(page.getByRole('heading', { level: 1, name: '直接响应' })).toBeVisible();
+  });
+
   test('trabalho que é vídeo e marketing aparece nas duas abas', async ({ page }) => {
     for (const aba of ['video', 'marketing']) {
       await page.goto(`/trabalhos/${aba}`);
@@ -36,7 +52,7 @@ test.describe('abas de trabalhos', () => {
     test.skip(isMobile, 'No celular o menu tem teste próprio');
     await page.goto('/');
     const nav = page.getByRole('navigation', { name: 'Principal' }).first();
-    for (const nome of ['Vídeo', 'Sites', 'Marketing', 'Apps']) await expect(nav.getByRole('link', { name: nome })).toBeVisible();
+    for (const nome of ['Vídeo', 'Direct response', 'Sites', 'Marketing', 'Apps']) await expect(nav.getByRole('link', { name: nome })).toBeVisible();
   });
 });
 

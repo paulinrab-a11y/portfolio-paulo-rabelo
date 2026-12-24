@@ -29,7 +29,7 @@ O brief está em `docs/BRIEF-ORIGINAL.md` e o plano com as decisões em `docs/PL
 - Cada idioma tem o próprio layout raiz em `src/app/(pt)`, `src/app/en`, `src/app/es` e `src/app/zh`. As rotas são finas: o conteúdo fica em `src/components/paginas`.
 - As fontes do site só têm o alfabeto latino. Em chinês, os ideogramas usam fontes do sistema (`:lang(zh)` em `globals.css`); não acrescente fonte web chinesa (são vários megabytes).
 - Componente de navegador (`use client`) recebe o conteúdo já traduzido por props e só importa `src/data/textos.ts`, nunca `traducoes.ts` (o conteúdo inteiro iria para o JS de todas as páginas).
-- Todo trabalho tem pelo menos uma aba (`abas` em `trabalhos.ts`): `video`, `sites` ou `marketing`. Os links são `/trabalhos/<aba>` e equivalentes.
+- Todo trabalho tem pelo menos uma aba (`abas` em `trabalhos.ts`): `video`, `direct-response`, `sites`, `marketing` ou `apps`. Os links são `/trabalhos/<aba>` e equivalentes.
 - Depois de mudar perfil, experiência ou contato, gere de novo os PDFs (`npm run cv:pdf`) e, se mudar o nome ou a função, as imagens de compartilhamento (`npm run og`).
 - Só mídia real dos trabalhos. Logos só os arquivos de `public/media/logos/`. Marca sem arquivo aparece como texto.
 - Não mexa na aparência das peças: recortar, reduzir e converter pode; recolorir ou filtrar, não.

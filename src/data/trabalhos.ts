@@ -16,6 +16,7 @@ export const categorias = {
   fotografia: 'Fotografia',
   podcast: 'Podcast',
   apps: 'Apps',
+  'direct-response': 'Direct response',
 } as const;
 
 export type Categoria = keyof typeof categorias;
@@ -182,6 +183,42 @@ export const trabalhos: Trabalho[] = [
     },
   },
   {
+    slug: 'whynot-lab-presta',
+    titulo: 'Presta ou não presta?',
+    cliente: 'WHYNOT LAB',
+    funcao: 'Edição e motion, com narração de IA',
+    categorias: ['direct-response', 'motion', 'social'],
+    trilha: 'V2',
+    abas: ['video', 'marketing', 'direct-response'],
+    feitoComIA: true,
+    midia: 'whynot-lab-presta',
+    creditos: [
+      { rotulo: 'Marca', valor: 'WHYNOT LAB' },
+      { rotulo: 'Formato', valor: 'Anúncio vertical de resposta direta, 38 s' },
+      { rotulo: 'Voz', valor: 'Narração gerada com IA' },
+      { rotulo: 'Minha função', valor: 'Edição, motion, legendas e trilha feita na WHYNOT LAB' },
+    ],
+    texto: {
+      contexto: 'Anúncio de resposta direta da WHYNOT LAB, a DAW grátis que estou criando. Parte de uma objeção, "DAW grátis não presta", e responde testando o app.',
+      oQueFiz: 'Montei o anúncio em quatro passos: a objeção, a demonstração de um beat feito do zero, o preço zero e a chamada para comentar e receber o link. Fiz a edição, o motion e as legendas palavra a palavra. A narração foi gerada com IA.',
+    },
+  },
+  {
+    slug: 'vsl-e-anuncios',
+    titulo: 'VSL e anúncios',
+    funcao: 'Edição',
+    categorias: ['edicao', 'social', 'direct-response'],
+    trilha: 'V1',
+    abas: ['video', 'marketing', 'direct-response'],
+    midia: 'vsl',
+    midiasExtras: ['anuncio-volante'],
+    creditos: [{ rotulo: 'Formatos', valor: 'VSL talking head e anúncio vertical' }],
+    texto: {
+      contexto: 'VSL em formato talking head e anúncio vertical de produto.',
+      oQueFiz: 'Editei os dois vídeos.',
+    },
+  },
+  {
     slug: 'reels-hora-bolas',
     titulo: 'Reels do Hora Bolas com motion design',
     cliente: 'Hora Bolas Club',
@@ -189,7 +226,6 @@ export const trabalhos: Trabalho[] = [
     categorias: ['motion', 'social', 'edicao'],
     trilha: 'V2',
     abas: ['video', 'marketing'],
-    destaque: 3,
     midia: 'reels-hora-bolas-v1',
     midiasExtras: ['reels-hora-bolas-v2'],
     creditos: [
@@ -201,6 +237,27 @@ export const trabalhos: Trabalho[] = [
     texto: {
       contexto: 'Dois Reels para o Hora Bolas Club, em Lavras (MG): sinuca, pebolim, dardos, karaokê às terças, hambúrguer e open Chopp.',
       oQueFiz: 'Fiz o motion e a edição no beat. O primeiro tem tipografia cinética, cartões em 3D e o logo entrando no drop. O segundo, feito no After Effects, gira em torno do relógio da marca: "Que horas são?".',
+    },
+  },
+  {
+    slug: 'hora-bolas-ultima-tacada',
+    titulo: 'A última tacada de 2026',
+    cliente: 'Hora Bolas Club',
+    funcao: 'Animação 3D e edição',
+    categorias: ['motion', 'social'],
+    trilha: 'V2',
+    abas: ['video', 'marketing'],
+    destaque: 3,
+    midia: 'hora-bolas-ultima-tacada',
+    creditos: [
+      { rotulo: 'Cliente', valor: 'Hora Bolas Club, Lavras (MG)' },
+      { rotulo: 'Formato', valor: 'Reel vertical, 22 s' },
+      { rotulo: 'Feito em', valor: 'Blender (Cycles)' },
+      { rotulo: 'Música', valor: 'Baile Noturno, da WHYNOT LAB' },
+    ],
+    texto: {
+      contexto: 'Reel em 3D para o réveillon do Hora Bolas Club, em Lavras (MG): uma partida de sinuca fecha 2026 e abre 2027.',
+      oQueFiz: 'Fiz a mesa, as bolas e a luz do bar em 3D. A tacada estoura no drop da música, as bolas trazem cenas do ano e, da caçapa, sobe 2027 com a chamada para reservar. Os sons da mesa foram criados para o vídeo.',
     },
   },
   {
@@ -236,7 +293,7 @@ export const trabalhos: Trabalho[] = [
       { rotulo: 'Música', valor: 'Nikki Sixx (Azam, DJ Beco)' },
     ],
     texto: {
-      contexto: 'Vitrine dos clipes que gravei, editei e coloquei cor e VFX, para abrir a agenda de clipes.',
+      contexto: 'Vitrine dos clipes que editei, com cor e VFX, para abrir a agenda de clipes.',
       oQueFiz: 'Montei a vitrine com trechos de Coyote, Krueger, Tony Soprano, 300 por Hora, Rockstar e Forza, com o motion da WHYNOT LAB e do Hora Bolas.',
     },
   },
@@ -272,6 +329,25 @@ export const trabalhos: Trabalho[] = [
     },
   },
   {
+    slug: 'reel-escada-3d',
+    titulo: 'Reel da escada em 3D',
+    cliente: 'Rabelo Design',
+    funcao: 'Animação 3D e edição',
+    categorias: ['motion', 'social', 'edicao'],
+    trilha: 'V2',
+    abas: ['video', 'marketing'],
+    midia: 'reel-escada-3d',
+    creditos: [
+      { rotulo: 'Cliente', valor: 'Rabelo Design' },
+      { rotulo: 'Formato', valor: 'Reel vertical, 12 s' },
+      { rotulo: 'Trilha', valor: 'Feita para o vídeo' },
+    ],
+    texto: {
+      contexto: 'Reel para a marcenaria Rabelo Design: uma escada de madeira se solta em peças no ar e volta a se montar, degrau por degrau.',
+      oQueFiz: 'Parti de um vídeo real da escada. Animei em 3D os degraus, os balaústres e o corrimão, com um encaixe por batida, e voltei para o vídeo real no último encaixe.',
+    },
+  },
+  {
     slug: 'reels-rabelo-design',
     titulo: 'Reels da Rabelo Design',
     cliente: 'Rabelo Design',
@@ -280,14 +356,14 @@ export const trabalhos: Trabalho[] = [
     trilha: 'V2',
     abas: ['video', 'marketing'],
     midia: 'reel-rabelo-oficina',
-    midiasExtras: ['reel-rabelo-aparador'],
+    midiasExtras: ['reel-rabelo-aparador', 'reel-rabelo-aparador-luz'],
     creditos: [
       { rotulo: 'Cliente', valor: 'Rabelo Design' },
       { rotulo: 'Formato', valor: 'Reels verticais' },
     ],
     texto: {
-      contexto: 'Reels para o Instagram da Rabelo Design, marcenaria sob medida: o caminho da oficina até a casa do cliente e um aparador sob medida.',
-      oQueFiz: 'Editei os Reels, com os títulos e a assinatura da marca.',
+      contexto: 'Reels para o Instagram da Rabelo Design, marcenaria sob medida: o caminho da oficina até a casa do cliente, um aparador sob medida e a caixa do aparador que acende quando abre.',
+      oQueFiz: 'Editei os Reels. Dois têm títulos na tela, um conta tudo só com imagem, e todos fecham com a assinatura da marca.',
     },
   },
   {
@@ -402,7 +478,7 @@ export const trabalhos: Trabalho[] = [
     categorias: ['sites'],
     trilha: 'V4',
     abas: ['sites'],
-    midia: 'site-rabelo-design',
+    midia: 'site-rabelo-design-2',
     creditos: [
       { rotulo: 'Cliente', valor: 'Rabelo Design' },
       { rotulo: 'Minha função', valor: 'Criação e implementação do site e da loja' },
@@ -446,7 +522,7 @@ export const trabalhos: Trabalho[] = [
       contexto: 'Site do Passem a Respeitar, com abertura em VHS, REC e timecode.',
       oQueFiz: 'Criei e implementei o site.',
     },
-    link: { rotulo: 'Ver o site no ar', href: 'https://passem-a-respeitar.vercel.app' },
+    link: { rotulo: 'Ver o site no ar', href: 'https://www.cbacoccupation.com.br' },
   },
   {
     slug: 'site-mh-phones',
@@ -473,9 +549,9 @@ export const trabalhos: Trabalho[] = [
     titulo: 'Anúncio OHC Motors com IA',
     cliente: 'OHC Motors',
     funcao: 'Vídeo com IA generativa',
-    categorias: ['ia', 'social'],
+    categorias: ['ia', 'social', 'direct-response'],
     trilha: 'V3',
-    abas: ['video', 'marketing'],
+    abas: ['video', 'marketing', 'direct-response'],
     feitoComIA: true,
     midia: 'ia-anuncio-ohc',
     creditos: [{ rotulo: 'Cliente', valor: 'OHC Motors' }],
@@ -497,21 +573,6 @@ export const trabalhos: Trabalho[] = [
     texto: {
       contexto: 'História contada com ilustrações animadas.',
       oQueFiz: 'Produzi o vídeo com IA generativa.',
-    },
-  },
-  {
-    slug: 'vsl-e-anuncios',
-    titulo: 'VSL e anúncios',
-    funcao: 'Edição',
-    categorias: ['edicao', 'social'],
-    trilha: 'V1',
-    abas: ['video', 'marketing'],
-    midia: 'vsl',
-    midiasExtras: ['anuncio-volante'],
-    creditos: [{ rotulo: 'Formatos', valor: 'VSL talking head e anúncio vertical' }],
-    texto: {
-      contexto: 'VSL em formato talking head e anúncio vertical de produto.',
-      oQueFiz: 'Editei os dois vídeos.',
     },
   },
   {
@@ -635,10 +696,28 @@ export const trabalhos: Trabalho[] = [
     },
   },
   {
+    slug: 'app-financeiro',
+    titulo: 'App financeiro',
+    funcao: 'Criação de um app para pequenas empresas',
+    categorias: ['apps'],
+    trilha: 'V5',
+    abas: ['apps'],
+    midia: 'app-financeiro',
+    creditos: [
+      { rotulo: 'Plataforma', valor: 'Web, no computador e no celular' },
+      { rotulo: 'Demonstração', valor: 'Aberta, sem login, com empresa fictícia' },
+    ],
+    texto: {
+      contexto: 'App financeiro para pequenas empresas, com uma demonstração aberta que qualquer pessoa usa sem login. Tudo nas telas é fictício: a empresa, os nomes e os valores.',
+      oQueFiz: 'Criei o app: contas a pagar e a receber, o lucro do mês com a retirada do dono, a simulação do caixa das próximas semanas, a cobrança com Pix, o extrato do banco, a agenda e os avisos do que merece atenção. Na demonstração, dá para pôr o nome, a cor e o ramo da empresa.',
+    },
+    link: { rotulo: 'Abrir a demonstração', href: 'https://painel-financeiro-demo-amber.vercel.app' },
+  },
+  {
     slug: 'app-contas-rabelo',
     titulo: 'Contas da oficina',
     cliente: 'Rabelo Design',
-    funcao: 'Criação de um app de contas a pagar',
+    funcao: 'Criação de um app de contas a pagar e a receber',
     categorias: ['apps'],
     trilha: 'V5',
     abas: ['apps'],
@@ -714,7 +793,7 @@ export const trabalhos: Trabalho[] = [
     trilha: 'V5',
     abas: ['apps'],
     midia: 'app-baixador-2',
-    creditos: [{ rotulo: 'Plataforma', valor: 'Windows' }],
+    creditos: [{ rotulo: 'Plataforma', valor: 'Windows; no Mac, pela extensão de navegador' }],
     texto: {
       contexto: 'App e extensão de navegador que baixam vídeo em MP4 ou áudio em MP3 a partir de um link.',
       oQueFiz: 'Criei o app: fila de links, playlist inteira, escolha de qualidade e uma linha de comando para assistentes de IA usarem. A extensão funciona no Chrome, Edge, Brave, Opera e Firefox, no Windows e no Mac.',
@@ -742,10 +821,11 @@ export const trabalhos: Trabalho[] = [
 
 /** Seção "Saiu agora" da home: os trabalhos mais recentes, com o mês e o link de baixar quando houver */
 export const novidades: Array<{ slug: string; mes: string; baixar?: string }> = [
+  // As duas primeiras aparecem grandes e na horizontal
+  { slug: 'app-financeiro', mes: '2026-12' },
   { slug: 'app-whynot-lab', mes: '2026-12', baixar: 'https://whynot-site-gamma.vercel.app' },
+  { slug: 'whynot-lab-presta', mes: '2026-12' },
+  { slug: 'reel-escada-3d', mes: '2026-12' },
+  { slug: 'hora-bolas-ultima-tacada', mes: '2026-12' },
   { slug: 'site-rabelo-design', mes: '2026-12' },
-  { slug: 'fashion-film-human-error', mes: '2026-12' },
-  { slug: 'app-contas-rabelo', mes: '2026-12' },
-  { slug: 'reels-rabelo-design', mes: '2026-12' },
-  { slug: 'campanhas-hora-bolas', mes: '2026-12' },
 ];

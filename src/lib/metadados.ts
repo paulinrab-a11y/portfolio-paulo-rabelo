@@ -80,15 +80,17 @@ export const viewport: Viewport = {
  */
 export function metadadosPagina(lang: Idioma, ref: Ref, dados: { titulo: string; descricao: string; imagem?: ImagemOg }): Metadata {
   const descricao = resumir(dados.descricao);
+  // Aba de /trabalhos tem título de busca próprio ("Trabalhos: Vídeo" não diz o que há na página)
+  const titulo = ref.aba ? t(lang).abas[ref.aba].titulo : dados.titulo;
   return {
-    title: dados.titulo,
+    title: titulo,
     description: descricao,
     alternates: linksIdiomas(lang, ref),
     openGraph: {
       type: 'website',
       siteName: 'Paulo Rabelo',
       url: caminho(lang, ref),
-      title: dados.titulo,
+      title: titulo,
       description: descricao,
       locale: localeOg[lang],
       alternateLocale: idiomas.filter((l) => l !== lang).map((l) => localeOg[l]),
