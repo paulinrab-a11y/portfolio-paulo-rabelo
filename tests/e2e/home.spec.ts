@@ -102,9 +102,9 @@ test.describe('home', () => {
     expect(direitaMenu).toBeLessThanOrEqual(320);
   });
 
-  test('menu com Serviços cabe em uma linha a partir de 1024 px, nos quatro idiomas', async ({ page, isMobile }) => {
-    test.skip(isMobile, 'Menu em linha só no desktop');
-    for (const largura of [1024, 1440]) {
+  test('menu com Serviços cabe no cabeçalho em 1024, 1280 e 1440 px, nos quatro idiomas', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'Larguras de desktop');
+    for (const largura of [1024, 1280, 1440]) {
       await page.setViewportSize({ width: largura, height: 800 });
       for (const [rota, servicos] of [
         ['/links', '/servicos'],
@@ -113,7 +113,11 @@ test.describe('home', () => {
         ['/zh/services', '/zh/services'],
       ]) {
         await page.goto(rota);
-        await expect(page.locator(`header nav a[href="${servicos}"]`).first()).toBeVisible();
+        // Abaixo de 1280 px as sete entradas não cabem em linha: ficam no botão Menu
+        const emLinha = largura >= 1280;
+        await expect(page.locator('header summary')).toBeVisible({ visible: !emLinha });
+        if (!emLinha) await page.locator('header summary').click();
+        await expect(page.locator(`header nav a[href="${servicos}"]:not([data-idioma])`).filter({ visible: true })).toHaveCount(1);
         const medida = await page.evaluate(() => {
           const h = document.querySelector('header') as HTMLElement;
           const blocos = [...h.children].map((c) => c.getBoundingClientRect());
@@ -322,6 +326,23 @@ test.describe('destaques como película', () => {
     await page.goto('/');
     await page.locator('#trabalhos').scrollIntoViewIfNeeded();
     await page.locator('[data-quadro="3"] a').focus();
+    await expect.poll(() => sobAgulha(page)).toEqual({ i: 3, sob: true });
+  });
+
+  test('no teclado, o foco que chega antes do JS também acende o quadro certo', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'Película só no desktop com mouse');
+    let liberar = () => {};
+    const liberado = new Promise<void>((r) => {
+      liberar = r;
+    });
+    await page.route('**/*.js', async (rota) => {
+      await liberado;
+      await rota.continue();
+    });
+    await page.goto('/', { waitUntil: 'commit' });
+    await page.locator('[data-quadro="3"] a').focus();
+    expect(await sobAgulha(page)).toBeNull();
+    liberar();
     await expect.poll(() => sobAgulha(page)).toEqual({ i: 3, sob: true });
   });
 

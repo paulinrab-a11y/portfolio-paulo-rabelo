@@ -112,12 +112,15 @@ export function Selecionados({ itens, lang }: Props) {
             invalidateOnRefresh: true,
             // Cada parada deixa um quadro inteiro sob a agulha
             snap: {
-              snapTo: (p: number) => {
+              snapTo: (p: number, st?: ScrollTrigger) => {
                 const c = centros.current;
                 const d = distancia();
                 if (!d) return p;
                 const alvos = c.map((x) => (x - c[0]) / d);
-                return alvos.reduce((a, b) => (Math.abs(b - p) < Math.abs(a - p) ? b : a), alvos[0]);
+                // p já vem com a velocidade projetada. O salto do foco no teclado para certo num quadro, mas conta como
+                // velocidade enorme e, em máquina lenta, o ímã levava até o fim do rolo: parado numa parada, fica nela.
+                const parada = alvos.find((a) => Math.abs(a - (st?.progress ?? p)) * d < 2);
+                return parada ?? alvos.reduce((a, b) => (Math.abs(b - p) < Math.abs(a - p) ? b : a), alvos[0]);
               },
               duration: { min: 0.2, max: 0.5 },
               ease: 'power2.out',
@@ -132,7 +135,20 @@ export function Selecionados({ itens, lang }: Props) {
         gatilho.current = tween.scrollTrigger ?? null;
         acender(0);
         setPalco(true);
+        // O foco pode chegar antes de a película montar (Tab com o JS ainda carregando): o onFocus não teve para onde levar.
+        // De novo no primeiro refresh, quando as medidas finais podem mudar o começo da pista.
+        const alinharFoco = () => {
+          const i = quadros.findIndex((q) => q.contains(document.activeElement));
+          if (i >= 0) focar(i);
+        };
+        const noRefresh = () => {
+          ScrollTrigger.removeEventListener('refresh', noRefresh);
+          alinharFoco();
+        };
+        alinharFoco();
+        ScrollTrigger.addEventListener('refresh', noRefresh);
         return () => {
+          ScrollTrigger.removeEventListener('refresh', noRefresh);
           ScrollTrigger.removeEventListener('refreshInit', preparar);
           espaco.style.height = '';
           gatilho.current = null;

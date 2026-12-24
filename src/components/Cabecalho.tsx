@@ -80,12 +80,12 @@ export function Cabecalho({ lang }: { lang: Idioma }) {
         </span>
       </p>
 
-      <div className="flex items-center gap-2 sm:gap-5 xl:gap-8">
-        <nav aria-label={tx.nav.principal} className="hidden lg:block">
-          <ul className="flex gap-4 xl:gap-6">
+      <div className="flex items-center gap-2 sm:gap-5 min-[1400px]:gap-8">
+        <nav aria-label={tx.nav.principal} className="hidden xl:block">
+          <ul className="flex gap-4 min-[1400px]:gap-6">
             {links.map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="rotulo text-cinza transition-colors hover:text-creme" aria-current={pathname === l.href ? 'page' : undefined}>
+                <Link href={l.href} className="rotulo whitespace-nowrap text-cinza transition-colors hover:text-creme" aria-current={pathname === l.href ? 'page' : undefined}>
                   {l.rotulo}
                 </Link>
               </li>
@@ -95,7 +95,7 @@ export function Cabecalho({ lang }: { lang: Idioma }) {
 
         <SeletorIdioma lang={lang} pathname={pathname} rotulo={tx.nav.idioma} />
 
-        <details ref={menu} className="group lg:hidden">
+        <details ref={menu} className="group xl:hidden">
           <summary className="rotulo flex min-h-11 cursor-pointer list-none items-center text-creme [&::-webkit-details-marker]:hidden">
             <span className="group-open:hidden">{tx.nav.menu}</span>
             <span className="hidden group-open:inline">{tx.nav.fechar}</span>
@@ -146,8 +146,8 @@ function SeletorIdioma({ lang, pathname, rotulo }: { lang: Idioma; pathname: str
                 className={`rotulo flex min-h-11 items-center gap-1.5 px-1 transition-colors sm:px-1.5 ${atual ? 'text-creme' : 'text-cinza hover:text-creme'}`}
               >
                 <Bandeira lang={l} className={atual ? 'outline outline-1 outline-offset-2 outline-creme/80' : ''} />
-                {/* De 1024 a 1279 px o menu precisa do espaço: só as bandeiras, como no celular */}
-                <span className="hidden sm:inline lg:max-xl:hidden">{l.toUpperCase()}</span>
+                {/* De 1280 a 1399 px o menu em linha precisa do espaço: só as bandeiras, como no celular */}
+                <span className="hidden sm:inline xl:max-[1400px]:hidden">{l.toUpperCase()}</span>
               </a>
             </li>
           );
