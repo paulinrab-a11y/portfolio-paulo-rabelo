@@ -26,8 +26,11 @@ const filaAnalytics = 'window.va=window.va||function(){(window.vaq=window.vaq||[
 const homes = JSON.stringify(idiomas.map((l) => caminhos[l].base));
 const scriptAbertura = `try{var c=location.pathname.replace(/\\/$/,'');if(${homes}.indexOf(c)>-1&&!sessionStorage.getItem('abertura-vista')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var h=document.documentElement;h.setAttribute('data-abertura',String(Math.round(performance.now())));var e=['click','touchend','keydown','wheel','touchmove'],p=function(v){if(v.type==='touchend'&&v.cancelable)v.preventDefault();h.setAttribute('data-abertura-fim','');sessionStorage.setItem('abertura-vista','1');e.forEach(function(n){removeEventListener(n,p,true)})};e.forEach(function(n){addEventListener(n,p,{capture:true,passive:n!=='touchend'})})}}catch(e){}`;
 
-/** Estrutura de toda página, usada pelos layouts raiz de cada idioma */
-export function Documento({ lang, children }: { lang: Idioma; children: React.ReactNode }) {
+/**
+ * Estrutura de toda página, usada pelos layouts raiz de cada idioma. Sem
+ * `moldura` (vitrines), a página traz o próprio cabeçalho, <main> e rodapé.
+ */
+export function Documento({ lang, moldura = true, children }: { lang: Idioma; moldura?: boolean; children: React.ReactNode }) {
   const p = perfilNo(lang);
   const pessoa = pessoaLd({
     nome: p.nome,
@@ -62,9 +65,15 @@ export function Documento({ lang, children }: { lang: Idioma; children: React.Re
         <a href="#conteudo" className="rotulo sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[80] focus:bg-creme focus:px-4 focus:py-3 focus:text-preto">
           {t(lang).nav.pularConteudo}
         </a>
-        <Cabecalho lang={lang} />
-        <main id="conteudo">{children}</main>
-        <Rodape lang={lang} />
+        {moldura ? (
+          <>
+            <Cabecalho lang={lang} />
+            <main id="conteudo">{children}</main>
+            <Rodape lang={lang} />
+          </>
+        ) : (
+          children
+        )}
         <div className="vinheta" aria-hidden="true" />
         <div className="grao" aria-hidden="true" />
       </body>

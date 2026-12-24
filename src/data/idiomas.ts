@@ -22,7 +22,7 @@ export const nomeIdioma: Record<Idioma, { nome: string; pais: string }> = {
   zh: { nome: '简体中文', pais: '中国' },
 };
 
-export type Pagina = 'home' | 'trabalhos' | 'servicos' | 'sobre' | 'cv';
+export type Pagina = 'home' | 'trabalhos' | 'servicos' | 'sobre' | 'cv' | 'vitrine';
 
 /**
  * Caminhos em cada idioma. Português fica na raiz (os links antigos não
@@ -30,7 +30,7 @@ export type Pagina = 'home' | 'trabalhos' | 'servicos' | 'sobre' | 'cv';
  * usa os nomes em inglês: caracteres chineses na URL viram %E4%BD%9C… ao
  * serem copiados.
  */
-export const caminhos: Record<Idioma, { base: string } & Record<Exclude<Pagina, 'home'>, string>> = {
+export const caminhos: Record<Idioma, { base: string } & Record<Exclude<Pagina, 'home' | 'vitrine'>, string>> = {
   pt: { base: '', trabalhos: 'trabalhos', servicos: 'servicos', sobre: 'sobre', cv: 'cv' },
   en: { base: '/en', trabalhos: 'work', servicos: 'services', sobre: 'about', cv: 'resume' },
   es: { base: '/es', trabalhos: 'trabajos', servicos: 'servicios', sobre: 'sobre-mi', cv: 'cv' },
@@ -69,4 +69,21 @@ export const slugServicos: Record<string, Record<Exclude<Idioma, 'pt'>, string>>
   'social-media-e-direcao-de-arte': { en: 'social-media-and-art-direction', es: 'redes-sociales-y-direccion-de-arte', zh: 'social-media-and-art-direction' },
   fotografia: { en: 'photography', es: 'fotografia', zh: 'photography' },
   'edicao-de-podcast': { en: 'podcast-editing', es: 'edicion-de-podcast', zh: 'podcast-editing' },
+};
+
+/**
+ * Vitrines: uma página por tipo de trabalho, para mandar a quem contrata
+ * aquilo. Ficam fora do menu e do sitemap (conteúdo em vitrines.ts).
+ */
+export const vitrines = ['direct-response', 'edicao', 'marketing', 'apps', 'sites'] as const;
+
+export type Vitrine = (typeof vitrines)[number];
+
+/** Slug da vitrine logo depois do idioma: /edicao, /en/video-editing, /es/edicion… */
+export const slugVitrine: Record<Vitrine, Record<Idioma, string>> = {
+  'direct-response': { pt: 'direct-response', en: 'direct-response', es: 'direct-response', zh: 'direct-response' },
+  edicao: { pt: 'edicao', en: 'video-editing', es: 'edicion', zh: 'video-editing' },
+  marketing: { pt: 'marketing', en: 'marketing', es: 'marketing', zh: 'marketing' },
+  apps: { pt: 'apps', en: 'apps', es: 'apps', zh: 'apps' },
+  sites: { pt: 'sites', en: 'websites', es: 'sitios-web', zh: 'websites' },
 };
