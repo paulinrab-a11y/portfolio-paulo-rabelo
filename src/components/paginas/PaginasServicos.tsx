@@ -9,7 +9,7 @@ import type { Idioma } from '@/data/idiomas';
 import { servicos } from '@/data/servicos';
 import { trabalhos } from '@/data/trabalhos';
 import { perfilNo, servicoEm, t as textosDe, trabalhoEm } from '@/lib/i18n';
-import { metadadosPagina } from '@/lib/metadados';
+import { imagemPeca, metadadosPagina } from '@/lib/metadados';
 import { midia } from '@/lib/midia';
 import { caminho } from '@/lib/rotas';
 import { breadcrumbLd, servicoLd } from '@/lib/seo';
@@ -39,7 +39,7 @@ export function metadadosServico(lang: Idioma, slug: string): Metadata {
   return metadadosPagina(
     lang,
     { pagina: 'servicos', servico: pt.slug },
-    { titulo: s.tituloSeo, descricao: s.descricao, imagem: primeiro ? { url: midia(primeiro.midia).poster.jpg } : undefined },
+    { titulo: s.tituloSeo, descricao: s.descricao, imagem: primeiro && imagemPeca(lang, 'servicos', pt.slug, s.titulo) },
   );
 }
 

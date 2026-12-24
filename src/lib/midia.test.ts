@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ehVideo, fonteParaOtimizar, type Midia, midia, proporcao, temMidia, todasAsMidias } from './midia';
+import { ehVideo, enquadramento, fonteParaOtimizar, type Midia, midia, posterParaOtimizar, proporcao, temMidia, todasAsMidias } from './midia';
 
 const video: Midia = {
   orientation: 'horizontal',
@@ -50,5 +50,16 @@ describe('fonteParaOtimizar', () => {
   it('mantém o que o otimizador já reduz, e AVIF sem alternativa', () => {
     expect(fonteParaOtimizar({ src: '/media/a/1.webp', fallback: '/media/a/1.png' })).toBe('/media/a/1.webp');
     expect(fonteParaOtimizar({ src: '/media/a/1.avif' })).toBe('/media/a/1.avif');
+  });
+});
+
+describe('miniaturas', () => {
+  it('poster na versão que o otimizador reduz', () => {
+    expect(posterParaOtimizar(video)).toBe('/p.jpg');
+  });
+
+  it('só a peça vertical sobe o recorte', () => {
+    expect(enquadramento({ orientation: 'vertical' })).toMatch(/^object-/);
+    expect(enquadramento(video)).toBe('');
   });
 });

@@ -102,6 +102,39 @@ test.describe('home', () => {
     expect(direitaMenu).toBeLessThanOrEqual(320);
   });
 
+  test('menu com Serviços cabe no cabeçalho em 1024, 1280 e 1440 px, nos quatro idiomas', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'Larguras de desktop');
+    for (const largura of [1024, 1280, 1440]) {
+      await page.setViewportSize({ width: largura, height: 800 });
+      for (const [rota, servicos] of [
+        ['/links', '/servicos'],
+        ['/en/services', '/en/services'],
+        ['/es/servicios', '/es/servicios'],
+        ['/zh/services', '/zh/services'],
+      ]) {
+        await page.goto(rota);
+        // Abaixo de 1280 px as sete entradas não cabem em linha: ficam no botão Menu
+        const emLinha = largura >= 1280;
+        await expect(page.locator('header summary')).toBeVisible({ visible: !emLinha });
+        if (!emLinha) await page.locator('header summary').click();
+        await expect(page.locator(`header nav a[href="${servicos}"]:not([data-idioma])`).filter({ visible: true })).toHaveCount(1);
+        const medida = await page.evaluate(() => {
+          const h = document.querySelector('header') as HTMLElement;
+          const blocos = [...h.children].map((c) => c.getBoundingClientRect());
+          const itens = [...h.querySelectorAll('nav:first-child > ul > li')].map((li) => li.getBoundingClientRect());
+          return {
+            sobra: h.clientWidth - h.scrollWidth,
+            sobrepoe: blocos.some((b, i) => i > 0 && b.left < blocos[i - 1].right),
+            linhas: new Set(itens.map((r) => Math.round(r.top))).size,
+            altura: Math.max(...itens.map((r) => r.height)),
+          };
+        });
+        expect(medida, `${rota} em ${largura}`).toMatchObject({ sobra: 0, sobrepoe: false, linhas: 1 });
+        expect(medida.altura, `${rota} em ${largura}`).toBeLessThan(34);
+      }
+    }
+  });
+
   test('menu do celular fecha ao tocar em Contato na própria home', async ({ page, isMobile }) => {
     test.skip(!isMobile, 'O menu em <details> só aparece no celular');
     await page.goto('/');
@@ -160,7 +193,8 @@ test.describe('home', () => {
     await page.goto('/');
     const secao = page.locator('section.so-movimento');
     // Só a película dos destaques prende a tela
-    await expect(page.locator('.pin-spacer section.so-movimento')).toHaveCount(0);
+    await expect(page.locator('.pin-spacer')).toHaveCount(0);
+    await expect(secao).not.toHaveCSS('position', 'sticky');
     const trilhas = secao.locator('[data-trilhas]');
     await trilhas.scrollIntoViewIfNeeded();
     const caixa = await trilhas.boundingBox();
@@ -254,6 +288,39 @@ test.describe('destaques como película', () => {
       .toBe(true);
   });
 
+  test('entrar e sair da película não conta como layout shift', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'Película só no desktop com mouse');
+    await page.goto('/');
+    await expect(page.locator('[data-palco-3d]')).toHaveCount(1);
+    await page.evaluate(() => {
+      const w = window as unknown as { saltos: number };
+      w.saltos = 0;
+      new PerformanceObserver((l) => {
+        for (const e of l.getEntries() as unknown as Array<{ value: number }>) w.saltos += e.value;
+      }).observe({ type: 'layout-shift' });
+    });
+    await page.locator('#trabalhos').scrollIntoViewIfNeeded();
+    // Passa da entrada e da saída da seção presa, até a timeline chegar à tela
+    let presa = false;
+    await expect
+      .poll(
+        async () => {
+          await page.mouse.wheel(0, 400);
+          await page.waitForTimeout(60);
+          const [topo, abaixo] = await page.evaluate(() => [
+            document.querySelector('#trabalhos')?.getBoundingClientRect().top ?? 1,
+            document.querySelector('section.so-movimento')?.getBoundingClientRect().top ?? 9999,
+          ]);
+          if (topo === 0) presa = true;
+          return abaixo;
+        },
+        { timeout: 30_000, intervals: [50] },
+      )
+      .toBeLessThan(200);
+    expect(presa).toBe(true);
+    expect(await page.evaluate(() => (window as unknown as { saltos: number }).saltos)).toBeLessThan(0.1);
+  });
+
   test('no teclado, o quadro focado vai para baixo da agulha', async ({ page, isMobile }) => {
     test.skip(isMobile, 'Película só no desktop com mouse');
     await page.goto('/');
@@ -262,11 +329,37 @@ test.describe('destaques como película', () => {
     await expect.poll(() => sobAgulha(page)).toEqual({ i: 3, sob: true });
   });
 
+  test('no teclado, o foco que chega antes do JS também acende o quadro certo', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'Película só no desktop com mouse');
+    let liberar = () => {};
+    const liberado = new Promise<void>((r) => {
+      liberar = r;
+    });
+    await page.route('**/*.js', async (rota) => {
+      await liberado;
+      await rota.continue();
+    });
+    await page.goto('/', { waitUntil: 'commit' });
+    await page.locator('[data-quadro="3"] a').focus();
+    expect(await sobAgulha(page)).toBeNull();
+    liberar();
+    await expect.poll(() => sobAgulha(page)).toEqual({ i: 3, sob: true });
+  });
+
+  test('no teclado, vindo do topo da página, o foco também acende o quadro certo', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'Película só no desktop com mouse');
+    await page.goto('/');
+    await expect(page.locator('[data-quadro][data-ativo]')).toHaveCount(1);
+    await page.locator('[data-quadro="4"] a').focus();
+    await expect.poll(() => sobAgulha(page)).toEqual({ i: 4, sob: true });
+    expect(await page.locator('#trabalhos').evaluate((s) => s.scrollLeft)).toBe(0);
+  });
+
   test('no celular e com movimento reduzido, os quadros ficam um embaixo do outro, sem prender a rolagem', async ({ page, isMobile }) => {
     if (!isMobile) await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/');
     await expect(page.locator('.pelicula-agulha')).toBeHidden();
-    await expect(page.locator('.pin-spacer #trabalhos')).toHaveCount(0);
+    await expect(page.locator('#trabalhos')).not.toHaveCSS('position', 'sticky');
     const esquerdas = await page.locator('[data-quadro]').evaluateAll((qs) => qs.map((q) => Math.round(q.getBoundingClientRect().left)));
     expect(Math.min(...esquerdas)).toBeGreaterThanOrEqual(0);
   });

@@ -57,6 +57,16 @@ export function fonteParaOtimizar(img: { src: string; fallback?: string }): stri
   return img.src.endsWith('.avif') && img.fallback ? img.fallback : img.src;
 }
 
+/** Poster na versão que o otimizador consegue reduzir (miniaturas) */
+export function posterParaOtimizar(m: Pick<Midia, 'poster'>): string {
+  return fonteParaOtimizar({ src: m.poster.avif, fallback: m.poster.jpg });
+}
+
+/** Miniatura horizontal de peça vertical: o recorte sobe, porque o rosto fica no terço de cima */
+export function enquadramento(m: Pick<Midia, 'orientation'>): string {
+  return m.orientation === 'vertical' ? 'object-[50%_12%]' : '';
+}
+
 /** Vídeo tem prévia em movimento? Imagens não ganham o rótulo "Assistir". */
 export function ehVideo(m: Midia): boolean {
   return m.preview !== null || m.full !== null;

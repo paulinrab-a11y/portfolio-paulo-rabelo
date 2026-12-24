@@ -9,6 +9,21 @@ export function imagemOg(lang: Idioma): string {
   return lang === 'pt' ? '/og/home.jpg' : `/og/home-${lang}.jpg`;
 }
 
+interface ImagemOg {
+  url: string;
+  width: number;
+  height: number;
+  alt: string;
+}
+
+/**
+ * Imagem de compartilhamento de um trabalho ou serviço (slug em português),
+ * gerada no build por src/app/og/[pagina]/[lang]/[arquivo]/route.tsx.
+ */
+export function imagemPeca(lang: Idioma, pagina: 'trabalhos' | 'servicos', slug: string, titulo: string): ImagemOg {
+  return { url: `/og/${pagina}/${lang}/${slug}.jpg`, width: 1200, height: 630, alt: `${titulo} · Paulo Rabelo` };
+}
+
 /** Links da mesma página nos outros idiomas (hreflang) e o canônico */
 export function linksIdiomas(lang: Idioma, ref: Ref): NonNullable<Metadata['alternates']> {
   const alt = alternativas(ref);
@@ -29,7 +44,7 @@ export function resumir(texto: string, max = 160): string {
   if (fimFrase > max / 3) return trecho.slice(0, fimFrase + 1).trim();
   const espaco = trecho.lastIndexOf(' ', max - 1);
   const corte = espaco > max / 2 ? espaco : max - 1;
-  return `${trecho.slice(0, corte).replace(/[s,;:、，]+$/, '')}…`;
+  return `${trecho.slice(0, corte).replace(/[\s,;:、，]+$/, '')}…`;
 }
 
 /** Metadados de cada layout raiz */
@@ -63,11 +78,7 @@ export const viewport: Viewport = {
  * Metadados de uma página interna. O Next não mescla o openGraph do layout
  * com o da página: tudo que o layout define precisa ser repetido aqui.
  */
-export function metadadosPagina(
-  lang: Idioma,
-  ref: Ref,
-  dados: { titulo: string; descricao: string; imagem?: { url: string; width?: number; height?: number; alt?: string } },
-): Metadata {
+export function metadadosPagina(lang: Idioma, ref: Ref, dados: { titulo: string; descricao: string; imagem?: ImagemOg }): Metadata {
   const descricao = resumir(dados.descricao);
   // Aba de /trabalhos tem título de busca próprio ("Trabalhos: Vídeo" não diz o que há na página)
   const titulo = ref.aba ? t(lang).abas[ref.aba].titulo : dados.titulo;
@@ -83,7 +94,7 @@ export function metadadosPagina(
       description: descricao,
       locale: localeOg[lang],
       alternateLocale: idiomas.filter((l) => l !== lang).map((l) => localeOg[l]),
-      images: [dados.imagem ?? { url: imagemOg(lang), width: 1200, height: 630 }],
+      images: [dados.imagem ?? { url: imagemOg(lang), width: 1200, height: 630, alt: t(lang).meta.altOg }],
     },
   };
 }

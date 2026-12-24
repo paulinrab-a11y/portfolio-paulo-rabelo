@@ -13,7 +13,7 @@ import { trabalhos } from '@/data/trabalhos';
 import { perfilNo, trabalhoEm } from '@/lib/i18n';
 import { siteLd } from '@/lib/seo';
 import { SITE_URL } from '@/lib/site';
-import { midia } from '@/lib/midia';
+import { midia, posterParaOtimizar } from '@/lib/midia';
 import { cortesDoReel } from '@/lib/reel';
 import { caminho } from '@/lib/rotas';
 import { buscar, destaques } from '@/lib/trabalhos';
@@ -26,7 +26,7 @@ export function PaginaHome({ lang }: { lang: Idioma }) {
   const reel = midia('hero');
   const cortes = cortesDoReel(reel.shots ?? []).flatMap((c) => {
     const t = buscar(lista, c.slug);
-    return t ? [{ ...c, titulo: t.titulo, href: caminho(lang, { pagina: 'trabalhos', trabalho: c.slug }), quadro: midia(t.midia).poster.avif }] : [];
+    return t ? [{ ...c, titulo: t.titulo, href: caminho(lang, { pagina: 'trabalhos', trabalho: c.slug }), quadro: posterParaOtimizar(midia(t.midia)) }] : [];
   });
   return (
     <>

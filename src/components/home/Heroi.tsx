@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { useCallback, useRef, useState } from 'react';
 import { VideoLoop } from '@/components/VideoLoop';
@@ -134,7 +135,7 @@ export function Heroi({ lang, funcaoCurta, reel, cortes }: Props) {
 
         {/* Nome, função e chamadas: abaixo do vídeo no celular, cartela no pé do quadro no desktop */}
         <div className="mt-8 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0 lg:flex lg:items-end lg:justify-between lg:gap-10 lg:p-[clamp(28px,3vw,48px)]">
-          <h1 id="heroi-nome" className="titulo-display text-[clamp(72px,19vw,120px)] text-creme lg:text-[clamp(104px,10.5vw,196px)]">
+          <h1 id="heroi-nome" className="titulo-display titulo-colado text-[clamp(72px,19vw,120px)] text-creme lg:text-[clamp(104px,10.5vw,196px)]">
             <span className="block">Paulo</span> <span className="block">Rabelo</span>
           </h1>
           <div className="lg:max-w-[440px] lg:pb-3 lg:text-right">
@@ -171,8 +172,7 @@ export function Heroi({ lang, funcaoCurta, reel, cortes }: Props) {
               onPointerEnter={() => irParaCorte(c)}
               className="corte-reel relative min-w-0 basis-0 overflow-hidden bg-carvao"
             >
-              {/* biome-ignore lint/performance/noImgElement: miniatura decorativa de 40 px, o mesmo poster já usado na página */}
-              <img src={c.quadro} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
+              <Image src={c.quadro} alt="" fill sizes="96px" className="object-cover" />
             </a>
           ))}
         </div>

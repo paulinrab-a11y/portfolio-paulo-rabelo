@@ -27,8 +27,13 @@ export function TrilhaCarreira({ trilha, chaves, ativa, className = '' }: { tril
         ))}
       </div>
       <div className="rotulo secundario relative mt-3 h-4 border-t border-preto/20">
-        {trilha.anos.map((a) => (
-          <span key={a.ano} className="absolute top-0 h-2 border-l border-preto/30 pt-2.5 pl-1 text-[10px] leading-none" style={{ left: `${a.x * 100}%` }}>
+        {/* No celular os anos não cabem: um sim, um não */}
+        {trilha.anos.map((a, i) => (
+          <span
+            key={a.ano}
+            className={`absolute top-0 h-2 border-l border-preto/30 pt-2.5 pl-1 text-[10px] leading-none ${i % 2 ? 'max-sm:hidden' : ''}`}
+            style={{ left: `${a.x * 100}%` }}
+          >
             {a.ano}
           </span>
         ))}
