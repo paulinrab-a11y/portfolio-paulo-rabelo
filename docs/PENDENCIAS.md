@@ -42,6 +42,13 @@ O Paulo não vai enviar mais dados: o site fica como está.
 4. Fábrica de Phonk: falta imagem real. O Jarvis entrou em 05/11 com a captura do app (sessões de teste).
 5. Apps sem o selo "Feito com IA": o selo é para mídia gerada por IA. Confirmar se quer algum aviso de que os apps foram feitos com ajuda do Claude.
 
+## Abertas em 24/12/2026
+- Reel da escada em 3D e aparador com luz: em 24/12 o Paulo mandou publicar os dois, depois de avisado de que faltavam a confirmação do pai (autoria e arquiteto) e a autorização dos funcionários que aparecem. Se houver arquiteto, creditar.
+- App financeiro: em 24/12 o Paulo liberou a demonstração (empresa fictícia) no portfólio. Falta só o "pode publicar" para vender o app.
+- Anúncio "Presta ou não presta": na versão original, a palavra "Android" da legenda fica por cima da lista (perto de 33 s). O site usa uma cópia sem essa frase. Se o original for corrigido, trocar em pasta nova.
+- Réveillon "Anota aí" (Hora Bolas) ficou de fora: a trilha é "Write This Down", do George Strait. Decidir se entra com outra trilha. Segundo o plano 2027 do Hora Bolas, outros Reels já no site (réveillon, confraternização e aniversariantes) também usam música comercial.
+- Criativos de direct response, UGC com IA e história ilustrada ficam no ar como estavam (decisão do Paulo). O primeiro não entrou na aba nova e deixou de aparecer em /servicos/direct-response; continua em /servicos/video-com-ia.
+
 ## Abertas em 15/12/2026
 - Fashion film HUMAN ERROR: é de um TCC de terceiros. Confirmar a permissão de mostrar e a função (o site diz montagem, cor, glitch e som, tirado dos scripts do projeto, sem crédito escrito).
 - Contas da oficina: resolvido em 15/12. As telas são do app de verdade rodando com contas de exemplo (o banco foi interceptado; nenhum dado real). Script: Nova pasta/ferramentas-site/contas-demo.mjs.

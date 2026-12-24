@@ -1,102 +1,102 @@
 {
   "hero": {
     "orientation": "horizontal",
-    "width": 960,
-    "height": 540,
+    "width": 1600,
+    "height": 900,
     "poster": {
-      "avif": "/media/hero/poster-3.avif",
-      "jpg": "/media/hero/poster-3.jpg"
+      "avif": "/media/hero/poster-4.avif",
+      "jpg": "/media/hero/poster-4.jpg"
     },
     "preview": {
-      "mp4": "/media/hero/loop-3.mp4",
-      "webm": "/media/hero/loop-3.webm",
+      "mp4": "/media/hero/loop-4.mp4",
+      "webm": "/media/hero/loop-4.webm",
       "duration": 19.2,
       "in": null,
       "out": null
     },
     "full": null,
     "images": [],
-    "source": "Clipes Sopranos, Eu Sou Coyote e Santxx, Reels do Hora Bolas, vídeos da WHYNOT LAB, sites, podcast, YouTube, visualizer e UGC (full.mp4 de cada um)",
+    "source": "Originais em alta: fashion film The Invisible Force, clipes Sopranos e Eu Sou Coyote, A última tacada, escada 3D, reels e campanhas do Hora Bolas, WHYNOT LAB, Rabelo Design, visualizer, YouTube e os sites OHC e MH Phones",
     "shots": [
       {
-        "from": "coy",
-        "in": "00:00:00:18",
-        "out": "00:00:01:24"
+        "from": "fil",
+        "in": "00:00:14:00",
+        "out": "00:00:15:18"
       },
       {
-        "from": "hb",
+        "from": "tac",
+        "in": "00:00:04:03",
+        "out": "00:00:05:13"
+      },
+      {
+        "from": "esc",
         "in": "00:00:04:00",
-        "out": "00:00:05:06"
+        "out": "00:00:05:18"
       },
       {
         "from": "sop",
-        "in": "00:01:36:00",
-        "out": "00:01:37:06"
+        "in": "00:02:09:27",
+        "out": "00:02:11:03"
       },
       {
-        "from": "wnl",
-        "in": "00:00:12:00",
-        "out": "00:00:13:06"
+        "from": "hb",
+        "in": "00:00:19:03",
+        "out": "00:00:20:03"
+      },
+      {
+        "from": "coy",
+        "in": "00:00:48:12",
+        "out": "00:00:49:15"
+      },
+      {
+        "from": "rab",
+        "in": "00:00:10:12",
+        "out": "00:00:11:24"
       },
       {
         "from": "ohc",
-        "in": "00:00:03:00",
-        "out": "00:00:04:06"
+        "in": "00:00:01:21",
+        "out": "00:00:02:27"
       },
       {
-        "from": "coy",
-        "in": "00:00:40:00",
-        "out": "00:00:41:06"
+        "from": "cam",
+        "in": "00:00:01:00",
+        "out": "00:00:02:00"
       },
       {
-        "from": "hb",
-        "in": "00:00:06:00",
-        "out": "00:00:07:06"
-      },
-      {
-        "from": "yt",
-        "in": "00:00:20:00",
-        "out": "00:00:21:06"
-      },
-      {
-        "from": "sop",
-        "in": "00:01:20:00",
-        "out": "00:01:21:06"
-      },
-      {
-        "from": "vis",
-        "in": "00:00:10:00",
-        "out": "00:00:11:06"
+        "from": "fil",
+        "in": "00:01:24:09",
+        "out": "00:01:25:21"
       },
       {
         "from": "wnl",
-        "in": "00:00:08:00",
-        "out": "00:00:09:06"
-      },
-      {
-        "from": "clip",
-        "in": "00:03:49:03",
-        "out": "00:03:50:09"
-      },
-      {
-        "from": "pod",
-        "in": "00:00:30:00",
-        "out": "00:00:31:06"
-      },
-      {
-        "from": "ugc",
-        "in": "00:00:10:00",
-        "out": "00:00:11:06"
+        "in": "00:00:02:09",
+        "out": "00:00:03:12"
       },
       {
         "from": "sop",
-        "in": "00:01:44:00",
-        "out": "00:01:45:06"
+        "in": "00:01:37:12",
+        "out": "00:01:38:15"
+      },
+      {
+        "from": "vis",
+        "in": "00:00:19:00",
+        "out": "00:00:20:06"
+      },
+      {
+        "from": "yt",
+        "in": "00:00:01:00",
+        "out": "00:00:02:06"
       },
       {
         "from": "mh",
-        "in": "00:00:04:00",
-        "out": "00:00:05:06"
+        "in": "00:00:00:20",
+        "out": "00:00:01:17"
+      },
+      {
+        "from": "fil",
+        "in": "00:01:36:18",
+        "out": "00:01:37:14"
       }
     ],
     "note": "Reel montado em 05/11/2026 com takes de vários trabalhos; verticais sobre fundo desfocado."
@@ -1031,111 +1031,6 @@
     },
     "source": "gravação ao vivo de https://mh-phones.vercel.app em 2026-10-05"
   },
-  "app-whynot-dj": {
-    "orientation": "imagem",
-    "width": 1600,
-    "height": 940,
-    "poster": {
-      "avif": "/media/app-whynot-dj/tela.avif",
-      "jpg": "/media/app-whynot-dj/tela.jpg"
-    },
-    "preview": null,
-    "full": null,
-    "images": [
-      {
-        "src": "/media/app-whynot-dj/tela.avif",
-        "fallback": "/media/app-whynot-dj/tela.jpg",
-        "width": 1600,
-        "height": 940,
-        "label": "WHYNOT DJ: dois decks, mixer no centro, biblioteca e sampler"
-      },
-      {
-        "src": "/media/app-whynot-dj/midi.avif",
-        "fallback": "/media/app-whynot-dj/midi.jpg",
-        "width": 640,
-        "height": 680,
-        "label": "WHYNOT DJ: janela da controladora MIDI"
-      }
-    ],
-    "source": "App DJ/tela.png e tela-midi.png (capturas do app)"
-  },
-  "app-whynot-lab": {
-    "orientation": "imagem",
-    "width": 1536,
-    "height": 793,
-    "poster": {
-      "avif": "/media/app-whynot-lab/mixer.avif",
-      "jpg": "/media/app-whynot-lab/mixer.jpg"
-    },
-    "preview": null,
-    "full": null,
-    "images": [
-      {
-        "src": "/media/app-whynot-lab/mixer.avif",
-        "fallback": "/media/app-whynot-lab/mixer.jpg",
-        "width": 1536,
-        "height": 793,
-        "label": "WHYNOT LAB: mixer"
-      },
-      {
-        "src": "/media/app-whynot-lab/piano-roll.avif",
-        "fallback": "/media/app-whynot-lab/piano-roll.jpg",
-        "width": 1536,
-        "height": 793,
-        "label": "WHYNOT LAB: piano roll com a linha de 808"
-      },
-      {
-        "src": "/media/app-whynot-lab/channel-rack.avif",
-        "fallback": "/media/app-whynot-lab/channel-rack.jpg",
-        "width": 1536,
-        "height": 793,
-        "label": "WHYNOT LAB: channel rack"
-      },
-      {
-        "src": "/media/app-whynot-lab/playlist.avif",
-        "fallback": "/media/app-whynot-lab/playlist.jpg",
-        "width": 1536,
-        "height": 793,
-        "label": "WHYNOT LAB: playlist"
-      },
-      {
-        "src": "/media/app-whynot-lab/navegador.avif",
-        "fallback": "/media/app-whynot-lab/navegador.jpg",
-        "width": 1536,
-        "height": 793,
-        "label": "WHYNOT LAB: navegador de sons"
-      },
-      {
-        "src": "/media/app-whynot-lab/synth.avif",
-        "fallback": "/media/app-whynot-lab/synth.jpg",
-        "width": 1180,
-        "height": 700,
-        "label": "WHYNOT LAB: sintetizador, modulação"
-      }
-    ],
-    "source": "whynot-lab docs/screenshots (capturas do app)"
-  },
-  "app-baixador": {
-    "orientation": "imagem",
-    "width": 722,
-    "height": 762,
-    "poster": {
-      "avif": "/media/app-baixador/tela.avif",
-      "jpg": "/media/app-baixador/tela.jpg"
-    },
-    "preview": null,
-    "full": null,
-    "images": [
-      {
-        "src": "/media/app-baixador/tela.avif",
-        "fallback": "/media/app-baixador/tela.jpg",
-        "width": 722,
-        "height": 762,
-        "label": "Baixador: links, formato MP4 ou MP3 e qualidade"
-      }
-    ],
-    "source": "Baixador YouTube/design_preview.png (captura do app)"
-  },
   "app-cortes-da-live": {
     "orientation": "imagem",
     "width": 1440,
@@ -1721,34 +1616,6 @@
     ],
     "source": "whynot-lab docs/screenshots (capturas do app, 07/12/2026)"
   },
-  "site-whynot": {
-    "orientation": "imagem",
-    "width": 1440,
-    "height": 900,
-    "poster": {
-      "avif": "/media/site-whynot/inicio.avif",
-      "jpg": "/media/site-whynot/inicio.jpg"
-    },
-    "preview": null,
-    "full": null,
-    "images": [
-      {
-        "src": "/media/site-whynot/inicio.avif",
-        "fallback": "/media/site-whynot/inicio.jpg",
-        "width": 1440,
-        "height": 900,
-        "label": "Site da WHYNOT: página inicial da WHYNOT LAB"
-      },
-      {
-        "src": "/media/site-whynot/dj.avif",
-        "fallback": "/media/site-whynot/dj.jpg",
-        "width": 1440,
-        "height": 900,
-        "label": "Site da WHYNOT: página do WHYNOT DJ"
-      }
-    ],
-    "source": "whynot-site-gamma.vercel.app, capturado no Chrome em 09/12/2026"
-  },
   "reel-rabelo-aparador": {
     "orientation": "vertical",
     "width": 540,
@@ -1829,62 +1696,6 @@
     },
     "images": [],
     "source": "Fashion film HUMAN ERROR, final leve (render)"
-  },
-  "site-rabelo-design": {
-    "orientation": "imagem",
-    "width": 1440,
-    "height": 900,
-    "poster": {
-      "avif": "/media/site-rabelo-design/inicio.avif",
-      "jpg": "/media/site-rabelo-design/inicio.jpg"
-    },
-    "preview": null,
-    "full": null,
-    "images": [
-      {
-        "src": "/media/site-rabelo-design/inicio.avif",
-        "fallback": "/media/site-rabelo-design/inicio.jpg",
-        "width": 1440,
-        "height": 900,
-        "label": "Site da Rabelo Design: capa com a cadeira em 3D"
-      },
-      {
-        "src": "/media/site-rabelo-design/mesa.avif",
-        "fallback": "/media/site-rabelo-design/mesa.jpg",
-        "width": 1440,
-        "height": 900,
-        "label": "Site da Rabelo Design: a vitrine troca de móvel com a rolagem"
-      },
-      {
-        "src": "/media/site-rabelo-design/poltrona.avif",
-        "fallback": "/media/site-rabelo-design/poltrona.jpg",
-        "width": 1440,
-        "height": 900,
-        "label": "Site da Rabelo Design: poltrona em 3D na vitrine"
-      }
-    ],
-    "source": "rabelo-design.vercel.app, capturado no Chrome em 15/12/2026"
-  },
-  "app-contas-rabelo": {
-    "orientation": "imagem",
-    "width": 1440,
-    "height": 900,
-    "poster": {
-      "avif": "/media/app-contas-rabelo/entrada.avif",
-      "jpg": "/media/app-contas-rabelo/entrada.jpg"
-    },
-    "preview": null,
-    "full": null,
-    "images": [
-      {
-        "src": "/media/app-contas-rabelo/entrada.avif",
-        "fallback": "/media/app-contas-rabelo/entrada.jpg",
-        "width": 1440,
-        "height": 900,
-        "label": "Contas da oficina: tela de entrada com a marca da Rabelo Design"
-      }
-    ],
-    "source": "contas-a-pagar-rabelo.vercel.app, tela de entrada capturada em 15/12/2026 (sem dados)"
   },
   "app-baixador-2": {
     "orientation": "imagem",
@@ -1997,5 +1808,204 @@
       }
     ],
     "source": "App Boletos/index.html rodando com contas fictícias (Supabase interceptado), 15/12/2026"
+  },
+  "whynot-lab-presta": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/whynot-lab-presta/poster.avif",
+      "jpg": "/media/whynot-lab-presta/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/whynot-lab-presta/preview.mp4",
+      "webm": "/media/whynot-lab-presta/preview.webm",
+      "duration": 7,
+      "in": "00:00:00:00",
+      "out": "00:00:07:00"
+    },
+    "full": {
+      "mp4": "/media/whynot-lab-presta/full.mp4",
+      "duration": 37.67,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:38:00"
+    },
+    "images": [],
+    "source": "whynot-tiktok-5-presta/WHYNOT_LAB_TikTok5_Presta_ou_nao_presta.mp4 (sem a frase de 28 a 31 s)"
+  },
+  "reel-escada-3d": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/reel-escada-3d/poster.avif",
+      "jpg": "/media/reel-escada-3d/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/reel-escada-3d/preview.mp4",
+      "webm": "/media/reel-escada-3d/preview.webm",
+      "duration": 7,
+      "in": "00:00:00:00",
+      "out": "00:00:07:00"
+    },
+    "full": {
+      "mp4": "/media/reel-escada-3d/full.mp4",
+      "duration": 11.8,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:12:00"
+    },
+    "images": [],
+    "source": "reel-escada-3d/reel-escada-3d.mp4"
+  },
+  "hora-bolas-ultima-tacada": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/hora-bolas-ultima-tacada/poster.avif",
+      "jpg": "/media/hora-bolas-ultima-tacada/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/hora-bolas-ultima-tacada/preview.mp4",
+      "webm": "/media/hora-bolas-ultima-tacada/preview.webm",
+      "duration": 7,
+      "in": "00:00:00:00",
+      "out": "00:00:07:00"
+    },
+    "full": {
+      "mp4": "/media/hora-bolas-ultima-tacada/full.mp4",
+      "duration": 22.1,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:22:00"
+    },
+    "images": [],
+    "source": "render/HoraBolas_ultima_tacada_v2.mp4"
+  },
+  "reel-rabelo-aparador-luz": {
+    "orientation": "vertical",
+    "width": 540,
+    "height": 960,
+    "poster": {
+      "avif": "/media/reel-rabelo-aparador-luz/poster.avif",
+      "jpg": "/media/reel-rabelo-aparador-luz/poster.jpg"
+    },
+    "preview": {
+      "mp4": "/media/reel-rabelo-aparador-luz/preview.mp4",
+      "webm": "/media/reel-rabelo-aparador-luz/preview.webm",
+      "duration": 7,
+      "in": "00:00:00:00",
+      "out": "00:00:07:00"
+    },
+    "full": {
+      "mp4": "/media/reel-rabelo-aparador-luz/full.mp4",
+      "duration": 19.7,
+      "width": 720,
+      "height": 1280,
+      "audio": true,
+      "in": "00:00:00:00",
+      "out": "00:00:20:00"
+    },
+    "images": [],
+    "source": "reel-aparador-luz/reel-aparador-luz.mp4"
+  },
+  "app-financeiro": {
+    "orientation": "imagem",
+    "width": 1600,
+    "height": 1000,
+    "poster": {
+      "avif": "/media/app-financeiro/caixa.avif",
+      "jpg": "/media/app-financeiro/caixa.jpg"
+    },
+    "preview": null,
+    "full": null,
+    "images": [
+      {
+        "src": "/media/app-financeiro/caixa.avif",
+        "fallback": "/media/app-financeiro/caixa.jpg",
+        "width": 1600,
+        "height": 1000,
+        "label": "App financeiro: o caixa das próximas semanas, com simulação (empresa fictícia)"
+      },
+      {
+        "src": "/media/app-financeiro/celular-hoje.avif",
+        "fallback": "/media/app-financeiro/celular-hoje.jpg",
+        "width": 780,
+        "height": 1688,
+        "label": "App financeiro no celular: contas de hoje e o que merece atenção (empresa fictícia)"
+      },
+      {
+        "src": "/media/app-financeiro/hoje.avif",
+        "fallback": "/media/app-financeiro/hoje.jpg",
+        "width": 1600,
+        "height": 1000,
+        "label": "App financeiro: tela Hoje, com o que vence, os avisos e a agenda (empresa fictícia)"
+      },
+      {
+        "src": "/media/app-financeiro/lucro.avif",
+        "fallback": "/media/app-financeiro/lucro.jpg",
+        "width": 1600,
+        "height": 1000,
+        "label": "App financeiro: lucro do mês, com a retirada do dono (empresa fictícia)"
+      },
+      {
+        "src": "/media/app-financeiro/celular-resumo.avif",
+        "fallback": "/media/app-financeiro/celular-resumo.jpg",
+        "width": 780,
+        "height": 1688,
+        "label": "App financeiro no celular: resumo do mês por categoria (empresa fictícia)"
+      }
+    ],
+    "source": "painel-financeiro-demo-amber.vercel.app (demonstração pública com empresa fictícia), capturado no Chrome em 24/12/2026"
+  },
+  "site-rabelo-design-2": {
+    "orientation": "imagem",
+    "width": 1440,
+    "height": 900,
+    "poster": {
+      "avif": "/media/site-rabelo-design-2/aparador.avif",
+      "jpg": "/media/site-rabelo-design-2/aparador.jpg"
+    },
+    "preview": null,
+    "full": null,
+    "images": [
+      {
+        "src": "/media/site-rabelo-design-2/aparador.avif",
+        "fallback": "/media/site-rabelo-design-2/aparador.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da Rabelo Design: a vitrine troca de móvel com a rolagem"
+      },
+      {
+        "src": "/media/site-rabelo-design-2/inicio.avif",
+        "fallback": "/media/site-rabelo-design-2/inicio.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da Rabelo Design: capa com a cadeira em 3D"
+      },
+      {
+        "src": "/media/site-rabelo-design-2/oficina.avif",
+        "fallback": "/media/site-rabelo-design-2/oficina.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da Rabelo Design: a oficina em Embu das Artes"
+      },
+      {
+        "src": "/media/site-rabelo-design-2/projeto.avif",
+        "fallback": "/media/site-rabelo-design-2/projeto.jpg",
+        "width": 1440,
+        "height": 900,
+        "label": "Site da Rabelo Design: página de um projeto entregue"
+      }
+    ],
+    "source": "rabelo-design.vercel.app, capturado no Chrome em 24/12/2026"
   }
 }

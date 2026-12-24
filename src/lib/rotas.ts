@@ -1,11 +1,13 @@
-import { type Aba, abas, caminhos, type Idioma, idiomaPadrao, idiomas, type Pagina, slugAba, slugServicos } from '@/data/idiomas';
+import { type Aba, abas, caminhos, type Idioma, idiomaPadrao, idiomas, type Pagina, slugAba, slugServicos, slugVitrine, type Vitrine, vitrines } from '@/data/idiomas';
 
 /**
  * Referência de uma página, independente do idioma. `slug` de trabalho é o
- * mesmo em todos os idiomas; `servico` é o slug em português; `aba` é o id.
+ * mesmo em todos os idiomas; `servico` é o slug em português; `aba` e `vitrine` são o id.
  */
-export interface Ref {
-  pagina: Pagina;
+export type Ref = RefPagina | { pagina: 'vitrine'; vitrine: Vitrine };
+
+interface RefPagina {
+  pagina: Exclude<Pagina, 'vitrine'>;
   trabalho?: string;
   aba?: Aba;
   servico?: string;
@@ -20,6 +22,7 @@ export function slugServico(slugPt: string, lang: Idioma): string {
 export function caminho(lang: Idioma, ref: Ref): string {
   const c = caminhos[lang];
   if (ref.pagina === 'home') return c.base || '/';
+  if (ref.pagina === 'vitrine') return `${c.base}/${slugVitrine[ref.vitrine][lang]}`;
   const partes = [c.base, c[ref.pagina]];
   if (ref.pagina === 'trabalhos' && ref.aba) partes.push(slugAba[ref.aba][lang]);
   if (ref.pagina === 'trabalhos' && ref.trabalho) partes.push(ref.trabalho);
@@ -30,6 +33,11 @@ export function caminho(lang: Idioma, ref: Ref): string {
 /** Se o slug de /trabalhos/<slug> é uma aba no idioma, qual */
 export function abaDoSlug(lang: Idioma, slug: string): Aba | undefined {
   return abas.find((a) => slugAba[a][lang] === slug);
+}
+
+/** Vitrine pelo slug do idioma */
+export function vitrineDoSlug(lang: Idioma, slug: string): Vitrine | undefined {
+  return vitrines.find((v) => slugVitrine[v][lang] === slug);
 }
 
 /** Contato fica no fim da home */

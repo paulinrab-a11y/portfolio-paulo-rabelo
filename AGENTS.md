@@ -29,7 +29,7 @@ O brief está em `docs/BRIEF-ORIGINAL.md` e o plano com as decisões em `docs/PL
 - Cada idioma tem o próprio layout raiz em `src/app/(pt)`, `src/app/en`, `src/app/es` e `src/app/zh`. As rotas são finas: o conteúdo fica em `src/components/paginas`.
 - As fontes do site só têm o alfabeto latino. Em chinês, os ideogramas usam fontes do sistema (`:lang(zh)` em `globals.css`); não acrescente fonte web chinesa (são vários megabytes).
 - Componente de navegador (`use client`) recebe o conteúdo já traduzido por props e só importa `src/data/textos.ts`, nunca `traducoes.ts` (o conteúdo inteiro iria para o JS de todas as páginas).
-- Todo trabalho tem pelo menos uma aba (`abas` em `trabalhos.ts`): `video`, `sites` ou `marketing`. Os links são `/trabalhos/<aba>` e equivalentes.
+- Todo trabalho tem pelo menos uma aba (`abas` em `trabalhos.ts`): `video`, `direct-response`, `sites`, `marketing` ou `apps`. Os links são `/trabalhos/<aba>` e equivalentes.
 - Depois de mudar perfil, experiência ou contato, gere de novo os PDFs (`npm run cv:pdf`) e, se mudar o nome ou a função, as imagens de compartilhamento (`npm run og`).
 - Só mídia real dos trabalhos. Logos só os arquivos de `public/media/logos/`. Marca sem arquivo aparece como texto.
 - Não mexa na aparência das peças: recortar, reduzir e converter pode; recolorir ou filtrar, não.
@@ -39,6 +39,12 @@ O brief está em `docs/BRIEF-ORIGINAL.md` e o plano com as decisões em `docs/PL
 - Endereço: só "São Paulo, SP".
 - Texto em português do Brasil, primeira pessoa, frases curtas. Sem travessão. Sem frase de anúncio.
 - A pasta acima de `site/` é material bruto, só leitura. Nunca abra nem copie arquivos `.env*`.
+
+## Vitrines
+
+- `/direct-response`, `/edicao`, `/marketing`, `/apps` e `/sites` (e equivalentes em `/en`, `/es`, `/zh`) são links que o Paulo manda a quem contrata aquele tipo de trabalho. Mostram só aquele tipo: sem o menu, sem o rodapé e sem link para outras áreas. Ficam `noindex` e fora do sitemap.
+- Lista de trabalhos e textos em `src/data/vitrines.ts`; slugs em `src/data/idiomas.ts`. O texto não afirma nada que os trabalhos da lista não mostrem. O primeiro trabalho com vídeo abre a página.
+- Mudou o título ou o trabalho que abre a vitrine: rode `npm run og`.
 
 ## Visual
 
@@ -64,7 +70,7 @@ O brief está em `docs/BRIEF-ORIGINAL.md` e o plano com as decisões em `docs/PL
 ## Scripts
 
 - `npm run cv:pdf`: gera o PDF do CV em todos os idiomas (`public/paulo-rabelo-cv*.pdf`) a partir das páginas de CV. Rode depois de mudar experiência, formação ou contato.
-- `npm run og`: gera `public/og/home*.jpg` (imagem de compartilhamento em todos os idiomas) com o servidor em `localhost:3400`.
+- `npm run og`: gera `public/og/home*.jpg` (imagem de compartilhamento em todos os idiomas) e `public/og/vitrine-*.jpg` com o servidor em `localhost:3400`.
 - `node scripts/prints.mjs`: prints de conferência em `reports/prints/`.
 - `node scripts/gravar-sites.mjs`: grava os sites no ar (precisa de `FFMPEG`). A gravação do Passem a Respeitar tem de parar antes da seção do clipe inédito.
 - `node scripts/grao.mjs`: tile do grão.

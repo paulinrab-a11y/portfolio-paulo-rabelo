@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { imagemOg, linksIdiomas, metadadosBase, metadadosPagina, resumir } from './metadados';
+import { imagemOg, imagemPeca, linksIdiomas, metadadosBase, metadadosPagina, resumir } from './metadados';
 
 describe('imagemOg', () => {
   it('uma por idioma', () => {
@@ -34,10 +34,18 @@ describe('metadadosBase', () => {
 describe('metadadosPagina', () => {
   it('usa a imagem dada ou a do idioma', () => {
     const sem = metadadosPagina('pt', { pagina: 'sobre' }, { titulo: 'Sobre', descricao: 'd' });
-    expect(sem.openGraph?.images).toEqual([{ url: '/og/home.jpg', width: 1200, height: 630 }]);
-    const com = metadadosPagina('pt', { pagina: 'sobre' }, { titulo: 'Sobre', descricao: 'd', imagem: { url: '/x.jpg' } });
-    expect(com.openGraph?.images).toEqual([{ url: '/x.jpg' }]);
+    expect(sem.openGraph?.images).toEqual([{ url: '/og/home.jpg', width: 1200, height: 630, alt: 'Paulo Rabelo: edição, motion e direção de arte' }]);
+    const com = metadadosPagina('pt', { pagina: 'sobre' }, { titulo: 'Sobre', descricao: 'd', imagem: imagemPeca('zh', 'trabalhos', 'ugc-com-ia', 'AI UGC 视频') });
+    expect(com.openGraph?.images).toEqual([{ url: '/og/trabalhos/zh/ugc-com-ia.jpg', width: 1200, height: 630, alt: 'AI UGC 视频 · Paulo Rabelo' }]);
     expect(com.alternates?.canonical).toBe('/sobre');
+  });
+});
+
+describe('metadadosPagina: abas de /trabalhos', () => {
+  it('a aba usa o título de busca dela, também no compartilhamento', () => {
+    const m = metadadosPagina('pt', { pagina: 'trabalhos', aba: 'direct-response' }, { titulo: 'Trabalhos: Direct response', descricao: 'd' });
+    expect(m.title).toBe('Direct response: VSL e anúncios');
+    expect(m.openGraph?.title).toBe('Direct response: VSL e anúncios');
   });
 });
 
@@ -56,6 +64,11 @@ describe('resumir', () => {
     const r = resumir(texto);
     expect(r.length).toBeLessThanOrEqual(160);
     expect(r).toMatch(/palavra…$/);
+  });
+
+  it('ao cortar, tira a pontuação do fim, mas não a letra s', () => {
+    expect(resumir('vídeos sobre os trabalhos, e mais', 27)).toBe('vídeos sobre os trabalhos…');
+    expect(resumir('sites, apps e trabalhos longos', 24)).toBe('sites, apps e trabalhos…');
   });
 
   it('chinês: frase com 。 e corte no caractere', () => {

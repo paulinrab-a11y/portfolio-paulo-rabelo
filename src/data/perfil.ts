@@ -11,7 +11,7 @@ export const perfil = {
   hud: 'SÃO PAULO · BR',
   disponibilidade: 'Faço criativos para quem anuncia e sigo aberto a vagas de editor de vídeo ou motion designer, em São Paulo ou remoto.',
   funcaoCurta: 'edição · motion · direção de arte',
-  servicos: ['Edição de vídeo', 'Direct response', 'Motion design e VFX', 'Color grading', 'Direção de arte', 'Vídeo com IA generativa', 'Sites', 'Social media', 'Fotografia'],
+  servicos: ['Edição de vídeo', 'Direct response', 'Motion design e VFX', 'Color grading', 'Direção de arte', 'Vídeo com IA generativa', 'Sites', 'Apps', 'Social media', 'Fotografia'],
   ferramentas: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Canva', 'IA generativa (Higgsfield)'],
   bio: [
     'Sou editor de vídeo, motion designer e diretor de arte em São Paulo.',
@@ -80,6 +80,10 @@ export const clientes: Array<{ nome: string; logo?: { src: string; largura: numb
   { nome: 'Ch3fe' },
   { nome: 'Azam MC' },
   { nome: 'Anjo005' },
+  { nome: 'OG Rich' },
+  { nome: 'MC Max da CT' },
+  { nome: 'Loko Mooca' },
+  { nome: 'Rabelo Design' },
   { nome: 'Podcast Opinião Segura' },
 ];
 

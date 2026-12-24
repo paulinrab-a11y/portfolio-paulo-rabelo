@@ -60,12 +60,12 @@ export function PaginaCV({ lang }: { lang: Idioma }) {
           </div>
         </header>
 
-        {/* No papel, cada contato com a largura do próprio texto: e-mail e LinkedIn não quebram no meio */}
-        <dl className="grid gap-4 border-b border-preto/20 py-6 print:flex print:flex-wrap print:justify-between print:gap-x-4 print:gap-y-2 print:py-2 sm:grid-cols-2 lg:grid-cols-4">
+        {/* No papel e no desktop, cada contato com a largura do próprio texto: e-mail e LinkedIn não quebram no meio */}
+        <dl className="grid gap-4 border-b border-preto/20 py-6 print:flex print:flex-wrap print:justify-between print:gap-x-4 print:gap-y-2 print:py-2 sm:grid-cols-2 lg:flex lg:justify-between">
           {[p.contato.whatsapp, p.contato.email, p.contato.linkedin, p.contato.instagram].map((c) => (
             <div key={c.href}>
               <dt className="rotulo secundario">{c.rotulo}</dt>
-              <dd className="mt-1 break-all print:break-normal print:whitespace-nowrap">
+              <dd className="mt-1 whitespace-nowrap">
                 <a href={c.href} className="underline decoration-preto/30 underline-offset-4 hover:decoration-rec-escuro">
                   {c.valor}
                 </a>

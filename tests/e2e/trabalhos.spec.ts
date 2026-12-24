@@ -236,3 +236,33 @@ test.describe('CV', () => {
     await expect(page.locator('article header').getByRole('link', { name: 'paulinrab.com.br' })).toHaveAttribute('href', 'https://paulinrab.com.br/en');
   });
 });
+
+test('trabalho e serviço têm imagem de compartilhamento própria, em 1200x630, em cada idioma', async ({ page, request }) => {
+  for (const rota of ['/trabalhos/ugc-com-ia', '/en/work/ugc-com-ia', '/zh/work/ugc-com-ia', '/servicos/direct-response', '/zh/services/video-editor']) {
+    await page.goto(rota);
+    const meta = (p: string) => page.locator(`meta[property="og:image${p}"]`).getAttribute('content');
+    expect(await meta(':width'), rota).toBe('1200');
+    expect(await meta(':height'), rota).toBe('630');
+    expect(await meta(':alt'), rota).toMatch(/ · Paulo Rabelo$/);
+    const imagem = new URL((await meta('')) ?? '').pathname;
+    expect(imagem, rota).toMatch(/^\/og\/(trabalhos|servicos)\/(pt|en|zh)\/[a-z0-9-]+\.jpg$/);
+    const r = await request.get(imagem);
+    expect(r.status(), imagem).toBe(200);
+    expect(r.headers()['content-type']).toBe('image/jpeg');
+  }
+  expect((await request.get('/og/trabalhos/pt/nao-existe.jpg')).status()).toBe(404);
+});
+
+test('página de trabalho: selo dentro do monitor, moldura na largura do vídeo e WhatsApp depois dos créditos', async ({ page }) => {
+  await page.goto('/trabalhos/ugc-com-ia');
+  const [monitor, video, selo] = await page.evaluate(() =>
+    ['.monitor', '.monitor video', '.monitor [data-selo-ia]'].map((s) => {
+      const r = (document.querySelector(s) as HTMLElement).getBoundingClientRect();
+      return { x: r.left, y: r.top, largura: r.width };
+    }),
+  );
+  expect(Math.abs(monitor.largura - video.largura)).toBeLessThan(1);
+  expect(selo.x).toBeGreaterThan(video.x);
+  expect(selo.y).toBeGreaterThan(video.y);
+  await expect(page.locator('article').getByRole('link', { name: 'Falar no WhatsApp' })).toHaveAttribute('href', /^https:\/\/wa\.me\/5511975231957/);
+});

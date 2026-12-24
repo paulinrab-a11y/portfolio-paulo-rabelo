@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { abaDoSlug, alternativas, analisarCaminho, caminho, caminhoContato, slugServico, traduzirCaminho } from './rotas';
+import { abaDoSlug, alternativas, analisarCaminho, caminho, caminhoContato, slugServico, traduzirCaminho, vitrineDoSlug } from './rotas';
 
 describe('caminho', () => {
   it('português na raiz, sem prefixo (links antigos não mudam)', () => {
@@ -84,5 +84,17 @@ describe('alternativas', () => {
       es: '/es/trabajos/marketing',
       zh: '/zh/work/marketing',
     });
+  });
+});
+
+describe('vitrines', () => {
+  it('cada uma logo depois do idioma', () => {
+    expect(alternativas({ pagina: 'vitrine', vitrine: 'edicao' })).toEqual({ pt: '/edicao', en: '/en/video-editing', es: '/es/edicion', zh: '/zh/video-editing' });
+    expect(alternativas({ pagina: 'vitrine', vitrine: 'sites' })).toEqual({ pt: '/sites', en: '/en/websites', es: '/es/sitios-web', zh: '/zh/websites' });
+  });
+
+  it('reconhece a vitrine só pelo slug do idioma', () => {
+    expect(vitrineDoSlug('es', 'edicion')).toBe('edicao');
+    expect(vitrineDoSlug('en', 'edicao')).toBeUndefined();
   });
 });

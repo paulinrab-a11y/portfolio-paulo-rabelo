@@ -9,20 +9,22 @@ export interface Corte {
 
 /**
  * De onde veio cada trecho do reel (campo `from` em media.json > hero.shots)
- * para o trabalho no site. Os primeiros trechos vieram do vídeo-portfólio; os outros, dos clipes e do full.mp4 de cada trabalho.
+ * para o trabalho no site. Num corte com três verticais lado a lado, `in` e `out` são os do painel do meio.
  */
 export const trabalhoDoTrecho: Record<string, string> = {
-  vis: 'visualizer-anjo005',
-  pod: 'podcast-opiniao-segura-laad',
-  clip: 'clipe-santxx-azam-mc',
-  yt: 'youtube-constance-silksong',
+  fil: 'fashion-film-the-invisible-force',
+  tac: 'hora-bolas-ultima-tacada',
   sop: 'clipe-sopranos',
+  esc: 'reel-escada-3d',
   coy: 'clipe-eu-sou-coyote',
+  ohc: 'site-ohc-motors',
   hb: 'reels-hora-bolas',
   wnl: 'videos-whynot-lab',
-  ohc: 'site-ohc-motors',
+  vis: 'visualizer-anjo005',
+  cam: 'campanhas-hora-bolas',
+  rab: 'reels-rabelo-design',
+  yt: 'youtube-constance-silksong',
   mh: 'site-mh-phones',
-  ugc: 'ugc-com-ia',
 };
 
 /** Trechos em sequência viram cortes com início e fim no loop. Trecho sem trabalho conhecido fica de fora. */

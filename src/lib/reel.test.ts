@@ -3,7 +3,7 @@ import { corteNoTempo, cortesDoReel } from './reel';
 
 const trechos = [
   { from: 'vis', in: '00:06:59:06', out: '00:07:00:18' }, // 1,4 s
-  { from: 'pod', in: '00:09:53:00', out: '00:09:54:15' }, // 1,5 s
+  { from: 'sop', in: '00:09:53:00', out: '00:09:54:15' }, // 1,5 s
   { from: 'x', in: '00:00:00:00', out: '00:00:01:00' }, // 1 s sem trabalho
   { from: 'yt', in: '00:59:10:15', out: '00:59:12:00' }, // 1,5 s
 ];
@@ -11,7 +11,7 @@ const trechos = [
 describe('cortesDoReel', () => {
   it('põe os cortes em sequência no loop e mapeia para o trabalho', () => {
     const c = cortesDoReel(trechos);
-    expect(c.map((x) => x.slug)).toEqual(['visualizer-anjo005', 'podcast-opiniao-segura-laad', 'youtube-constance-silksong']);
+    expect(c.map((x) => x.slug)).toEqual(['visualizer-anjo005', 'clipe-sopranos', 'youtube-constance-silksong']);
     expect(c[0].inicio).toBe(0);
     expect(c[0].fim).toBeCloseTo(1.4, 5);
     expect(c[1].fim).toBeCloseTo(2.9, 5);

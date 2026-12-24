@@ -25,7 +25,7 @@ export function metadadosSobre(lang: Idioma): Metadata {
   return metadadosPagina(
     lang,
     { pagina: 'sobre' },
-    { titulo: tx.meta.sobreTitulo, descricao: tx.meta.sobreDescricao, imagem: { url: '/media/retrato/og.jpg', width: 1200, height: 630 } },
+    { titulo: tx.meta.sobreTitulo, descricao: tx.meta.sobreDescricao, imagem: { url: '/media/retrato/og.jpg', width: 1200, height: 630, alt: tx.sobre.altRetrato } },
   );
 }
 

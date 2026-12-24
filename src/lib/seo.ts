@@ -79,7 +79,6 @@ export function servicoLd(url: string, s: { nome: string; descricao: string; cam
     description: s.descricao,
     url: `${url}${s.caminho}`,
     provider: { '@id': `${url}/#pessoa` },
-    areaServed: { '@type': 'Country', name: 'Brazil' },
   };
 }
 

@@ -13,7 +13,7 @@ export function Fim({ lang }: { lang: Idioma }) {
       <p className="rotulo mb-6 flex items-center gap-3 text-cinza">
         <span className="rec-ponto" /> {tx.rotulo}
       </p>
-      <h2 id="fim-titulo" className="titulo-display text-[clamp(64px,15vw,240px)] text-creme">
+      <h2 id="fim-titulo" className="titulo-display titulo-colado text-[clamp(64px,15vw,240px)] text-creme">
         {tx.titulo1}
         {pt.entrePalavras}
         <span className="text-rec">{tx.titulo2}</span>
