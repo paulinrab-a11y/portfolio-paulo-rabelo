@@ -81,7 +81,7 @@ export const viewport: Viewport = {
 export function metadadosPagina(lang: Idioma, ref: Ref, dados: { titulo: string; descricao: string; imagem?: ImagemOg }): Metadata {
   const descricao = resumir(dados.descricao);
   // Aba de /trabalhos tem título de busca próprio ("Trabalhos: Vídeo" não diz o que há na página)
-  const titulo = ref.aba ? t(lang).abas[ref.aba].titulo : dados.titulo;
+  const titulo = 'aba' in ref && ref.aba ? t(lang).abas[ref.aba].titulo : dados.titulo;
   return {
     title: titulo,
     description: descricao,
