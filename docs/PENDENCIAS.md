@@ -43,7 +43,7 @@ O Paulo não vai enviar mais dados: o site fica como está.
 5. Apps sem o selo "Feito com IA": o selo é para mídia gerada por IA. Confirmar se quer algum aviso de que os apps foram feitos com ajuda do Claude.
 
 ## Abertas em 24/12/2026
-- Reel da escada em 3D: o plano do Instagram da Rabelo Design diz que falta o pai confirmar a autoria da escada e o arquiteto. O texto do site não diz quem fez a escada, mas o vídeo fecha com a marca. Confirmar antes de publicar.
+- Reel da escada em 3D e aparador com luz: em 24/12 o Paulo mandou publicar os dois, depois de avisado de que faltavam a confirmação do pai (autoria e arquiteto) e a autorização dos funcionários que aparecem. Se houver arquiteto, creditar.
 - App financeiro: em 24/12 o Paulo liberou a demonstração (empresa fictícia) no portfólio. Falta só o "pode publicar" para vender o app.
 - Anúncio "Presta ou não presta": na versão original, a palavra "Android" da legenda fica por cima da lista (perto de 33 s). O site usa uma cópia sem essa frase. Se o original for corrigido, trocar em pasta nova.
 - Réveillon "Anota aí" (Hora Bolas) ficou de fora: a trilha é "Write This Down", do George Strait. Decidir se entra com outra trilha. Segundo o plano 2027 do Hora Bolas, outros Reels já no site (réveillon, confraternização e aniversariantes) também usam música comercial.
