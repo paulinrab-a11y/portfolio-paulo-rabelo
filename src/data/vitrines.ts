@@ -28,7 +28,7 @@ export const baixarApp: Record<Idioma, string> = { pt: 'Baixar o app', en: 'Down
 
 export const dadosVitrines: Record<Vitrine, DadosVitrine> = {
   'direct-response': {
-    trabalhos: ['vsl-e-anuncios', 'anuncio-ohc-ia', 'videos-whynot-lab', 'campanhas-hora-bolas', 'reel-site-sob-medida'],
+    trabalhos: ['whynot-lab-presta', 'vsl-e-anuncios', 'anuncio-ohc-ia', 'videos-whynot-lab', 'campanhas-hora-bolas', 'reel-site-sob-medida'],
     textos: {
       pt: {
         titulo: 'Criativos de direct response',
@@ -69,7 +69,7 @@ export const dadosVitrines: Record<Vitrine, DadosVitrine> = {
     },
   },
   edicao: {
-    trabalhos: ['clipe-sopranos', 'fashion-film-the-invisible-force', 'clipe-eu-sou-coyote', 'clipe-santxx-azam-mc', 'videos-whynot-lab', 'reels-hora-bolas', 'podcast-opiniao-segura-laad', 'visualizer-anjo005', 'youtube-constance-silksong'],
+    trabalhos: ['clipe-sopranos', 'fashion-film-the-invisible-force', 'clipe-eu-sou-coyote', 'hora-bolas-ultima-tacada', 'reel-escada-3d', 'clipe-santxx-azam-mc', 'whynot-lab-presta', 'videos-whynot-lab', 'reels-hora-bolas', 'podcast-opiniao-segura-laad', 'visualizer-anjo005', 'youtube-constance-silksong'],
     textos: {
       pt: {
         titulo: 'Edição de vídeo, motion e cor',
@@ -110,7 +110,7 @@ export const dadosVitrines: Record<Vitrine, DadosVitrine> = {
     },
   },
   marketing: {
-    trabalhos: ['hora-bolas-rebranding', 'reels-hora-bolas', 'campanhas-hora-bolas', 'hora-bolas-club', 'ohc-vai-pra-pista', 'reels-rabelo-design', 'videos-whynot-lab', 'eventos', 'fotografia-e-cor'],
+    trabalhos: ['hora-bolas-rebranding', 'hora-bolas-ultima-tacada', 'reels-hora-bolas', 'campanhas-hora-bolas', 'hora-bolas-club', 'ohc-vai-pra-pista', 'reel-escada-3d', 'reels-rabelo-design', 'whynot-lab-presta', 'videos-whynot-lab', 'eventos', 'fotografia-e-cor'],
     textos: {
       pt: {
         titulo: 'Marketing e direção de arte',
@@ -151,7 +151,7 @@ export const dadosVitrines: Record<Vitrine, DadosVitrine> = {
     },
   },
   apps: {
-    trabalhos: ['app-whynot-lab', 'app-contas-rabelo', 'app-cortes-da-live', 'app-whynot-dj', 'app-jarvis'],
+    trabalhos: ['app-whynot-lab', 'app-financeiro', 'app-contas-rabelo', 'app-cortes-da-live', 'app-whynot-dj', 'app-jarvis'],
     textos: {
       pt: {
         titulo: 'Apps que eu criei',
