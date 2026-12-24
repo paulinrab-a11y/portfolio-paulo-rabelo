@@ -7,7 +7,7 @@ import { SeloIA } from '@/components/SeloIA';
 import { Player } from '@/components/trabalhos/Player';
 import { codigoHtml, type Idioma, nomeIdioma } from '@/data/idiomas';
 import type { Trabalho } from '@/data/trabalhos';
-import { baixarApp, dadosVitrines } from '@/data/vitrines';
+import { dadosVitrines } from '@/data/vitrines';
 import { legendaEm, linkWhatsapp, perfilNo, t as textosDe, trabalhoEm } from '@/lib/i18n';
 import { metadadosPagina } from '@/lib/metadados';
 import { fonteParaOtimizar, midia } from '@/lib/midia';
@@ -15,7 +15,7 @@ import { vitrineDoSlug } from '@/lib/rotas';
 import { emLinhas, idiomasDaVitrine, imagemVitrine, type Peca, pecasDoTrabalho, somaRazoes, trabalhosDaVitrine } from '@/lib/vitrines';
 
 /** Entrelinha maior que a do site: em título de várias linhas, Ç, Ã e Í encostam na linha vizinha. O chinês já tem a dele. */
-const entrelinha = (lang: Idioma) => (lang === 'zh' ? '' : 'leading-[0.96]!');
+const entrelinha = (lang: Idioma) => (lang === 'zh' ? '' : 'leading-[1.06]!');
 
 const externo = { target: '_blank', rel: 'noopener noreferrer' } as const;
 
@@ -238,7 +238,6 @@ function Corte({ id, trabalho, pecas, numero, grande = false, lang }: PropsCorte
 
 function Ficha({ trabalho: t, numero, lang, largo, className }: { trabalho: Trabalho; numero: number; lang: Idioma; largo: boolean; className: string }) {
   const tx = textosDe(lang);
-  const app = t.categorias.includes('apps');
   // Cliente e função já estão embaixo do título
   const creditos = t.creditos.filter((c) => c.valor !== t.cliente && c.valor !== t.funcao);
   return (
@@ -258,7 +257,7 @@ function Ficha({ trabalho: t, numero, lang, largo, className }: { trabalho: Trab
         {t.texto.resultado && <p className="text-xl font-semibold">{t.texto.resultado}</p>}
         {t.link && (
           <a href={t.link.href} {...externo} className="botao mt-2 text-creme">
-            {app ? baixarApp[lang] : tx.trabalho.verSite} <span aria-hidden="true">↗</span>
+            {tx.trabalho.link[t.link.tipo]} <span aria-hidden="true">↗</span>
           </a>
         )}
       </div>

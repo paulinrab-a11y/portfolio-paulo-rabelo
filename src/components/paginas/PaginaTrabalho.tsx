@@ -137,7 +137,7 @@ export function PaginaTrabalho({ lang, slug }: { lang: Idioma; slug: string }) {
             )}
             {t.link && (
               <a href={t.link.href} target="_blank" rel="noopener noreferrer" className="botao text-creme">
-                {tx.trabalho.verSite} <span aria-hidden="true">↗</span>
+                {tx.trabalho.link[t.link.tipo]} <span aria-hidden="true">↗</span>
               </a>
             )}
           </div>

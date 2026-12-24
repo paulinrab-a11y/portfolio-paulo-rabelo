@@ -122,7 +122,7 @@ const pt = {
     proximo: 'Próximo trabalho →',
     proximoAria: 'Próximo trabalho',
     ampliar: 'Ampliar ↗',
-    verSite: 'Ver o site no ar',
+    link: { site: 'Ver o site no ar', app: 'Baixar o app', demo: 'Abrir a demonstração' },
     /** Monitor de fonte: onde o clipe aparece na ilha de edição */
     fonte: 'Fonte',
   },
@@ -291,7 +291,7 @@ const en: Textos = {
     proximo: 'Next project →',
     proximoAria: 'Next project',
     ampliar: 'Enlarge ↗',
-    verSite: 'Visit the live site',
+    link: { site: 'Visit the live site', app: 'Download the app', demo: 'Open the demo' },
     fonte: 'Source',
   },
   player: {
@@ -457,7 +457,7 @@ const es: Textos = {
     proximo: 'Siguiente trabajo →',
     proximoAria: 'Siguiente trabajo',
     ampliar: 'Ampliar ↗',
-    verSite: 'Ver el sitio en línea',
+    link: { site: 'Ver el sitio en línea', app: 'Descargar la app', demo: 'Abrir la demostración' },
     fonte: 'Fuente',
   },
   player: {
@@ -623,7 +623,7 @@ const zh: Textos = {
     proximo: '下一个作品 →',
     proximoAria: '下一个作品',
     ampliar: '放大 ↗',
-    verSite: '访问线上网站',
+    link: { site: '访问线上网站', app: '下载应用', demo: '打开演示' },
     fonte: '素材',
   },
   player: {

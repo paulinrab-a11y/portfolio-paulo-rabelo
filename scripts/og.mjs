@@ -98,7 +98,7 @@ for (const [id, slugs] of Object.entries(slugVitrine)) {
       const img = document.querySelector('main section img');
       return { titulo: document.querySelector('h1').textContent, quadro: img.src, razao: img.clientWidth / img.clientHeight };
     });
-    await gravar(cartelaVitrine({ ...dados, entrelinha: lang === 'zh' ? 1.08 : 0.96 }), `vitrine-${id}-${lang}.jpg`);
+    await gravar(cartelaVitrine({ ...dados, entrelinha: lang === 'zh' ? 1.08 : 1.06 }), `vitrine-${id}-${lang}.jpg`);
   }
 }
 await navegador.close();

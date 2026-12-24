@@ -44,7 +44,7 @@ O Paulo não vai enviar mais dados: o site fica como está.
 
 ## Abertas em 24/12/2026
 - Reel da escada em 3D: o plano do Instagram da Rabelo Design diz que falta o pai confirmar a autoria da escada e o arquiteto. O texto do site não diz quem fez a escada, mas o vídeo fecha com a marca. Confirmar antes de publicar.
-- App financeiro: o plano do app pede o "pode publicar" do Paulo para vender. Confirmar se a demonstração pode ser divulgada no portfólio.
+- App financeiro: em 24/12 o Paulo liberou a demonstração (empresa fictícia) no portfólio. Falta só o "pode publicar" para vender o app.
 - Anúncio "Presta ou não presta": na versão original, a palavra "Android" da legenda fica por cima da lista (perto de 33 s). O site usa uma cópia sem essa frase. Se o original for corrigido, trocar em pasta nova.
 - Réveillon "Anota aí" (Hora Bolas) ficou de fora: a trilha é "Write This Down", do George Strait. Decidir se entra com outra trilha. Segundo o plano 2027 do Hora Bolas, outros Reels já no site (réveillon, confraternização e aniversariantes) também usam música comercial.
 - Criativos de direct response, UGC com IA e história ilustrada ficam no ar como estavam (decisão do Paulo). O primeiro não entrou na aba nova e deixou de aparecer em /servicos/direct-response; continua em /servicos/video-com-ia.

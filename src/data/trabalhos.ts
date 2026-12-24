@@ -57,7 +57,8 @@ export interface Trabalho {
   midiasExtras?: string[];
   creditos: Credito[];
   texto: { contexto: string; oQueFiz: string; resultado?: string };
-  link?: { rotulo: string; href: string };
+  /** O tipo dá o texto do botão (textos.ts > trabalho.link) */
+  link?: { tipo: 'site' | 'app' | 'demo'; href: string };
 }
 
 export const trabalhos: Trabalho[] = [
@@ -450,7 +451,7 @@ export const trabalhos: Trabalho[] = [
       contexto: 'Site da OHC Motors, guiado pelo scroll.',
       oQueFiz: 'Criei e implementei o site, do celular ao desktop.',
     },
-    link: { rotulo: 'Ver o site no ar', href: 'https://ohc-seven.vercel.app' },
+    link: { tipo: 'site', href: 'https://ohc-seven.vercel.app' },
   },
   {
     slug: 'reel-site-sob-medida',
@@ -487,7 +488,7 @@ export const trabalhos: Trabalho[] = [
       contexto: 'Site da Rabelo Design, marcenaria em Embu das Artes, com uma vitrine de móveis em 3D que troca com a rolagem, coleção com filtro, antes e depois e loja com sacola e pedidos.',
       oQueFiz: 'Criei e implementei o site, a vitrine 3D, a loja e o painel de pedidos.',
     },
-    link: { rotulo: 'Ver o site no ar', href: 'https://rabelo-design.vercel.app' },
+    link: { tipo: 'site', href: 'https://rabelo-design.vercel.app' },
   },
   {
     slug: 'site-whynot',
@@ -505,7 +506,7 @@ export const trabalhos: Trabalho[] = [
       contexto: 'Site da WHYNOT LAB e do WHYNOT DJ, com o download das versões e as novidades de cada beta.',
       oQueFiz: 'Criei e implementei o site, com download direto, a página de cada app, as novidades de cada versão e um estúdio 3D atrás da página, atravessado pela rolagem.',
     },
-    link: { rotulo: 'Ver o site no ar', href: 'https://whynot-site-gamma.vercel.app' },
+    link: { tipo: 'site', href: 'https://whynot-site-gamma.vercel.app' },
   },
   {
     slug: 'site-passem-a-respeitar',
@@ -522,7 +523,7 @@ export const trabalhos: Trabalho[] = [
       contexto: 'Site do Passem a Respeitar, com abertura em VHS, REC e timecode.',
       oQueFiz: 'Criei e implementei o site.',
     },
-    link: { rotulo: 'Ver o site no ar', href: 'https://www.cbacoccupation.com.br' },
+    link: { tipo: 'site', href: 'https://www.cbacoccupation.com.br' },
   },
   {
     slug: 'site-mh-phones',
@@ -542,7 +543,7 @@ export const trabalhos: Trabalho[] = [
       contexto: 'Site da MH Phones, loja de iPhones em São Paulo.',
       oQueFiz: 'Criei e implementei o site.',
     },
-    link: { rotulo: 'Ver o site no ar', href: 'https://mh-phones.vercel.app' },
+    link: { tipo: 'site', href: 'https://mh-phones.vercel.app' },
   },
   {
     slug: 'anuncio-ohc-ia',
@@ -711,7 +712,7 @@ export const trabalhos: Trabalho[] = [
       contexto: 'App financeiro para pequenas empresas, com uma demonstração aberta que qualquer pessoa usa sem login. Tudo nas telas é fictício: a empresa, os nomes e os valores.',
       oQueFiz: 'Criei o app: contas a pagar e a receber, o lucro do mês com a retirada do dono, a simulação do caixa das próximas semanas, a cobrança com Pix, o extrato do banco, a agenda e os avisos do que merece atenção. Na demonstração, dá para pôr o nome, a cor e o ramo da empresa.',
     },
-    link: { rotulo: 'Abrir a demonstração', href: 'https://painel-financeiro-demo-amber.vercel.app' },
+    link: { tipo: 'demo', href: 'https://painel-financeiro-demo-amber.vercel.app' },
   },
   {
     slug: 'app-contas-rabelo',
@@ -748,7 +749,7 @@ export const trabalhos: Trabalho[] = [
       contexto: 'DAW para produzir trap e música autoral, com identidade visual própria.',
       oQueFiz: 'Criei a DAW: channel rack, piano roll, playlist, mixer, plugins VST3, separação de stems por IA, atualização automática e exportação em MP3, MIDI e stems. As betas saem no site da WHYNOT, com download grátis.',
     },
-    link: { rotulo: 'Baixar a beta grátis', href: 'https://whynot-site-gamma.vercel.app' },
+    link: { tipo: 'app', href: 'https://whynot-site-gamma.vercel.app' },
   },
   {
     slug: 'app-whynot-dj',
@@ -766,7 +767,7 @@ export const trabalhos: Trabalho[] = [
       contexto: 'App de DJ com o visual da WHYNOT LAB.',
       oQueFiz: 'Criei o app: dois decks com onda em três faixas, BPM e tom detectados ao abrir a música, sync, keylock, AUTO DJ, exportação para o rekordbox, sampler de 8 pads e controladora MIDI. Ele se baixa no site da WHYNOT.',
     },
-    link: { rotulo: 'Baixar o WHYNOT DJ', href: 'https://whynot-site-gamma.vercel.app/dj' },
+    link: { tipo: 'app', href: 'https://whynot-site-gamma.vercel.app/dj' },
   },
   {
     slug: 'app-cortes-da-live',

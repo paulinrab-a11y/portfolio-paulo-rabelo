@@ -23,12 +23,9 @@ interface DadosVitrine {
   textos: Record<Idioma, TextosVitrine>;
 }
 
-/** Botão do link de um app (trabalhos.ts só tem o rótulo em português) */
-export const baixarApp: Record<Idioma, string> = { pt: 'Baixar o app', en: 'Download the app', es: 'Descargar la app', zh: '下载应用' };
-
 export const dadosVitrines: Record<Vitrine, DadosVitrine> = {
   'direct-response': {
-    trabalhos: ['whynot-lab-presta', 'vsl-e-anuncios', 'anuncio-ohc-ia', 'videos-whynot-lab', 'campanhas-hora-bolas', 'reel-site-sob-medida'],
+    trabalhos: ['vsl-e-anuncios', 'whynot-lab-presta', 'anuncio-ohc-ia', 'videos-whynot-lab', 'campanhas-hora-bolas', 'reel-site-sob-medida'],
     textos: {
       pt: {
         titulo: 'Criativos de direct response',
@@ -41,7 +38,7 @@ export const dadosVitrines: Record<Vitrine, DadosVitrine> = {
       },
       en: {
         titulo: 'Direct response ad creatives',
-        subtitulo: 'I edit VSLs, vertical ads and campaign Reels, with motion and captions. I also produce ads with generative AI.',
+        subtitulo: 'I edit VSLs, vertical ads and campaign Reels, with motion and captions. I also produce ads with generative AI. The VSL is in English; the other pieces are in Portuguese.',
         tituloSeo: 'Direct response ad creatives: VSLs and ads',
         descricao: 'VSL in English, vertical ads, campaign Reels and an ad made with generative AI. Direct response creatives by Paulo Rabelo.',
         provas: ['A talking head VSL in English, with captions.', 'A vertical product ad and campaign Reels with a call to book by direct message.', 'An OHC Motors ad produced with generative AI.', 'I’ve been editing talking head videos for 4 years.'],
@@ -110,7 +107,7 @@ export const dadosVitrines: Record<Vitrine, DadosVitrine> = {
     },
   },
   marketing: {
-    trabalhos: ['hora-bolas-rebranding', 'hora-bolas-ultima-tacada', 'reels-hora-bolas', 'campanhas-hora-bolas', 'hora-bolas-club', 'ohc-vai-pra-pista', 'reel-escada-3d', 'reels-rabelo-design', 'whynot-lab-presta', 'videos-whynot-lab', 'eventos', 'fotografia-e-cor'],
+    trabalhos: ['campanhas-hora-bolas', 'hora-bolas-rebranding', 'hora-bolas-ultima-tacada', 'reels-hora-bolas', 'hora-bolas-club', 'ohc-vai-pra-pista', 'reel-escada-3d', 'reels-rabelo-design', 'whynot-lab-presta', 'videos-whynot-lab', 'eventos', 'fotografia-e-cor'],
     textos: {
       pt: {
         titulo: 'Marketing e direção de arte',
