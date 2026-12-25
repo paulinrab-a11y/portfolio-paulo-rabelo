@@ -30,7 +30,7 @@ test.describe('abas de trabalhos', () => {
     await expect(page).toHaveTitle(/^Direct response: VSL e anúncios/);
     await expect(page.getByRole('heading', { level: 1, name: 'Direct response' })).toBeVisible();
     const itens = page.locator('[data-item]');
-    await expect(itens).toHaveCount(3);
+    await expect(itens).toHaveCount(5);
     await expect(
       itens
         .first()

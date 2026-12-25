@@ -18,7 +18,11 @@ describe.each(vitrines)('vitrine %s', (id) => {
   });
 
   it('não mostra as peças que ficaram de fora por decisão', () => {
-    for (const s of ['criativos-direct-response', 'ugc-com-ia', 'historia-ilustrada-ia']) expect(lista).not.toContain(s);
+    expect(lista).not.toContain('historia-ilustrada-ia');
+  });
+
+  it('UGC e criativos com IA aparecem só em direct response, a pedido do Paulo', () => {
+    for (const s of ['criativos-direct-response', 'ugc-com-ia']) expect(lista.includes(s)).toBe(id === 'direct-response');
   });
 
   it.each(idiomas)('textos completos em %s, com a descrição no tamanho', (lang) => {

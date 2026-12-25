@@ -134,7 +134,7 @@ describe('páginas de serviço', () => {
 
 describe('direct response, novidades e títulos de busca', () => {
   it('aba e página de serviço mostram os mesmos trabalhos, com o anúncio da WHYNOT LAB primeiro', () => {
-    const esperado = ['whynot-lab-presta', 'vsl-e-anuncios', 'anuncio-ohc-ia'];
+    const esperado = ['whynot-lab-presta', 'vsl-e-anuncios', 'ugc-com-ia', 'criativos-direct-response', 'anuncio-ohc-ia'];
     expect(daAba(trabalhos, 'direct-response').map((t) => t.slug)).toEqual(esperado);
     const servico = servicos.find((s) => s.slug === 'direct-response');
     expect(servico && trabalhosDoServico(servico, trabalhos).map((t) => t.slug)).toEqual(esperado);
