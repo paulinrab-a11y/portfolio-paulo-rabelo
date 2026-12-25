@@ -221,7 +221,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Santxx and Azam MC music video',
       cliente: 'Santxx and Azam MC',
       funcao: 'Editing, VFX, motion and color',
-      texto: { contexto: 'Music video by Santxx and Azam MC.', oQueFiz: 'I did the editing, the visual effects, the motion and the color.' },
+      texto: { contexto: 'Music video for the track Forza, by Santxx and Azam MC, directed by AD ASTRA. I handled the post-production.', oQueFiz: 'I did the editing, the visual effects, the motion and the color.' },
       creditos: [
         { rotulo: 'Artists', valor: 'Santxx and Azam MC' },
         { rotulo: 'Track', valor: 'Forza' },
@@ -233,7 +233,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Anjo005 visualizer',
       cliente: 'Anjo005',
       funcao: 'VFX, motion and cover art',
-      texto: { contexto: 'Visualizer and cover art for Anjo005.', oQueFiz: 'I did the visual effects, the motion of the visualizer and the cover art.' },
+      texto: { contexto: 'Visualizer and cover art for a song by Anjo005: the video that goes with the track and the image that introduces it.', oQueFiz: 'I did the visual effects, the motion of the visualizer and the cover art.' },
       creditos: [
         { rotulo: 'Artist', valor: 'Anjo005' },
         { rotulo: 'My role', valor: 'Visual effects, motion and cover art' },
@@ -261,7 +261,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Azam and OG Rich',
       funcao: 'Editing and VFX',
       texto: {
-        contexto: 'Music video by Azam and OG Rich.',
+        contexto: 'Music video for the track Sopranos, by Azam and OG Rich, with references to the series the song is named after.',
         oQueFiz: 'I edited the music video in DaVinci Resolve, with a split screen that changes on the beat, text in the Sopranos typeface and effects in Fusion.',
       },
       creditos: [
@@ -373,7 +373,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'youtube-constance-silksong': {
       titulo: 'Constance superou Silksong?',
       funcao: 'Editing, motion and hosting',
-      texto: { contexto: 'YouTube video titled "Constance superou Silksong?" (Did Constance surpass Silksong?).', oQueFiz: 'I edited it, did the motion and host the video.' },
+      texto: { contexto: 'YouTube video that compares two games, Constance and Silksong. The title asks: did Constance surpass Silksong?', oQueFiz: 'I edited it, did the motion and host the video.' },
       creditos: [{ rotulo: 'My role', valor: 'Editing, motion and hosting' }],
     },
     'ugc-com-ia': {
@@ -395,7 +395,10 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'OHC Motors website',
       cliente: 'OHC Motors',
       funcao: 'Design and build',
-      texto: { contexto: 'Scroll-driven website for OHC Motors.', oQueFiz: 'I designed and built the website, from mobile to desktop.' },
+      texto: {
+        contexto: 'OHC Motors makes sports steering wheels, grilles and accessories in São Paulo. The website shows the catalog, helps people check compatibility with their car and takes the order to WhatsApp.',
+        oQueFiz: 'I designed and built the scroll-driven website, with a 3D steering wheel in the opening, from mobile to desktop.',
+      },
       creditos: [
         { rotulo: 'Client', valor: 'OHC Motors' },
         { rotulo: 'My role', valor: 'Website design and build' },
@@ -443,14 +446,17 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Passem a Respeitar website',
       cliente: 'Passem a Respeitar',
       funcao: 'Design and build',
-      texto: { contexto: 'Website for Passem a Respeitar, with a VHS opening, REC and timecode.', oQueFiz: 'I designed and built the website.' },
+      texto: {
+        contexto: 'Website for the EP Passem a Respeitar, by Santxx and Ch3fe, released through WhyNot Visuals. It presents the project and sells the made-to-order T-shirt.',
+        oQueFiz: 'I designed and built the website, with a VHS opening, REC and timecode, and the T-shirt checkout with shipping by postal code.',
+      },
       creditos: [{ rotulo: 'My role', valor: 'Website design and build' }],
     },
     'site-mh-phones': {
       titulo: 'MH Phones website',
       cliente: 'MH Phones',
       funcao: 'Design and build',
-      texto: { contexto: 'Website for MH Phones, an iPhone store in São Paulo.', oQueFiz: 'I designed and built the website.' },
+      texto: { contexto: 'MH Phones sells sealed, CPO and pre-owned iPhones in Mooca, São Paulo. On the website, customers see the models in 3D and talk to the store on WhatsApp.', oQueFiz: 'I designed and built the website, with the 3D models and a catalog split by type of device.' },
       creditos: [
         { rotulo: 'Client', valor: 'MH Phones' },
         { rotulo: 'My role', valor: 'Website design and build' },
@@ -460,19 +466,19 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'OHC Motors AI ad',
       cliente: 'OHC Motors',
       funcao: 'Generative AI video',
-      texto: { contexto: 'Vertical ad for OHC Motors.', oQueFiz: 'I produced the video with generative AI.' },
+      texto: { contexto: 'Vertical ad for OHC Motors, a maker of sports steering wheels, with the steering wheel as the lead.', oQueFiz: 'I produced the video with generative AI.' },
       creditos: [{ rotulo: 'Client', valor: 'OHC Motors' }],
     },
     'historia-ilustrada-ia': {
       titulo: 'Illustrated story with AI',
       funcao: 'Generative AI video',
-      texto: { contexto: 'A story told with animated illustrations.', oQueFiz: 'I produced the video with generative AI.' },
+      texto: { contexto: 'A true crime story told in English with animated illustrations: the clue that leads to the culprit is a tree.', oQueFiz: 'I produced the video with generative AI.' },
       creditos: [{ rotulo: 'Format', valor: 'Vertical video' }],
     },
     'vsl-e-anuncios': {
       titulo: 'VSL and ads',
       funcao: 'Editing',
-      texto: { contexto: 'Talking head VSL and a vertical product ad.', oQueFiz: 'I edited both videos.' },
+      texto: { contexto: 'Two sales videos. The VSL, in English, presents a content service for businesses. The vertical ad sells a BMW steering wheel.', oQueFiz: 'I edited both. In the VSL, I added captions, animations and supporting footage over the speech. In the ad, the product and the price stay on screen.' },
       creditos: [{ rotulo: 'Formats', valor: 'Talking head VSL and vertical ad' }],
     },
     'videos-para-redes': {
@@ -493,7 +499,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Hora Bolas Club',
       funcao: 'Social media artwork and photos',
       texto: {
-        contexto: 'Hora Bolas Club is in Lavras, Minas Gerais. It has soccer with open Chopp, karaoke and pool.',
+        contexto: 'Hora Bolas Club is a bar with pool tables in Lavras, Minas Gerais. The artwork brings people in for soccer with open Chopp, karaoke and pool. The photos show the drinks and the snacks.',
         oQueFiz: 'I made the event artwork and the photos of the drinks and the snacks.',
       },
       creditos: [
@@ -506,8 +512,8 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Hora Bolas Club',
       funcao: 'Rebrand and social media',
       texto: {
-        contexto: 'Rebrand of Hora Bolas Club, in Lavras, Minas Gerais.',
-        oQueFiz: 'I made the new logo and the menu, and ran the social media.',
+        contexto: 'A new brand for Hora Bolas Club, a bar with pool tables in Lavras, Minas Gerais, used on the menu and on social media.',
+        oQueFiz: 'I made the new logo, a clock with pool balls for the hours and cues for the hands. I also made the menu and ran the social media.',
         resultado: '300,000 monthly reach on social media.',
       },
       creditos: [
@@ -519,7 +525,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'A OHC Motors vai pra pista',
       cliente: 'OHC Motors',
       funcao: 'Art direction',
-      texto: { contexto: 'OHC Motors carousel ("OHC Motors hits the track").', oQueFiz: 'I did the art direction of the carousel.' },
+      texto: { contexto: 'Carousel telling OHC Motors followers that the brand would be at Race100200 Fight, at SPID Dragway, in Itatiba, São Paulo state.', oQueFiz: 'I did the art direction of the carousel.' },
       creditos: [
         { rotulo: 'Client', valor: 'OHC Motors' },
         { rotulo: 'Deliverable', valor: 'Instagram carousel' },
@@ -699,7 +705,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Videoclip de Santxx y Azam MC',
       cliente: 'Santxx y Azam MC',
       funcao: 'Edición, VFX, motion y color',
-      texto: { contexto: 'Videoclip de Santxx y Azam MC.', oQueFiz: 'Hice los cortes, los efectos visuales, el motion y el color.' },
+      texto: { contexto: 'Videoclip del tema Forza, de Santxx y Azam MC, con dirección de AD ASTRA. La posproducción quedó a mi cargo.', oQueFiz: 'Hice los cortes, los efectos visuales, el motion y el color.' },
       creditos: [
         { rotulo: 'Artistas', valor: 'Santxx y Azam MC' },
         { rotulo: 'Canción', valor: 'Forza' },
@@ -711,7 +717,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Visualizer de Anjo005',
       cliente: 'Anjo005',
       funcao: 'VFX, motion y portada',
-      texto: { contexto: 'Visualizer y portada para Anjo005.', oQueFiz: 'Hice los efectos visuales, el motion del visualizer y la portada.' },
+      texto: { contexto: 'Visualizer y portada para una canción de Anjo005: el vídeo que acompaña el tema y la imagen que lo presenta.', oQueFiz: 'Hice los efectos visuales, el motion del visualizer y la portada.' },
       creditos: [
         { rotulo: 'Artista', valor: 'Anjo005' },
         { rotulo: 'Mi rol', valor: 'Efectos visuales, motion y portada' },
@@ -739,7 +745,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Azam y OG Rich',
       funcao: 'Edición y VFX',
       texto: {
-        contexto: 'Videoclip de Azam y OG Rich.',
+        contexto: 'Videoclip del tema Sopranos, de Azam y OG Rich, con referencias a la serie que da nombre a la canción.',
         oQueFiz: 'Edité el videoclip en DaVinci Resolve, con pantalla dividida que cambia al beat, textos con la tipografía de Los Soprano y efectos en Fusion.',
       },
       creditos: [
@@ -851,7 +857,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'youtube-constance-silksong': {
       titulo: 'Constance superou Silksong?',
       funcao: 'Edición, motion y presentación',
-      texto: { contexto: 'Vídeo para YouTube con el título "Constance superou Silksong?" (¿Constance superó a Silksong?).', oQueFiz: 'Lo edité, hice el motion y presento el vídeo.' },
+      texto: { contexto: 'Vídeo para YouTube que compara dos juegos, Constance y Silksong. El título pregunta: ¿Constance superó a Silksong?', oQueFiz: 'Lo edité, hice el motion y presento el vídeo.' },
       creditos: [{ rotulo: 'Mi rol', valor: 'Edición, motion y presentación' }],
     },
     'ugc-com-ia': {
@@ -873,7 +879,10 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Sitio web de OHC Motors',
       cliente: 'OHC Motors',
       funcao: 'Diseño e implementación',
-      texto: { contexto: 'Sitio web de OHC Motors, guiado por el scroll.', oQueFiz: 'Diseñé e implementé el sitio, del móvil al ordenador.' },
+      texto: {
+        contexto: 'OHC Motors fabrica volantes deportivos, parrillas y accesorios en São Paulo. El sitio muestra el catálogo, ayuda a comprobar la compatibilidad con el coche y lleva el pedido a WhatsApp.',
+        oQueFiz: 'Diseñé e implementé el sitio, guiado por el scroll, con un volante en 3D en la apertura, del móvil al ordenador.',
+      },
       creditos: [
         { rotulo: 'Cliente', valor: 'OHC Motors' },
         { rotulo: 'Mi rol', valor: 'Diseño e implementación del sitio' },
@@ -921,14 +930,14 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Sitio web de Passem a Respeitar',
       cliente: 'Passem a Respeitar',
       funcao: 'Diseño e implementación',
-      texto: { contexto: 'Sitio web de Passem a Respeitar, con apertura en VHS, REC y timecode.', oQueFiz: 'Diseñé e implementé el sitio.' },
+      texto: { contexto: 'Sitio web del EP Passem a Respeitar, de Santxx y Ch3fe, por WhyNot Visuals. Presenta el proyecto y vende la camiseta, hecha por encargo.', oQueFiz: 'Diseñé e implementé el sitio, con apertura en VHS, REC y timecode, y la compra de la camiseta con envío por código postal.' },
       creditos: [{ rotulo: 'Mi rol', valor: 'Diseño e implementación del sitio' }],
     },
     'site-mh-phones': {
       titulo: 'Sitio web de MH Phones',
       cliente: 'MH Phones',
       funcao: 'Diseño e implementación',
-      texto: { contexto: 'Sitio web de MH Phones, tienda de iPhones en São Paulo.', oQueFiz: 'Diseñé e implementé el sitio.' },
+      texto: { contexto: 'MH Phones vende iPhones sellados, CPO y seminuevos en Mooca, São Paulo. En el sitio, el cliente ve los modelos en 3D y habla con la tienda por WhatsApp.', oQueFiz: 'Diseñé e implementé el sitio, con los modelos en 3D y el catálogo separado por tipo de dispositivo.' },
       creditos: [
         { rotulo: 'Cliente', valor: 'MH Phones' },
         { rotulo: 'Mi rol', valor: 'Diseño e implementación del sitio' },
@@ -938,19 +947,19 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Anuncio de OHC Motors con IA',
       cliente: 'OHC Motors',
       funcao: 'Vídeo con IA generativa',
-      texto: { contexto: 'Anuncio vertical de OHC Motors.', oQueFiz: 'Produje el vídeo con IA generativa.' },
+      texto: { contexto: 'Anuncio vertical para OHC Motors, fabricante de volantes deportivos, con el volante como protagonista.', oQueFiz: 'Produje el vídeo con IA generativa.' },
       creditos: [{ rotulo: 'Cliente', valor: 'OHC Motors' }],
     },
     'historia-ilustrada-ia': {
       titulo: 'Historia ilustrada con IA',
       funcao: 'Vídeo con IA generativa',
-      texto: { contexto: 'Una historia contada con ilustraciones animadas.', oQueFiz: 'Produje el vídeo con IA generativa.' },
+      texto: { contexto: 'Historia de un crimen real contada en inglés, con ilustraciones animadas: la pista que lleva al culpable es un árbol.', oQueFiz: 'Produje el vídeo con IA generativa.' },
       creditos: [{ rotulo: 'Formato', valor: 'Vídeo vertical' }],
     },
     'vsl-e-anuncios': {
       titulo: 'VSL y anuncios',
       funcao: 'Edición',
-      texto: { contexto: 'VSL en formato talking head y anuncio vertical de producto.', oQueFiz: 'Edité los dos vídeos.' },
+      texto: { contexto: 'Dos vídeos de venta. La VSL, en inglés, presenta un servicio de contenido para empresas. El anuncio vertical vende un volante BMW.', oQueFiz: 'Edité los dos. En la VSL, puse subtítulos, animaciones e imágenes de apoyo sobre la voz. En el anuncio, el producto y el precio quedan en pantalla.' },
       creditos: [{ rotulo: 'Formatos', valor: 'VSL talking head y anuncio vertical' }],
     },
     'videos-para-redes': {
@@ -971,7 +980,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Hora Bolas Club',
       funcao: 'Artes para redes y fotos',
       texto: {
-        contexto: 'Hora Bolas Club está en Lavras, Minas Gerais. Tiene fútbol con open Chopp, karaoke y billar.',
+        contexto: 'Hora Bolas Club es un bar con billar en Lavras, Minas Gerais. Las artes invitan al público al fútbol con open Chopp, al karaoke y al billar. Las fotos muestran las bebidas y las raciones.',
         oQueFiz: 'Hice las artes de los eventos y las fotos de las bebidas y de las raciones.',
       },
       creditos: [
@@ -984,8 +993,8 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Hora Bolas Club',
       funcao: 'Rebranding y redes sociales',
       texto: {
-        contexto: 'Rebranding de Hora Bolas Club, en Lavras, Minas Gerais.',
-        oQueFiz: 'Hice el nuevo logo y el menú, y me encargué de las redes sociales.',
+        contexto: 'Marca nueva para Hora Bolas Club, bar con billar en Lavras, Minas Gerais, usada en el menú y en las redes.',
+        oQueFiz: 'Hice el nuevo logo, un reloj con bolas de billar en las horas y tacos en lugar de agujas. También hice el menú y me encargué de las redes sociales.',
         resultado: 'Un alcance mensual de 300 mil en redes.',
       },
       creditos: [
@@ -997,7 +1006,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'A OHC Motors vai pra pista',
       cliente: 'OHC Motors',
       funcao: 'Dirección de arte',
-      texto: { contexto: 'Carrusel de OHC Motors ("OHC Motors sale a la pista").', oQueFiz: 'Hice la dirección de arte del carrusel.' },
+      texto: { contexto: 'Carrusel para avisar a los seguidores de OHC Motors de que la marca estaría en el Race100200 Fight, en el SPID Dragway, en Itatiba, estado de São Paulo.', oQueFiz: 'Hice la dirección de arte del carrusel.' },
       creditos: [
         { rotulo: 'Cliente', valor: 'OHC Motors' },
         { rotulo: 'Entrega', valor: 'Carrusel para Instagram' },
@@ -1176,7 +1185,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Santxx 与 Azam MC MV',
       cliente: 'Santxx 与 Azam MC',
       funcao: '剪辑、视觉特效、动态设计和调色',
-      texto: { contexto: 'Santxx 与 Azam MC 的 MV。', oQueFiz: '我负责剪辑、视觉特效、动态设计和调色。' },
+      texto: { contexto: 'Santxx 与 Azam MC 的歌曲 Forza 的 MV，由 AD ASTRA 执导，后期制作由我负责。', oQueFiz: '我负责剪辑、视觉特效、动态设计和调色。' },
       creditos: [
         { rotulo: '艺人', valor: 'Santxx 与 Azam MC' },
         { rotulo: '歌曲', valor: 'Forza' },
@@ -1188,7 +1197,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Anjo005 Visualizer',
       cliente: 'Anjo005',
       funcao: '视觉特效、动态设计和封面',
-      texto: { contexto: '为 Anjo005 制作的 Visualizer 和封面。', oQueFiz: '我负责视觉特效、Visualizer 的动态设计和封面。' },
+      texto: { contexto: '为 Anjo005 的一首歌制作的 Visualizer 和封面：一支陪伴歌曲的视频，一张介绍歌曲的图。', oQueFiz: '我负责视觉特效、Visualizer 的动态设计和封面。' },
       creditos: [
         { rotulo: '艺人', valor: 'Anjo005' },
         { rotulo: '我的职责', valor: '视觉特效、动态设计和封面' },
@@ -1216,7 +1225,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Azam 和 OG Rich',
       funcao: '剪辑与特效',
       texto: {
-        contexto: 'Azam 和 OG Rich 的音乐录影带。',
+        contexto: 'Azam 和 OG Rich 的歌曲 Sopranos 的 MV，画面引用了与歌曲同名的剧集。',
         oQueFiz: '我用 DaVinci Resolve 剪辑了这支音乐录影带：随节拍切换的分屏、《黑道家族》字体的文字，以及在 Fusion 中制作的特效。',
       },
       creditos: [
@@ -1328,7 +1337,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
     'youtube-constance-silksong': {
       titulo: 'Constance superou Silksong?',
       funcao: '剪辑、动态设计和出镜主持',
-      texto: { contexto: '一支 YouTube 视频，标题为“Constance superou Silksong?”（Constance 超越 Silksong 了吗？）。', oQueFiz: '我负责剪辑和动态设计，并出镜主持这支视频。' },
+      texto: { contexto: '一支 YouTube 视频，比较 Constance 和 Silksong 两款游戏。标题提问：Constance 超越 Silksong 了吗？', oQueFiz: '我负责剪辑和动态设计，并出镜主持这支视频。' },
       creditos: [{ rotulo: '我的职责', valor: '剪辑、动态设计和出镜主持' }],
     },
     'ugc-com-ia': {
@@ -1350,7 +1359,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'OHC Motors 网站',
       cliente: 'OHC Motors',
       funcao: '设计与开发',
-      texto: { contexto: 'OHC Motors 的网站，随页面滚动展开。', oQueFiz: '我设计并开发了这个网站，覆盖手机端和桌面端。' },
+      texto: { contexto: 'OHC Motors 在圣保罗生产运动方向盘、格栅和配件。网站展示产品目录，帮助客户确认与车型是否兼容，并通过 WhatsApp 下单。', oQueFiz: '我设计并开发了这个随滚动展开的网站，开场是一个 3D 方向盘，覆盖手机端和桌面端。' },
       creditos: [
         { rotulo: '客户', valor: 'OHC Motors' },
         { rotulo: '我的职责', valor: '网站设计与开发' },
@@ -1398,14 +1407,14 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'Passem a Respeitar 网站',
       cliente: 'Passem a Respeitar',
       funcao: '设计与开发',
-      texto: { contexto: 'Passem a Respeitar 的网站，开场是 VHS 风格，带 REC 标志和时间码。', oQueFiz: '我设计并开发了这个网站。' },
+      texto: { contexto: 'Santxx 与 Ch3fe 的 EP Passem a Respeitar 的网站，由 WhyNot Visuals 出品。网站介绍这个项目，并销售按订单制作的 T 恤。', oQueFiz: '我设计并开发了这个网站：VHS 风格的开场，带 REC 标志和时间码，以及按邮编计算运费的 T 恤购买流程。' },
       creditos: [{ rotulo: '我的职责', valor: '网站设计与开发' }],
     },
     'site-mh-phones': {
       titulo: 'MH Phones 网站',
       cliente: 'MH Phones',
       funcao: '设计与开发',
-      texto: { contexto: '圣保罗 iPhone 门店 MH Phones 的网站。', oQueFiz: '我设计并开发了这个网站。' },
+      texto: { contexto: 'MH Phones 位于圣保罗 Mooca 区，销售全新未拆封、CPO 和二手 iPhone。客户可以在网站上查看 3D 机型，并通过 WhatsApp 联系门店。', oQueFiz: '我设计并开发了这个网站，包括 3D 机型展示和按设备类型划分的目录。' },
       creditos: [
         { rotulo: '客户', valor: 'MH Phones' },
         { rotulo: '我的职责', valor: '网站设计与开发' },
@@ -1415,19 +1424,19 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'OHC Motors AI 广告',
       cliente: 'OHC Motors',
       funcao: '生成式 AI 视频',
-      texto: { contexto: 'OHC Motors 的竖版广告。', oQueFiz: '我用生成式 AI 制作了这支视频。' },
+      texto: { contexto: '为运动方向盘制造商 OHC Motors 制作的竖版广告，方向盘是主角。', oQueFiz: '我用生成式 AI 制作了这支视频。' },
       creditos: [{ rotulo: '客户', valor: 'OHC Motors' }],
     },
     'historia-ilustrada-ia': {
       titulo: 'AI 插画故事',
       funcao: '生成式 AI 视频',
-      texto: { contexto: '用动态插画讲述的一个故事。', oQueFiz: '我用生成式 AI 制作了这支视频。' },
+      texto: { contexto: '用英文讲述的真实罪案故事，配以动态插画：指向凶手的线索是一棵树。', oQueFiz: '我用生成式 AI 制作了这支视频。' },
       creditos: [{ rotulo: '形式', valor: '竖版视频' }],
     },
     'vsl-e-anuncios': {
       titulo: 'VSL 和广告',
       funcao: '剪辑',
-      texto: { contexto: '口播形式的 VSL（视频销售信）和一支竖版产品广告。', oQueFiz: '我剪辑了这两支视频。' },
+      texto: { contexto: '两支销售视频。英文 VSL 介绍一项面向企业的内容服务，竖版广告销售一款 BMW 方向盘。', oQueFiz: '两支视频都由我剪辑。VSL 中，我为口播加上字幕、动画和辅助画面；广告中，产品和价格留在画面上。' },
       creditos: [{ rotulo: '形式', valor: '口播 VSL 和竖版广告' }],
     },
     'videos-para-redes': {
@@ -1448,7 +1457,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Hora Bolas Club',
       funcao: '社交媒体设计和摄影',
       texto: {
-        contexto: 'Hora Bolas Club 位于米纳斯吉拉斯州的拉夫拉斯（Lavras）。这里有足球和 open Chopp（生啤畅饮）、卡拉 OK 和台球。',
+        contexto: 'Hora Bolas Club 是位于米纳斯吉拉斯州拉夫拉斯（Lavras）的一家台球酒吧。海报邀请大家来看足球、喝 open Chopp（生啤畅饮）、唱卡拉 OK 和打台球；照片展示饮品和小吃。',
         oQueFiz: '我设计了活动海报，并拍摄了饮品和小吃的照片。',
       },
       creditos: [
@@ -1461,8 +1470,8 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       cliente: 'Hora Bolas Club',
       funcao: '品牌重塑和社交媒体',
       texto: {
-        contexto: '位于米纳斯吉拉斯州拉夫拉斯（Lavras）的 Hora Bolas Club 的品牌重塑。',
-        oQueFiz: '我设计了新标志和菜单，并负责社交媒体运营。',
+        contexto: '为米纳斯吉拉斯州拉夫拉斯（Lavras）的台球酒吧 Hora Bolas Club 打造的新品牌，用于菜单和社交媒体。',
+        oQueFiz: '我设计了新标志：一只时钟，用台球表示钟点，用球杆作指针。我还设计了菜单，并负责社交媒体运营。',
         resultado: '社交媒体每月触达 30 万人。',
       },
       creditos: [
@@ -1474,7 +1483,7 @@ export const trabalhosEm: Record<Traduzido, Record<string, TraducaoTrabalho>> = 
       titulo: 'A OHC Motors vai pra pista',
       cliente: 'OHC Motors',
       funcao: '艺术指导',
-      texto: { contexto: 'OHC Motors 的轮播图帖子（“OHC Motors 上赛道”）。', oQueFiz: '我负责这组轮播图的艺术指导。' },
+      texto: { contexto: '一组轮播图，告诉 OHC Motors 的粉丝：品牌将亮相圣保罗州伊塔蒂巴（Itatiba）SPID Dragway 的 Race100200 Fight。', oQueFiz: '我负责这组轮播图的艺术指导。' },
       creditos: [
         { rotulo: '客户', valor: 'OHC Motors' },
         { rotulo: '交付内容', valor: 'Instagram 轮播图' },

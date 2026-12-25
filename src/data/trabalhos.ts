@@ -98,7 +98,7 @@ export const trabalhos: Trabalho[] = [
       { rotulo: 'Minha função', valor: 'Cortes, efeitos visuais, motion e color grading' },
     ],
     texto: {
-      contexto: 'Clipe musical de Santxx e Azam MC.',
+      contexto: 'Clipe da faixa Forza, de Santxx e Azam MC, com direção da AD ASTRA. A pós-produção ficou comigo.',
       oQueFiz: 'Fiz os cortes, os efeitos visuais, o motion e a cor.',
     },
   },
@@ -117,7 +117,7 @@ export const trabalhos: Trabalho[] = [
       { rotulo: 'Entregas', valor: 'Visualizer e capa' },
     ],
     texto: {
-      contexto: 'Visualizer e capa para Anjo005.',
+      contexto: 'Visualizer e capa para uma música do Anjo005: o vídeo que acompanha a faixa e a imagem que a apresenta.',
       oQueFiz: 'Fiz os efeitos visuais, o motion do visualizer e a capa.',
     },
   },
@@ -160,7 +160,7 @@ export const trabalhos: Trabalho[] = [
       { rotulo: 'Minha função', valor: 'Edição, tela dividida no beat e VFX no DaVinci Resolve' },
     ],
     texto: {
-      contexto: 'Clipe musical de Azam e OG Rich.',
+      contexto: 'Clipe da faixa Sopranos, de Azam e OG Rich, com referências à série que dá nome à música.',
       oQueFiz: 'Editei o clipe no DaVinci Resolve, com tela dividida que troca no beat, textos na fonte dos Sopranos e efeitos no Fusion.',
     },
   },
@@ -215,8 +215,8 @@ export const trabalhos: Trabalho[] = [
     midiasExtras: ['anuncio-volante'],
     creditos: [{ rotulo: 'Formatos', valor: 'VSL talking head e anúncio vertical' }],
     texto: {
-      contexto: 'VSL em formato talking head e anúncio vertical de produto.',
-      oQueFiz: 'Editei os dois vídeos.',
+      contexto: 'Dois vídeos de venda. A VSL, em inglês, apresenta um serviço de conteúdo para empresas. O anúncio vertical vende um volante BMW.',
+      oQueFiz: 'Editei os dois. Na VSL, coloquei legendas, animações e imagens de apoio sobre a fala. No anúncio, o produto e o preço ficam na tela.',
     },
   },
   {
@@ -395,7 +395,7 @@ export const trabalhos: Trabalho[] = [
     midia: 'youtube-constance-silksong',
     creditos: [{ rotulo: 'Minha função', valor: 'Edição, motion e apresentação' }],
     texto: {
-      contexto: 'Vídeo para YouTube com o título "Constance superou Silksong?".',
+      contexto: 'Vídeo para YouTube que compara dois jogos, Constance e Silksong, a partir da pergunta do título.',
       oQueFiz: 'Editei, fiz o motion e apresento o vídeo.',
     },
   },
@@ -448,8 +448,8 @@ export const trabalhos: Trabalho[] = [
       { rotulo: 'Minha função', valor: 'Criação e implementação do site' },
     ],
     texto: {
-      contexto: 'Site da OHC Motors, guiado pelo scroll.',
-      oQueFiz: 'Criei e implementei o site, do celular ao desktop.',
+      contexto: 'A OHC Motors fabrica volantes esportivos, grades e acessórios em São Paulo. O site mostra o catálogo, ajuda a conferir a compatibilidade com o carro e leva o pedido para o WhatsApp.',
+      oQueFiz: 'Criei e implementei o site, guiado pelo scroll, com um volante em 3D na abertura, do celular ao desktop.',
     },
     link: { tipo: 'site', href: 'https://ohc-seven.vercel.app' },
   },
@@ -520,8 +520,8 @@ export const trabalhos: Trabalho[] = [
     midiasExtras: ['site-passem-a-respeitar-celular'],
     creditos: [{ rotulo: 'Minha função', valor: 'Criação e implementação do site' }],
     texto: {
-      contexto: 'Site do Passem a Respeitar, com abertura em VHS, REC e timecode.',
-      oQueFiz: 'Criei e implementei o site.',
+      contexto: 'Site do EP Passem a Respeitar, de Santxx e Ch3fe, pela WhyNot Visuals. Ele apresenta o projeto e vende a camiseta, feita sob encomenda.',
+      oQueFiz: 'Criei e implementei o site, com abertura em VHS, REC e timecode, e a compra da camiseta com frete por CEP.',
     },
     link: { tipo: 'site', href: 'https://www.cbacoccupation.com.br' },
   },
@@ -540,8 +540,8 @@ export const trabalhos: Trabalho[] = [
       { rotulo: 'Minha função', valor: 'Criação e implementação do site' },
     ],
     texto: {
-      contexto: 'Site da MH Phones, loja de iPhones em São Paulo.',
-      oQueFiz: 'Criei e implementei o site.',
+      contexto: 'A MH Phones vende iPhones lacrados, CPO e seminovos na Mooca, em São Paulo. No site, o cliente vê os modelos em 3D e fala com a loja pelo WhatsApp.',
+      oQueFiz: 'Criei e implementei o site, com os modelos em 3D e o catálogo separado por tipo de aparelho.',
     },
     link: { tipo: 'site', href: 'https://mh-phones.vercel.app' },
   },
@@ -557,7 +557,7 @@ export const trabalhos: Trabalho[] = [
     midia: 'ia-anuncio-ohc',
     creditos: [{ rotulo: 'Cliente', valor: 'OHC Motors' }],
     texto: {
-      contexto: 'Anúncio vertical da OHC Motors.',
+      contexto: 'Anúncio vertical para a OHC Motors, fabricante de volantes esportivos, com o volante como protagonista.',
       oQueFiz: 'Produzi o vídeo com IA generativa.',
     },
   },
@@ -572,7 +572,7 @@ export const trabalhos: Trabalho[] = [
     midia: 'ia-historia-ilustrada',
     creditos: [{ rotulo: 'Formato', valor: 'Vídeo vertical' }],
     texto: {
-      contexto: 'História contada com ilustrações animadas.',
+      contexto: 'História de crime real contada em inglês, com ilustrações animadas: a pista que leva ao culpado é uma árvore.',
       oQueFiz: 'Produzi o vídeo com IA generativa.',
     },
   },
@@ -608,7 +608,7 @@ export const trabalhos: Trabalho[] = [
       { rotulo: 'Entregas', valor: 'Artes para redes sociais e fotos de produto' },
     ],
     texto: {
-      contexto: 'O Hora Bolas Club fica em Lavras (MG). Tem futebol com open Chopp, karaokê e sinuca.',
+      contexto: 'O Hora Bolas Club é um bar com sinuca em Lavras (MG). As artes chamam o público para o futebol com open Chopp, o karaokê e a sinuca. As fotos mostram os drinks e as porções.',
       oQueFiz: 'Fiz as artes dos eventos e as fotos dos drinks e das porções.',
     },
   },
@@ -626,8 +626,8 @@ export const trabalhos: Trabalho[] = [
       { rotulo: 'Entregas', valor: 'Logo, cardápio e social media' },
     ],
     texto: {
-      contexto: 'Rebranding do Hora Bolas Club, em Lavras (MG).',
-      oQueFiz: 'Fiz o novo logo e o cardápio, e cuidei das redes sociais.',
+      contexto: 'Marca nova para o Hora Bolas Club, bar com sinuca em Lavras (MG), usada no cardápio e nas redes.',
+      oQueFiz: 'Fiz o novo logo, um relógio com bolas de sinuca nas horas e tacos no lugar dos ponteiros. Fiz também o cardápio e cuidei das redes sociais.',
       resultado: '300 mil de alcance mensal nas redes.',
     },
   },
@@ -645,7 +645,7 @@ export const trabalhos: Trabalho[] = [
       { rotulo: 'Entrega', valor: 'Carrossel para Instagram' },
     ],
     texto: {
-      contexto: 'Carrossel da OHC Motors.',
+      contexto: 'Carrossel para avisar os seguidores da OHC Motors que a marca estaria no Race100200 Fight, no SPID Dragway, em Itatiba (SP).',
       oQueFiz: 'Fiz a direção de arte do carrossel.',
     },
   },
